@@ -2,7 +2,7 @@
 
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
-    <RootNamespace>openstig_template_api</RootNamespace>
+    <RootNamespace>openrmf_templates_api</RootNamespace>
     <PublishWithAspNetCoreTargetManifest>false</PublishWithAspNetCoreTargetManifest>
     <ProjectGuid>{95fe0bbf-276d-4153-8f1b-6ecfd0516b40}</ProjectGuid>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
