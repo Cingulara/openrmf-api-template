@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type='text/xsl' href='STIG_unclass.xsl'?><Benchmark xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:cpe="http://cpe.mitre.org/language/2.0" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xsi:schemaLocation="http://checklists.nist.gov/xccdf/1.1 http://nvd.nist.gov/schema/xccdf-1.1.4.xsd http://cpe.mitre.org/dictionary/2.0 http://cpe.mitre.org/files/cpe-dictionary_2.1.xsd" id="Omnissa_Horizon_Client" xml:lang="en" xmlns="http://checklists.nist.gov/xccdf/1.1"><status date="2026-10-07">accepted</status><title>Omnissa Horizon Client Security Technical Implementation Guide</title><description>This Security Technical Implementation Guide is published as a tool to improve the security of Department of War (DoW) information systems. The requirements are derived from the National Institute of Standards and Technology (NIST) 800-53 and related documents. Comments or proposed revisions to this document should be sent via email to the following address: disa.stig_spt@mail.mil.</description><notice id="terms-of-use" xml:lang="en"></notice><front-matter xml:lang="en"></front-matter><rear-matter xml:lang="en"></rear-matter><reference href="https://cyber.mil"><dc:publisher>DISA</dc:publisher><dc:source>STIG.DOD.MIL</dc:source></reference><plain-text id="release-info">Release: 1 Benchmark Date: 30 Sep 2026</plain-text><plain-text id="generator">3.5.2</plain-text><plain-text id="conventionsVersion">1.10.0</plain-text><version>1</version><Profile id="MAC-1_Classified"><title>I - Mission Critical Classified</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-287317" selected="true" /><select idref="V-287318" selected="true" /><select idref="V-287319" selected="true" /><select idref="V-287320" selected="true" /><select idref="V-287321" selected="true" /><select idref="V-287322" selected="true" /><select idref="V-287323" selected="true" /><select idref="V-287324" selected="true" /><select idref="V-287325" selected="true" /><select idref="V-287326" selected="true" /><select idref="V-287327" selected="true" /><select idref="V-287328" selected="true" /><select idref="V-287329" selected="true" /><select idref="V-287330" selected="true" /></Profile><Profile id="MAC-1_Public"><title>I - Mission Critical Public</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-287317" selected="true" /><select idref="V-287318" selected="true" /><select idref="V-287319" selected="true" /><select idref="V-287320" selected="true" /><select idref="V-287321" selected="true" /><select idref="V-287322" selected="true" /><select idref="V-287323" selected="true" /><select idref="V-287324" selected="true" /><select idref="V-287325" selected="true" /><select idref="V-287326" selected="true" /><select idref="V-287327" selected="true" /><select idref="V-287328" selected="true" /><select idref="V-287329" selected="true" /><select idref="V-287330" selected="true" /></Profile><Profile id="MAC-1_Sensitive"><title>I - Mission Critical Sensitive</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-287317" selected="true" /><select idref="V-287318" selected="true" /><select idref="V-287319" selected="true" /><select idref="V-287320" selected="true" /><select idref="V-287321" selected="true" /><select idref="V-287322" selected="true" /><select idref="V-287323" selected="true" /><select idref="V-287324" selected="true" /><select idref="V-287325" selected="true" /><select idref="V-287326" selected="true" /><select idref="V-287327" selected="true" /><select idref="V-287328" selected="true" /><select idref="V-287329" selected="true" /><select idref="V-287330" selected="true" /></Profile><Profile id="MAC-2_Classified"><title>II - Mission Support Classified</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-287317" selected="true" /><select idref="V-287318" selected="true" /><select idref="V-287319" selected="true" /><select idref="V-287320" selected="true" /><select idref="V-287321" selected="true" /><select idref="V-287322" selected="true" /><select idref="V-287323" selected="true" /><select idref="V-287324" selected="true" /><select idref="V-287325" selected="true" /><select idref="V-287326" selected="true" /><select idref="V-287327" selected="true" /><select idref="V-287328" selected="true" /><select idref="V-287329" selected="true" /><select idref="V-287330" selected="true" /></Profile><Profile id="MAC-2_Public"><title>II - Mission Support Public</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-287317" selected="true" /><select idref="V-287318" selected="true" /><select idref="V-287319" selected="true" /><select idref="V-287320" selected="true" /><select idref="V-287321" selected="true" /><select idref="V-287322" selected="true" /><select idref="V-287323" selected="true" /><select idref="V-287324" selected="true" /><select idref="V-287325" selected="true" /><select idref="V-287326" selected="true" /><select idref="V-287327" selected="true" /><select idref="V-287328" selected="true" /><select idref="V-287329" selected="true" /><select idref="V-287330" selected="true" /></Profile><Profile id="MAC-2_Sensitive"><title>II - Mission Support Sensitive</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-287317" selected="true" /><select idref="V-287318" selected="true" /><select idref="V-287319" selected="true" /><select idref="V-287320" selected="true" /><select idref="V-287321" selected="true" /><select idref="V-287322" selected="true" /><select idref="V-287323" selected="true" /><select idref="V-287324" selected="true" /><select idref="V-287325" selected="true" /><select idref="V-287326" selected="true" /><select idref="V-287327" selected="true" /><select idref="V-287328" selected="true" /><select idref="V-287329" selected="true" /><select idref="V-287330" selected="true" /></Profile><Profile id="MAC-3_Classified"><title>III - Administrative Classified</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-287317" selected="true" /><select idref="V-287318" selected="true" /><select idref="V-287319" selected="true" /><select idref="V-287320" selected="true" /><select idref="V-287321" selected="true" /><select idref="V-287322" selected="true" /><select idref="V-287323" selected="true" /><select idref="V-287324" selected="true" /><select idref="V-287325" selected="true" /><select idref="V-287326" selected="true" /><select idref="V-287327" selected="true" /><select idref="V-287328" selected="true" /><select idref="V-287329" selected="true" /><select idref="V-287330" selected="true" /></Profile><Profile id="MAC-3_Public"><title>III - Administrative Public</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-287317" selected="true" /><select idref="V-287318" selected="true" /><select idref="V-287319" selected="true" /><select idref="V-287320" selected="true" /><select idref="V-287321" selected="true" /><select idref="V-287322" selected="true" /><select idref="V-287323" selected="true" /><select idref="V-287324" selected="true" /><select idref="V-287325" selected="true" /><select idref="V-287326" selected="true" /><select idref="V-287327" selected="true" /><select idref="V-287328" selected="true" /><select idref="V-287329" selected="true" /><select idref="V-287330" selected="true" /></Profile><Profile id="MAC-3_Sensitive"><title>III - Administrative Sensitive</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-287317" selected="true" /><select idref="V-287318" selected="true" /><select idref="V-287319" selected="true" /><select idref="V-287320" selected="true" /><select idref="V-287321" selected="true" /><select idref="V-287322" selected="true" /><select idref="V-287323" selected="true" /><select idref="V-287324" selected="true" /><select idref="V-287325" selected="true" /><select idref="V-287326" selected="true" /><select idref="V-287327" selected="true" /><select idref="V-287328" selected="true" /><select idref="V-287329" selected="true" /><select idref="V-287330" selected="true" /></Profile><Group id="V-287317"><title>SRG-APP-000394</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-287317r1289637_rule" weight="10.0" severity="medium"><version>HZNV-CL-000865</version><title>The Horizon Client must not connect to servers without fully verifying the server certificate.</title><description>&lt;VulnDiscussion&gt;The Horizon Client connects to the Connection Server, UAG, or other gateway via a Transport Layer Security (TLS) connection. This initial connection must be trusted; otherwise, the sensitive information flowing over the tunnel could potentially be open to interception. The Horizon Client can be configured to ignore any certificate validation errors, warn, or fail.
+
+By default, the Client will warn and let the user decide whether to proceed or not. This decision must not be left to the end user. In a properly configured, enterprise environment, there must be no issues with the presented certificate. Allowing the end user to click through any errors allows a TLS connection to be intercepted and subjected to a man-in-the-middle attack.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Client</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Client</dc:subject><dc:identifier>5771</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-001958</ident><fixtext fixref="F-91904r1289636_fix">Verify the "vdm_client*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon Client settings to the desktop machines.
+
+Navigate to Computer Configuration &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Client Configuration &gt;&gt; Security Settings.
+
+Double-click "Certificate verification mode".
+
+Verify "Certificate verification mode" is set to "Enabled".
+
+In the drop-down menu below "Certificate verification mode", select "Full Security".
+
+Click "OK".</fixtext><fix id="F-91904r1289636_fix" /><check system="C-91999r1289635_chk"><check-content-ref href="Omnissa_Horizon_Client_STIG.xml" name="M" /><check-content>Verify the "vdm_client*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon Client settings to the desktop machines.
+
+Navigate to Computer Configuration &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Client Configuration &gt;&gt; Security Settings.
+
+Double-click "Certificate verification mode".
+
+If "Certificate verification mode" is set to "Not Configured" or "Disabled", this is a finding.
+
+If the drop-down menu for "Certificate verification mode" is not set to "Full Security", this is a finding.</check-content></check></Rule></Group><Group id="V-287318"><title>SRG-APP-000400</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-287318r1294248_rule" weight="10.0" severity="medium"><version>HZNV-CL-000875</version><title>The Horizon Client must not display the option to log in as the current user.</title><description>&lt;VulnDiscussion&gt;Horizon Connection Server can allow clients to authenticate using the local session credentials of their local endpoint. While convenient, this must be disabled for DoW deployments as the server cannot ascertain the method of endpoint login, whether that user's client certificate has since been revoked, and other reasons.
+
+This option is disabled in the Horizon Connection Server STIG and must also be disabled on the client.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Client</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Client</dc:subject><dc:identifier>5771</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-002007</ident><fixtext fixref="F-91905r1294247_fix">Verify the "vdm_client*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon Client settings to the desktop machines.
+
+Navigate to Computer Configuration &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Client Configuration &gt;&gt; Security Settings.
+
+Double-click "Display option to log in as current user".
+
+Verify "Display option to log in as current user" is set to "Disabled".
+
+Click "OK".</fixtext><fix id="F-91905r1294247_fix" /><check system="C-92000r1294246_chk"><check-content-ref href="Omnissa_Horizon_Client_STIG.xml" name="M" /><check-content>Verify the "vdm_client*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon Client settings to the desktop machines.
+
+Navigate to Computer Configuration &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Client Configuration &gt;&gt; Security Settings.
+
+Double-click "Display option to Log in as current user".
+
+If "Display option to log in as current user" is not set to "Disabled", this is a finding.</check-content></check></Rule></Group><Group id="V-287319"><title>SRG-APP-000439</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-287319r1290641_rule" weight="10.0" severity="high"><version>HZNV-CL-001005</version><title>The Horizon Client must be installed in FIPS mode.</title><description>&lt;VulnDiscussion&gt;Unapproved cryptographic module algorithms cannot be verified and cannot be relied upon to provide confidentiality or integrity, and DoW data may be compromised due to weak algorithms or poor implementation.
+
+The Horizon Connection Server, Agent, and Client must all be configured to exclusively use FIPS 140-3-validated cryptographic modules but only at installation time, not post deployment.
+
+Satisfies: SRG-APP-000439, SRG-APP-000014, SRG-APP-000015, SRG-APP-000156, SRG-APP-000157, SRG-APP-000179, SRG-APP-000183, SRG-APP-000219, SRG-APP-000224, SRG-APP-000231, SRG-APP-000440, SRG-APP-000514, SRG-APP-000555, SRG-APP-000560, SRG-APP-000565, SRG-APP-000585, SRG-APP-000600, SRG-APP-000610, SRG-APP-000630, SRG-APP-000635, SRG-APP-000645&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Client</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Client</dc:subject><dc:identifier>5771</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-002418</ident><ident system="http://cyber.mil/cci">CCI-000068</ident><ident system="http://cyber.mil/cci">CCI-001453</ident><ident system="http://cyber.mil/cci">CCI-001941</ident><ident system="http://cyber.mil/cci">CCI-000803</ident><ident system="http://cyber.mil/cci">CCI-000884</ident><ident system="http://cyber.mil/cci">CCI-001184</ident><ident system="http://cyber.mil/cci">CCI-001188</ident><ident system="http://cyber.mil/cci">CCI-001199</ident><ident system="http://cyber.mil/cci">CCI-002421</ident><ident system="http://cyber.mil/cci">CCI-002450</ident><ident system="http://cyber.mil/cci">CCI-001967</ident><ident system="http://cyber.mil/cci">CCI-000382</ident><fixtext fixref="F-91906r1290640_fix">FIPS mode can only be implemented during installation. Reinstall the Horizon Client on the machine and select the option to enable FIPS mode.
+
+Note: The Horizon Client can only be installed in FIPS mode if the Windows machine itself is running in FIPS mode.</fixtext><fix id="F-91906r1290640_fix" /><check system="C-92001r1289641_chk"><check-content-ref href="Omnissa_Horizon_Client_STIG.xml" name="M" /><check-content>On the machine where the Horizon Client is installed, launch the Registry Editor.
+
+Traverse the registry tree to "HKLM\Software\Omnissa\Horizon\Client\Security" and locate the "EnableFIPSMode" key.
+
+If "EnableFIPSMode" does not exist, or does not have a value of "1", this is a finding.</check-content></check></Rule></Group><Group id="V-287320"><title>SRG-APP-000516</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-287320r1289646_rule" weight="10.0" severity="medium"><version>HZNV-CL-001285</version><title>The Horizon Client must not redirect client printers.</title><description>&lt;VulnDiscussion&gt;Positive control of data must be maintained at all times, and data must only be allowed to flow over channels that are provided for that explicit purpose and are monitored appropriately. By default, the Horizon Client, Agent, and guest operating systems will coordinate to allow printers local to the client to be redirected over the Client connection and made available in the virtual desktop.
+
+This configuration must be modified to disallow printer redirection to protect sensitive data from being maliciously, accidentally, or casually printed from the controlled environment.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Client</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Client</dc:subject><dc:identifier>5771</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91907r1289645_fix">Verify the "vdm_client*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon Client settings to the desktop machines.
+
+Navigate to Computer Configuration &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Client Configuration &gt;&gt; Omnissa Integrated Printing.
+
+Verify "Do not redirect client printer(s)" is set to "Enabled".
+
+Click "OK".</fixtext><fix id="F-91907r1289645_fix" /><check system="C-92002r1289644_chk"><check-content-ref href="Omnissa_Horizon_Client_STIG.xml" name="M" /><check-content>Printer redirection can be disabled in a number of ways:
+
+1. The desktop OS.
+2. A third-party DLP solution.
+3. The "Omnissa Integrated Printing" optional Horizon Agent feature not being selected during install on any VDI image.
+
+If any of these methods are already employed, the risk is already addressed and this is not a finding.
+
+If printer redirection is not otherwise blocked, the Horizon Client must be configured to block printer redirection.
+
+Verify the "vdm_client*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon Client settings to the desktop machines.
+
+Navigate to Computer Configuration &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Client Configuration &gt;&gt; Omnissa Integrated Printing.
+
+If "Do not redirect client printer(s)" is not set to "Enabled", this is a finding.</check-content></check></Rule></Group><Group id="V-287321"><title>SRG-APP-000516</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-287321r1289649_rule" weight="10.0" severity="medium"><version>HZNV-CL-001290</version><title>The Horizon Client must not allow command line credentials.</title><description>&lt;VulnDiscussion&gt;The Horizon Client supports a variety of command line parameters, including options related to user authentication. In certain deployment scenarios, administrators or users may create scripts or shortcuts that invoke the Horizon Client with authentication-related parameters. If sensitive authentication information such as a smart card PIN, password, or other authenticator, is embedded within these scripts, command lines, batch files, or configuration files, the information may be stored in clear text on the local system.
+
+Storage of authenticators in plain text exposes them to unauthorized disclosure through file access, system backups, log files, process inspection, or other means available to malicious users or malware. Compromise of these authenticators could enable unauthorized access to enterprise resources and undermine the effectiveness of multifactor authentication mechanisms.
+
+To reduce this risk, organizations must prohibit the hard-coding or storage of credentials, smart card PINs, passwords, tokens, or other sensitive authentication information in scripts, shortcuts, configuration files, automated login processes, or any other persistent storage location. Authentication information must be entered interactively by the user or protected through approved enterprise credential management solutions in accordance with organizational security policies.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Client</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Client</dc:subject><dc:identifier>5771</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91908r1289648_fix">Verify the "vdm_client*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon Client settings to the desktop machines.
+
+Navigate to Computer Configuration &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Client Configuration &gt;&gt; Security Settings.
+
+Double-click "Allow command line credentials".
+
+Verify "Allow command line credentials" is set to "Disabled".
+
+Click "OK".</fixtext><fix id="F-91908r1289648_fix" /><check system="C-92003r1289647_chk"><check-content-ref href="Omnissa_Horizon_Client_STIG.xml" name="M" /><check-content>Verify the "vdm_client*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon Client settings to the desktop machines.
+
+Navigate to Computer Configuration &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Client Configuration &gt;&gt; Security Settings. 
+
+If "Allow command line credentials" is set to "Not Configured" or "Enabled", this is a finding.</check-content></check></Rule></Group><Group id="V-287322"><title>SRG-APP-000516</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-287322r1289652_rule" weight="10.0" severity="medium"><version>HZNV-CL-001295</version><title>The Horizon Client must not connect local USB devices to the remote desktop on launch.</title><description>&lt;VulnDiscussion&gt;Unauthorized USB device access presents a significant security risk by providing a means to introduce malicious code, bypass network security controls, transfer data outside of approved channels, or remove sensitive information from the environment. These risks are not diminished simply because the endpoint is a virtual desktop; virtual desktop environments remain subject to the same data protection and removable media restrictions applicable to physical workstations.
+
+Failure to restrict USB pass-through capabilities may result in the loss of confidentiality, integrity, and availability of organizational information and systems. To mitigate these risks, organizations must ensure that USB redirection is disabled or restricted to explicitly authorized device classes in accordance with mission requirements and applicable DoW removable media and data loss prevention policies. Controls available within the Horizon Client and Horizon environment must be used to prevent unauthorized USB devices from being redirected into virtual desktop sessions.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Client</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Client</dc:subject><dc:identifier>5771</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91909r1289651_fix">Verify the "vdm_client*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon Client settings to the desktop machines.
+
+Navigate to Computer Configuration &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Client Configuration &gt;&gt; Scripting definitions.
+
+Verify "Connect all USB devices to the desktop or remote application on launch" is set to either "Not configured" or "Disabled".
+
+Verify "Connect USB devices to the desktop or remote application when they are plugged in" is set to either "Not configured" or "Disabled".
+
+Click "OK".</fixtext><fix id="F-91909r1289651_fix" /><check system="C-92004r1289650_chk"><check-content-ref href="Omnissa_Horizon_Client_STIG.xml" name="M" /><check-content>USB can be blocked in a number of ways:
+
+1. The desktop OS.
+2. A third-party DLP solution.
+3. The "USB Redirection" optional Horizon Agent feature not being selected during install on any VDI image.
+4. On the Connection Server via individual pool policies or global policies.
+
+If any of these methods are already employed, the risk is already addressed and this control is not applicable.
+
+If USB devices are not otherwise blocked, the Horizon Client must be configured to block USB devices.
+
+Verify the "vdm_client*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon Client settings to the desktop machines.
+
+Navigate to Computer Configuration &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Client Configuration &gt;&gt; Scripting definitions.
+
+If "Connect USB devices to the desktop or remote application when they are plugged in" is set to "Enabled", this is a finding.
+
+If "Connect all USB devices to the desktop or remote application on launch" is set to "Enabled", this is a finding.</check-content></check></Rule></Group><Group id="V-287323"><title>SRG-APP-000516</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-287323r1289655_rule" weight="10.0" severity="medium"><version>HZNV-CL-001305</version><title>The Horizon Client must not store a logon password.</title><description>&lt;VulnDiscussion&gt;The Horizon Client provides an option to save user credentials to facilitate subsequent authentications to a Horizon Connection Server. When this feature is enabled, the user's password is stored locally on the endpoint system. Storage of authentication credentials on the client system increases the risk of credential compromise through unauthorized access to the endpoint, malware infection, registry inspection, backup media exposure, or other forms of system compromise.
+
+An attacker who obtains stored credentials may be able to authenticate as the authorized user and gain access to virtual desktop resources, applications, and organizational information. The storage of passwords on endpoint devices is inconsistent with DoW security principles that require protection of authenticators and minimization of credential exposure.
+
+To reduce the risk of unauthorized access, the Horizon Client must not be configured to store logon passwords.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Client</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Client</dc:subject><dc:identifier>5771</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91910r1289654_fix">Verify the "vdm_client*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon Client settings to the desktop machines.
+
+Navigate to Computer Configuration &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Client Configuration &gt;&gt; Scripting definitions.
+
+Double-click the "Logon Password" setting.
+
+Verify "Logon Password" is set to either "Not Configured" or "Disabled".
+
+Click "OK".</fixtext><fix id="F-91910r1289654_fix" /><check system="C-92005r1289653_chk"><check-content-ref href="Omnissa_Horizon_Client_STIG.xml" name="M" /><check-content>Verify the "vdm_client*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon Client settings to the desktop machines.
+
+Navigate to Computer Configuration &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Client Configuration &gt;&gt; Scripting definitions.
+
+If "Logon Password" is set to "Enabled", this is a finding.</check-content></check></Rule></Group><Group id="V-287324"><title>SRG-APP-000516</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-287324r1289658_rule" weight="10.0" severity="medium"><version>HZNV-CL-001310</version><title>The Horizon Client must not store a log on username.</title><description>&lt;VulnDiscussion&gt;The Horizon Client allows for storing a username and password to facilitate authentication with a connection server. This configuration is not acceptable in the DoW and must not be enabled.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Client</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Client</dc:subject><dc:identifier>5771</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91911r1289657_fix">Verify the "vdm_client*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon Client settings to the desktop machines.
+
+Navigate to Computer Configuration &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Client Configuration &gt;&gt; Scripting definitions.
+
+Double-click the "Logon UserName" setting.
+
+Verify "Logon UserName" is set to either "Not Configured" or "Disabled".
+
+Click "OK".</fixtext><fix id="F-91911r1289657_fix" /><check system="C-92006r1289656_chk"><check-content-ref href="Omnissa_Horizon_Client_STIG.xml" name="M" /><check-content>Verify the "vdm_client*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon Client settings to the desktop machines.
+
+Navigate to Computer Configuration &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Client Configuration &gt;&gt; Scripting definitions.
+
+If "Logon UserName" is set to "Enabled", this is a finding.</check-content></check></Rule></Group><Group id="V-287325"><title>SRG-APP-000516</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-287325r1289661_rule" weight="10.0" severity="medium"><version>HZNV-CL-001315</version><title>The Horizon Client must not send anonymized usage data.</title><description>&lt;VulnDiscussion&gt;The Horizon Client includes functionality to collect anonymized data from the client systems to help improve software and hardware compatibility. Although the data is intended to be anonymized, the transmission of information from DoW systems to external entities may expose details about the client environment, software versions, hardware characteristics, usage patterns, or system configurations.
+
+The aggregation and correlation of seemingly nonsensitive information can provide insight into an organization's infrastructure and operational environment. Such information may be used to support reconnaissance activities, identify potential attack vectors, or reveal details that should not be disclosed outside of authorized channels.
+
+DoW policy requires that information collected from organizational systems be limited to that which is necessary to support mission requirements and that unauthorized transmission of system information be prevented. To reduce the risk of information disclosure and maintain control over organizational data, the Horizon Client must not be configured to collect or transmit anonymized usage, telemetry, or diagnostic data to external parties unless specifically authorized by the organization.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Client</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Client</dc:subject><dc:identifier>5771</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91912r1289660_fix">Verify the "vdm_client*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon Client settings to the desktop machines.
+
+Navigate to Computer Configuration &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Client Configuration.
+
+Double-click the "Allow data sharing" setting.
+
+Verify "Allow data sharing" is set to "Disabled".
+
+Click "OK".</fixtext><fix id="F-91912r1289660_fix" /><check system="C-92007r1289659_chk"><check-content-ref href="Omnissa_Horizon_Client_STIG.xml" name="M" /><check-content>Verify the "vdm_client*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon Client settings to the desktop machines.
+
+Navigate to Computer Configuration &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Client Configuration.
+
+If "Allow data sharing" is set to "Enabled" or "Not Configured", this is a finding.</check-content></check></Rule></Group><Group id="V-287326"><title>SRG-APP-000605</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-287326r1289664_rule" weight="10.0" severity="medium"><version>HZNV-CL-001365</version><title>The Horizon Client must check certificate revocation status.</title><description>&lt;VulnDiscussion&gt;Preventing the disclosure of transmitted information requires that the device or machine take measures to employ cryptographic mechanism to protect the information during transmission. This is usually achieved using Transport Layer Security (TLS).
+
+The Horizon Client connects to the Connection Server, UAG, or other gateway via a TLS connection. This initial connection must be trusted, otherwise the sensitive information flowing over the tunnel could potentially be open to interception. The Horizon Client can be configured to not check certificate revocation status. This must not be allowed and must be validated and maintained over time.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Client</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Client</dc:subject><dc:identifier>5771</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000185</ident><fixtext fixref="F-91913r1289663_fix">Verify the "vdm_client*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon Client settings to the desktop machines.
+
+Navigate to Computer Configuration &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Client Configuration &gt;&gt; Security Settings.
+
+Double-click "Do not check certificate revocation status".
+
+Verify "Do not check certificate revocation status" is set to either "Not configured" or "Disabled".
+
+Click "OK".</fixtext><fix id="F-91913r1289663_fix" /><check system="C-92008r1289662_chk"><check-content-ref href="Omnissa_Horizon_Client_STIG.xml" name="M" /><check-content>Verify the "vdm_client*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon Client settings to the desktop machines.
+
+Navigate to Computer Configuration &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Client Configuration &gt;&gt; Security Settings.
+
+Double-click "Do not check certificate revocation status".
+
+If "Do not check certificate revocation status" is set to "Enabled", this is a finding.</check-content></check></Rule></Group><Group id="V-287327"><title>SRG-APP-000625</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-287327r1289667_rule" weight="10.0" severity="medium"><version>HZNV-CL-001380</version><title>The Horizon Client must use a High Assurance Commercial Solution for Classified (CSfC) elliptic curve group for remote access to a classified network.</title><description>&lt;VulnDiscussion&gt;Use of improperly configured or lower-assurance equipment and solutions could compromise high-value information.
+
+The National Security Agency/Central Security Service's (NSA/CSS) CSfC Program enables commercial products to be used in layered solutions to protect classified National Security Systems (NSS) data.
+
+The Horizon Client must be configured to use CSfC-compliant algorithms, key sizes, and curves.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Client</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Client</dc:subject><dc:identifier>5771</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-002450</ident><fixtext fixref="F-91914r1289666_fix">Note: If the Horizon Client is not used to access a CSfC Horizon installation, this requirement is not applicable.
+
+Verify the "vdm_client*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon Client settings to the desktop machines.
+
+Navigate to Computer Configuration &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Client Configuration &gt;&gt; Security Settings.
+
+Double-click "Configures SSL protocols and cryptographic algorithms".
+
+Verify the checkbox next to "Enable TLS v1.1 and TLS v1.2" is checked.
+
+Set "Configures Supported Groups Extension" to "P-384".
+
+Click "OK".</fixtext><fix id="F-91914r1289666_fix" /><check system="C-92009r1289665_chk"><check-content-ref href="Omnissa_Horizon_Client_STIG.xml" name="M" /><check-content>Note: If the Horizon Client is not used to access a CSfC Horizon installation, this requirement is not applicable.
+
+Verify the "vdm_client*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon Client settings to the desktop machines.
+
+Navigate to Computer Configuration &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Client Configuration &gt;&gt; Security Settings.
+
+If "Configures SSL protocols and cryptographic algorithms" is not set to "Enabled", this is a finding.
+
+Double-click "Configures SSL protocols and cryptographic algorithms".
+
+If the checkbox next to "Enable TLS v1.1 and TLS v1.2" is not checked, this is a finding.
+
+If "Configures Supported Groups Extension" is not set to "P-384", this is a finding.</check-content></check></Rule></Group><Group id="V-287328"><title>SRG-APP-000625</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-287328r1289670_rule" weight="10.0" severity="medium"><version>HZNV-CL-001385</version><title>The Horizon Client must use a High Assurance Commercial Solution for Classified (CSfC) cryptographic signature algorithm for remote access to a classified network.</title><description>&lt;VulnDiscussion&gt;Use of improperly configured or lower-assurance equipment and solutions could compromise high-value information.
+
+The National Security Agency/Central Security Service's (NSA/CSS) CSfC Program enables commercial products to be used in layered solutions to protect classified National Security Systems (NSS) data.
+
+The Horizon Client can be configured to use CSfC-compliant algorithms, key sizes, and curves.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Client</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Client</dc:subject><dc:identifier>5771</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-002450</ident><fixtext fixref="F-91915r1289669_fix">Note: If the Horizon Client is not used to access a CSfC Horizon installation, this requirement is not applicable.
+
+Verify the "vdm_client*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon Client settings to the desktop machines.
+
+Navigate to Computer Configuration &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Client Configuration &gt;&gt; Security Settings.
+
+Double-click "Configures SSL protocols and cryptographic algorithms".
+
+Verify the checkbox next to "Enable TLS v1.1 and TLS v1.2" is checked.
+
+Set "Configures Signature Algorithms Extension" to "RSA+SHA384".
+
+Click "OK".</fixtext><fix id="F-91915r1289669_fix" /><check system="C-92010r1289668_chk"><check-content-ref href="Omnissa_Horizon_Client_STIG.xml" name="M" /><check-content>Note: If the Horizon Client is not used to access a CSfC Horizon installation, this requirement is not applicable.
+
+Verify the "vdm_client*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon Client settings to the desktop machines.
+
+Navigate to Computer Configuration &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Client Configuration &gt;&gt; Security Settings.
+
+If "Configures SSL protocols and cryptographic algorithms" is not set to "Enabled", this is a finding.
+
+Double-click "Configures SSL protocols and cryptographic algorithms".
+
+If the checkbox next to "Enable TLS v1.1 and TLS v1.2" is not checked, this is a finding.
+
+If "Configures Signature Algorithms Extension" is not set to "RSA+SHA384", this is a finding.</check-content></check></Rule></Group><Group id="V-287329"><title>SRG-APP-000625</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-287329r1289673_rule" weight="10.0" severity="medium"><version>HZNV-CL-001390</version><title>The Horizon Client must use a High Assurance Commercial Solution for Classified (CSfC) cryptographic algorithm for remote access to a classified network.</title><description>&lt;VulnDiscussion&gt;Use of improperly configured or lower-assurance equipment and solutions could compromise high-value information.
+
+The National Security Agency/Central Security Service's (NSA/CSS) CSfC Program enables commercial products to be used in layered solutions to protect classified National Security Systems (NSS) data.
+
+The Horizon Client can be configured to use CSfC-compliant algorithms, key sizes, and curves.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Client</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Client</dc:subject><dc:identifier>5771</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-002450</ident><fixtext fixref="F-91916r1289672_fix">Note: If the Horizon Client is not used to access a CSfC Horizon installation, this requirement is not applicable.
+
+Verify the "vdm_client*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon Client settings to the desktop machines.
+
+Navigate to Computer Configuration &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Client Configuration &gt;&gt; Security Settings.
+
+Double-click "Configures SSL protocols and cryptographic algorithms".
+
+Verify the checkbox next to "Enable TLS v1.1 and TLS v1.2" is checked.
+
+Set "Configures SSL protocols and cipher suites for TLS v1.1 and TLS v1.2" to "TLSv1.2:ECDHE-RSA-AES256-GCM-SHA384".
+
+Click "OK".</fixtext><fix id="F-91916r1289672_fix" /><check system="C-92011r1289671_chk"><check-content-ref href="Omnissa_Horizon_Client_STIG.xml" name="M" /><check-content>Note: If the Horizon Client is not used to access a CSfC Horizon installation, this requirement is not applicable.
+
+Verify the "vdm_client*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon Client settings to the desktop machines.
+
+Navigate to Computer Configuration &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Client Configuration &gt;&gt; Security Settings.
+
+If "Configures SSL protocols and cryptographic algorithms" is not set to "Enabled", this is a finding.
+
+Double-click "Configures SSL protocols and cryptographic algorithms".
+
+If the checkbox next to "Enable TLS v1.1 and TLS v1.2" is not checked, this is a finding.
+
+If "Configures SSL protocols and cipher suites for TLS v1.1 and TLS v1.2" is not set to "TLSv1.2:ECDHE-RSA-AES256-GCM-SHA384", this is a finding.</check-content></check></Rule></Group><Group id="V-287330"><title>SRG-APP-001035</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-287330r1289676_rule" weight="10.0" severity="high"><version>HZNV-CL-001740</version><title>The Horizon Client must be a version supported by Omnissa.</title><description>&lt;VulnDiscussion&gt;Unsupported software and systems should not be used because fixes to newly identified bugs will not be implemented by the vendor. The lack of support can result in potential vulnerabilities.
+
+Software and systems at unsupported servicing levels or releases will not receive security updates for new vulnerabilities, which leaves them subject to exploitation.
+
+When maintenance updates and patches are no longer available, software is no longer considered supported and should be upgraded or decommissioned.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Client</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Client</dc:subject><dc:identifier>5771</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-003376</ident><fixtext fixref="F-91917r1289675_fix">On the machine where the Horizon Client is installed, remove the outdated client and install the latest version.</fixtext><fix id="F-91917r1289675_fix" /><check system="C-92012r1289674_chk"><check-content-ref href="Omnissa_Horizon_Client_STIG.xml" name="M" /><check-content>On the machine where the Horizon Client is installed, launch the Registry Editor.
+
+Traverse the registry tree to "HKLM\Software\Omnissa\Horizon\Client" and locate the "Version" key.
+
+If the value of "Version" is not a supported version, this is a finding.</check-content></check></Rule></Group></Benchmark>

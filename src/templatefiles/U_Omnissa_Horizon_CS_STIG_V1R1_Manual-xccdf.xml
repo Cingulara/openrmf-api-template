@@ -1,0 +1,1256 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type='text/xsl' href='STIG_unclass.xsl'?><Benchmark xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:cpe="http://cpe.mitre.org/language/2.0" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xsi:schemaLocation="http://checklists.nist.gov/xccdf/1.1 http://nvd.nist.gov/schema/xccdf-1.1.4.xsd http://cpe.mitre.org/dictionary/2.0 http://cpe.mitre.org/files/cpe-dictionary_2.1.xsd" id="Omnissa_Horizon_Connection_Server" xml:lang="en" xmlns="http://checklists.nist.gov/xccdf/1.1"><status date="2026-10-07">accepted</status><title>Omnissa Horizon Connection Server Security Technical Implementation Guide</title><description>This Security Technical Implementation Guide is published as a tool to improve the security of Department of War (DoW) information systems. The requirements are derived from the National Institute of Standards and Technology (NIST) 800-53 and related documents. Comments or proposed revisions to this document should be sent via email to the following address: disa.stig_spt@mail.mil.</description><notice id="terms-of-use" xml:lang="en"></notice><front-matter xml:lang="en"></front-matter><rear-matter xml:lang="en"></rear-matter><reference href="https://cyber.mil"><dc:publisher>DISA</dc:publisher><dc:source>STIG.DOD.MIL</dc:source></reference><plain-text id="release-info">Release: 1 Benchmark Date: 30 Sep 2026</plain-text><plain-text id="generator">3.5.2</plain-text><plain-text id="conventionsVersion">1.10.0</plain-text><version>1</version><Profile id="MAC-1_Classified"><title>I - Mission Critical Classified</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-286728" selected="true" /><select idref="V-286729" selected="true" /><select idref="V-286730" selected="true" /><select idref="V-286731" selected="true" /><select idref="V-286732" selected="true" /><select idref="V-286733" selected="true" /><select idref="V-286734" selected="true" /><select idref="V-286735" selected="true" /><select idref="V-286736" selected="true" /><select idref="V-286737" selected="true" /><select idref="V-286738" selected="true" /><select idref="V-286739" selected="true" /><select idref="V-286740" selected="true" /><select idref="V-286741" selected="true" /><select idref="V-286742" selected="true" /><select idref="V-286743" selected="true" /><select idref="V-286744" selected="true" /><select idref="V-286745" selected="true" /><select idref="V-286746" selected="true" /><select idref="V-286747" selected="true" /><select idref="V-286748" selected="true" /><select idref="V-286749" selected="true" /><select idref="V-286750" selected="true" /><select idref="V-286751" selected="true" /><select idref="V-286752" selected="true" /><select idref="V-286753" selected="true" /><select idref="V-286754" selected="true" /><select idref="V-286755" selected="true" /><select idref="V-286756" selected="true" /><select idref="V-286757" selected="true" /><select idref="V-286758" selected="true" /><select idref="V-286759" selected="true" /><select idref="V-286760" selected="true" /><select idref="V-286761" selected="true" /><select idref="V-286762" selected="true" /><select idref="V-286763" selected="true" /><select idref="V-286764" selected="true" /><select idref="V-286765" selected="true" /><select idref="V-286766" selected="true" /></Profile><Profile id="MAC-1_Public"><title>I - Mission Critical Public</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-286728" selected="true" /><select idref="V-286729" selected="true" /><select idref="V-286730" selected="true" /><select idref="V-286731" selected="true" /><select idref="V-286732" selected="true" /><select idref="V-286733" selected="true" /><select idref="V-286734" selected="true" /><select idref="V-286735" selected="true" /><select idref="V-286736" selected="true" /><select idref="V-286737" selected="true" /><select idref="V-286738" selected="true" /><select idref="V-286739" selected="true" /><select idref="V-286740" selected="true" /><select idref="V-286741" selected="true" /><select idref="V-286742" selected="true" /><select idref="V-286743" selected="true" /><select idref="V-286744" selected="true" /><select idref="V-286745" selected="true" /><select idref="V-286746" selected="true" /><select idref="V-286747" selected="true" /><select idref="V-286748" selected="true" /><select idref="V-286749" selected="true" /><select idref="V-286750" selected="true" /><select idref="V-286751" selected="true" /><select idref="V-286752" selected="true" /><select idref="V-286753" selected="true" /><select idref="V-286754" selected="true" /><select idref="V-286755" selected="true" /><select idref="V-286756" selected="true" /><select idref="V-286757" selected="true" /><select idref="V-286758" selected="true" /><select idref="V-286759" selected="true" /><select idref="V-286760" selected="true" /><select idref="V-286761" selected="true" /><select idref="V-286762" selected="true" /><select idref="V-286763" selected="true" /><select idref="V-286764" selected="true" /><select idref="V-286765" selected="true" /><select idref="V-286766" selected="true" /></Profile><Profile id="MAC-1_Sensitive"><title>I - Mission Critical Sensitive</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-286728" selected="true" /><select idref="V-286729" selected="true" /><select idref="V-286730" selected="true" /><select idref="V-286731" selected="true" /><select idref="V-286732" selected="true" /><select idref="V-286733" selected="true" /><select idref="V-286734" selected="true" /><select idref="V-286735" selected="true" /><select idref="V-286736" selected="true" /><select idref="V-286737" selected="true" /><select idref="V-286738" selected="true" /><select idref="V-286739" selected="true" /><select idref="V-286740" selected="true" /><select idref="V-286741" selected="true" /><select idref="V-286742" selected="true" /><select idref="V-286743" selected="true" /><select idref="V-286744" selected="true" /><select idref="V-286745" selected="true" /><select idref="V-286746" selected="true" /><select idref="V-286747" selected="true" /><select idref="V-286748" selected="true" /><select idref="V-286749" selected="true" /><select idref="V-286750" selected="true" /><select idref="V-286751" selected="true" /><select idref="V-286752" selected="true" /><select idref="V-286753" selected="true" /><select idref="V-286754" selected="true" /><select idref="V-286755" selected="true" /><select idref="V-286756" selected="true" /><select idref="V-286757" selected="true" /><select idref="V-286758" selected="true" /><select idref="V-286759" selected="true" /><select idref="V-286760" selected="true" /><select idref="V-286761" selected="true" /><select idref="V-286762" selected="true" /><select idref="V-286763" selected="true" /><select idref="V-286764" selected="true" /><select idref="V-286765" selected="true" /><select idref="V-286766" selected="true" /></Profile><Profile id="MAC-2_Classified"><title>II - Mission Support Classified</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-286728" selected="true" /><select idref="V-286729" selected="true" /><select idref="V-286730" selected="true" /><select idref="V-286731" selected="true" /><select idref="V-286732" selected="true" /><select idref="V-286733" selected="true" /><select idref="V-286734" selected="true" /><select idref="V-286735" selected="true" /><select idref="V-286736" selected="true" /><select idref="V-286737" selected="true" /><select idref="V-286738" selected="true" /><select idref="V-286739" selected="true" /><select idref="V-286740" selected="true" /><select idref="V-286741" selected="true" /><select idref="V-286742" selected="true" /><select idref="V-286743" selected="true" /><select idref="V-286744" selected="true" /><select idref="V-286745" selected="true" /><select idref="V-286746" selected="true" /><select idref="V-286747" selected="true" /><select idref="V-286748" selected="true" /><select idref="V-286749" selected="true" /><select idref="V-286750" selected="true" /><select idref="V-286751" selected="true" /><select idref="V-286752" selected="true" /><select idref="V-286753" selected="true" /><select idref="V-286754" selected="true" /><select idref="V-286755" selected="true" /><select idref="V-286756" selected="true" /><select idref="V-286757" selected="true" /><select idref="V-286758" selected="true" /><select idref="V-286759" selected="true" /><select idref="V-286760" selected="true" /><select idref="V-286761" selected="true" /><select idref="V-286762" selected="true" /><select idref="V-286763" selected="true" /><select idref="V-286764" selected="true" /><select idref="V-286765" selected="true" /><select idref="V-286766" selected="true" /></Profile><Profile id="MAC-2_Public"><title>II - Mission Support Public</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-286728" selected="true" /><select idref="V-286729" selected="true" /><select idref="V-286730" selected="true" /><select idref="V-286731" selected="true" /><select idref="V-286732" selected="true" /><select idref="V-286733" selected="true" /><select idref="V-286734" selected="true" /><select idref="V-286735" selected="true" /><select idref="V-286736" selected="true" /><select idref="V-286737" selected="true" /><select idref="V-286738" selected="true" /><select idref="V-286739" selected="true" /><select idref="V-286740" selected="true" /><select idref="V-286741" selected="true" /><select idref="V-286742" selected="true" /><select idref="V-286743" selected="true" /><select idref="V-286744" selected="true" /><select idref="V-286745" selected="true" /><select idref="V-286746" selected="true" /><select idref="V-286747" selected="true" /><select idref="V-286748" selected="true" /><select idref="V-286749" selected="true" /><select idref="V-286750" selected="true" /><select idref="V-286751" selected="true" /><select idref="V-286752" selected="true" /><select idref="V-286753" selected="true" /><select idref="V-286754" selected="true" /><select idref="V-286755" selected="true" /><select idref="V-286756" selected="true" /><select idref="V-286757" selected="true" /><select idref="V-286758" selected="true" /><select idref="V-286759" selected="true" /><select idref="V-286760" selected="true" /><select idref="V-286761" selected="true" /><select idref="V-286762" selected="true" /><select idref="V-286763" selected="true" /><select idref="V-286764" selected="true" /><select idref="V-286765" selected="true" /><select idref="V-286766" selected="true" /></Profile><Profile id="MAC-2_Sensitive"><title>II - Mission Support Sensitive</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-286728" selected="true" /><select idref="V-286729" selected="true" /><select idref="V-286730" selected="true" /><select idref="V-286731" selected="true" /><select idref="V-286732" selected="true" /><select idref="V-286733" selected="true" /><select idref="V-286734" selected="true" /><select idref="V-286735" selected="true" /><select idref="V-286736" selected="true" /><select idref="V-286737" selected="true" /><select idref="V-286738" selected="true" /><select idref="V-286739" selected="true" /><select idref="V-286740" selected="true" /><select idref="V-286741" selected="true" /><select idref="V-286742" selected="true" /><select idref="V-286743" selected="true" /><select idref="V-286744" selected="true" /><select idref="V-286745" selected="true" /><select idref="V-286746" selected="true" /><select idref="V-286747" selected="true" /><select idref="V-286748" selected="true" /><select idref="V-286749" selected="true" /><select idref="V-286750" selected="true" /><select idref="V-286751" selected="true" /><select idref="V-286752" selected="true" /><select idref="V-286753" selected="true" /><select idref="V-286754" selected="true" /><select idref="V-286755" selected="true" /><select idref="V-286756" selected="true" /><select idref="V-286757" selected="true" /><select idref="V-286758" selected="true" /><select idref="V-286759" selected="true" /><select idref="V-286760" selected="true" /><select idref="V-286761" selected="true" /><select idref="V-286762" selected="true" /><select idref="V-286763" selected="true" /><select idref="V-286764" selected="true" /><select idref="V-286765" selected="true" /><select idref="V-286766" selected="true" /></Profile><Profile id="MAC-3_Classified"><title>III - Administrative Classified</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-286728" selected="true" /><select idref="V-286729" selected="true" /><select idref="V-286730" selected="true" /><select idref="V-286731" selected="true" /><select idref="V-286732" selected="true" /><select idref="V-286733" selected="true" /><select idref="V-286734" selected="true" /><select idref="V-286735" selected="true" /><select idref="V-286736" selected="true" /><select idref="V-286737" selected="true" /><select idref="V-286738" selected="true" /><select idref="V-286739" selected="true" /><select idref="V-286740" selected="true" /><select idref="V-286741" selected="true" /><select idref="V-286742" selected="true" /><select idref="V-286743" selected="true" /><select idref="V-286744" selected="true" /><select idref="V-286745" selected="true" /><select idref="V-286746" selected="true" /><select idref="V-286747" selected="true" /><select idref="V-286748" selected="true" /><select idref="V-286749" selected="true" /><select idref="V-286750" selected="true" /><select idref="V-286751" selected="true" /><select idref="V-286752" selected="true" /><select idref="V-286753" selected="true" /><select idref="V-286754" selected="true" /><select idref="V-286755" selected="true" /><select idref="V-286756" selected="true" /><select idref="V-286757" selected="true" /><select idref="V-286758" selected="true" /><select idref="V-286759" selected="true" /><select idref="V-286760" selected="true" /><select idref="V-286761" selected="true" /><select idref="V-286762" selected="true" /><select idref="V-286763" selected="true" /><select idref="V-286764" selected="true" /><select idref="V-286765" selected="true" /><select idref="V-286766" selected="true" /></Profile><Profile id="MAC-3_Public"><title>III - Administrative Public</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-286728" selected="true" /><select idref="V-286729" selected="true" /><select idref="V-286730" selected="true" /><select idref="V-286731" selected="true" /><select idref="V-286732" selected="true" /><select idref="V-286733" selected="true" /><select idref="V-286734" selected="true" /><select idref="V-286735" selected="true" /><select idref="V-286736" selected="true" /><select idref="V-286737" selected="true" /><select idref="V-286738" selected="true" /><select idref="V-286739" selected="true" /><select idref="V-286740" selected="true" /><select idref="V-286741" selected="true" /><select idref="V-286742" selected="true" /><select idref="V-286743" selected="true" /><select idref="V-286744" selected="true" /><select idref="V-286745" selected="true" /><select idref="V-286746" selected="true" /><select idref="V-286747" selected="true" /><select idref="V-286748" selected="true" /><select idref="V-286749" selected="true" /><select idref="V-286750" selected="true" /><select idref="V-286751" selected="true" /><select idref="V-286752" selected="true" /><select idref="V-286753" selected="true" /><select idref="V-286754" selected="true" /><select idref="V-286755" selected="true" /><select idref="V-286756" selected="true" /><select idref="V-286757" selected="true" /><select idref="V-286758" selected="true" /><select idref="V-286759" selected="true" /><select idref="V-286760" selected="true" /><select idref="V-286761" selected="true" /><select idref="V-286762" selected="true" /><select idref="V-286763" selected="true" /><select idref="V-286764" selected="true" /><select idref="V-286765" selected="true" /><select idref="V-286766" selected="true" /></Profile><Profile id="MAC-3_Sensitive"><title>III - Administrative Sensitive</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-286728" selected="true" /><select idref="V-286729" selected="true" /><select idref="V-286730" selected="true" /><select idref="V-286731" selected="true" /><select idref="V-286732" selected="true" /><select idref="V-286733" selected="true" /><select idref="V-286734" selected="true" /><select idref="V-286735" selected="true" /><select idref="V-286736" selected="true" /><select idref="V-286737" selected="true" /><select idref="V-286738" selected="true" /><select idref="V-286739" selected="true" /><select idref="V-286740" selected="true" /><select idref="V-286741" selected="true" /><select idref="V-286742" selected="true" /><select idref="V-286743" selected="true" /><select idref="V-286744" selected="true" /><select idref="V-286745" selected="true" /><select idref="V-286746" selected="true" /><select idref="V-286747" selected="true" /><select idref="V-286748" selected="true" /><select idref="V-286749" selected="true" /><select idref="V-286750" selected="true" /><select idref="V-286751" selected="true" /><select idref="V-286752" selected="true" /><select idref="V-286753" selected="true" /><select idref="V-286754" selected="true" /><select idref="V-286755" selected="true" /><select idref="V-286756" selected="true" /><select idref="V-286757" selected="true" /><select idref="V-286758" selected="true" /><select idref="V-286759" selected="true" /><select idref="V-286760" selected="true" /><select idref="V-286761" selected="true" /><select idref="V-286762" selected="true" /><select idref="V-286763" selected="true" /><select idref="V-286764" selected="true" /><select idref="V-286765" selected="true" /><select idref="V-286766" selected="true" /></Profile><Group id="V-286728"><title>SRG-APP-000001-AS-000001</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286728r1291347_rule" weight="10.0" severity="medium"><version>HZNV-8X-000001</version><title>The Horizon Connection Server must limit the number of concurrent client sessions.</title><description>&lt;VulnDiscussion&gt;The maxConnections setting limits the maximum number of concurrent SSL Gateway connections accepted by a Horizon Connection Server. 
+
+Limiting concurrent connections helps protect the server from resource exhaustion and reduces the potential impact of denial-of-service conditions by preventing the server from accepting more simultaneous connections than it is designed to handle.
+
+Satisfies: SRG-APP-000001-AS-000001, SRG-APP-000435-AS-000163&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Connection Server</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Connection Server</dc:subject><dc:identifier>5772</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000054</ident><ident system="http://cyber.mil/cci">CCI-002385</ident><fixtext fixref="F-91315r1291346_fix">If the "HTTP(S) Secure Tunnel" option is not enabled in the Horizon Connection Server configuration, this requirement is not applicable.
+
+1. On the Horizon Connection Server, navigate to:
+
+&lt;install_directory&gt;\sslgateway\conf
+
+2. Open the "locked.properties" file in a text editor or create it if it does not exist.
+
+3. If the "maxConnections setting" is present and exceeds "4000", configure it to a value no greater than "4000". 
+
+The default value of "2000" should be retained unless additional capacity is required and documented. If a higher capacity is necessary, configure:
+
+maxConnections=&lt;value&gt;
+(where &lt;value&gt; is greater than "2000" but not greater than "4000")
+
+4. Save and close the file. 
+
+5. Restart the Omnissa Horizon Connection Server service for changes to take effect.</fixtext><fix id="F-91315r1291346_fix" /><check system="C-91410r1291345_chk"><check-content-ref href="Omnissa_Horizon_Connection_Server_STIG.xml" name="M" /><check-content>If the "HTTP(S) Secure Tunnel" option is not enabled in the Horizon Connection Server configuration, this requirement is not applicable.
+
+1. On the Horizon Connection Server, navigate to:
+
+&lt;install_directory&gt;\sslgateway\conf
+
+Note: &lt;install_directory&gt; defaults to "%PROGRAMFILES%\Omnissa\Horizon\Server" unless changed during installation.
+
+2. Verify the file "locked.properties" exists.
+
+If the "locked.properties" file does not exist, this is a finding.
+
+3. Open "locked.properties" in a text editor. Review the following additional setting if present:
+
+maxConnections
+
+If "maxConnections" is present and is set to a value greater than "4000", this is a finding.
+
+(Note: The "maxConnections" setting can be higher than the default of 2000 [up to a maximum of 4000] to support larger Horizon deployments.)</check-content></check></Rule></Group><Group id="V-286729"><title>SRG-APP-000014-AS-000009</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286729r1294272_rule" weight="10.0" severity="high"><version>HZNV-8X-000002</version><title>The Horizon Connection Server must use encryption strength in accordance with the categorization of the management data during remote access management sessions.</title><description>&lt;VulnDiscussion&gt;Preventing the disclosure of transmitted information requires that the application server take measures to employ strong cryptographic mechanisms to protect the information during transmission. This is usually achieved through the use of Transport Layer Security (TLS).
+
+TLS must be enabled and non-FIPS-approved SSL versions must be disabled. NIST SP 800-52 specifies the preferred configurations for government systems.
+
+According to NIST and as of publication, TLS 1.1 must not be used and TLS 1.2 must be configured.
+
+Note: Mandating TLS 1.2 may affect certain client types. Test and implement carefully.
+
+Satisfies: SRG-APP-000014-AS-000009, SRG-APP-000439-AS-000155, SRG-APP-000440-AS-000167, SRG-APP-000442-AS-000259&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Connection Server</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Connection Server</dc:subject><dc:identifier>5772</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000068</ident><ident system="http://cyber.mil/cci">CCI-002418</ident><ident system="http://cyber.mil/cci">CCI-002421</ident><ident system="http://cyber.mil/cci">CCI-002422</ident><fixtext fixref="F-91316r1294271_fix">If the "HTTP(S) Secure Tunnel" option is not enabled in the Horizon Connection Server configuration, this requirement is not applicable.
+
+1. On the Horizon Connection Server, navigate to:
+
+&lt;install_directory&gt;\sslgateway\conf
+
+2. Open the "locked.properties" file in a text editor or create it if it does not exist.
+
+3. Add or change the following lines:
+
+secureProtocols.1=TLSv1.2
+preferredSecureProtocol=TLSv1.2
+
+4. Save and close the file. 
+
+5. Restart the Omnissa Horizon Connection Server service for changes to take effect.</fixtext><fix id="F-91316r1294271_fix" /><check system="C-91411r1291348_chk"><check-content-ref href="Omnissa_Horizon_Connection_Server_STIG.xml" name="M" /><check-content>If the "HTTP(S) Secure Tunnel" option is not enabled in the Horizon Connection Server configuration, this requirement is not applicable.
+
+1. On the Horizon Connection Server, navigate to:
+
+&lt;install_directory&gt;\sslgateway\conf
+
+Note: "&lt;install_directory&gt;" defaults to "%PROGRAMFILES%\Omnissa\Horizon\Server" unless changed during installation.
+
+2. Verify the file "locked.properties" exists.
+
+If the "locked.properties" file does not exist, this is a finding.
+
+3. Open "locked.properties" in a text editor. 
+
+4. Find the "secureProtocols.1" and "preferredSecureProtocol" settings. Verify they are set as follows:
+
+secureProtocols.1=TLSv1.2
+preferredSecureProtocol=TLSv1.2
+
+If the "secureProtocols.1" and "preferredSecureProtocol" are not exactly as above, this is a finding.</check-content></check></Rule></Group><Group id="V-286730"><title>SRG-APP-000015-AS-000010</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286730r1291353_rule" weight="10.0" severity="medium"><version>HZNV-8X-000003</version><title>The Horizon Connection Server must be configured to only support TLS 1.2 connections.</title><description>&lt;VulnDiscussion&gt;Preventing the disclosure of transmitted information requires that the application server take measures to employ strong cryptographic mechanisms to protect the information during transmission. This is usually achieved through the use of Transport Layer Security (TLS).
+
+TLS must be enabled and non-FIPS-approved SSL versions must be disabled. NIST SP 800-52 specifies the preferred configurations for government systems.
+
+According to NIST and as of publication, TLS 1.1 must not be used and TLS 1.2 must be configured.
+
+Note: Mandating TLS 1.2 may affect certain client types. Test and implement carefully.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Connection Server</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Connection Server</dc:subject><dc:identifier>5772</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-001453</ident><fixtext fixref="F-91317r1291352_fix">If the "HTTP(S) Secure Tunnel" option is not enabled in the Horizon Connection Server configuration, this requirement is not applicable.
+
+1. On the Horizon Connection Server, navigate to:
+
+&lt;install_directory&gt;\sslgateway\conf
+
+2. Open the "locked.properties" file in a text editor or create it if it does not exist.
+
+3. Remove any "secureProtocols.2", "secureProtocols.3", and "preferredSecureProtocol" setting. 
+
+4. Save and close the file. 
+
+5. Restart the Omnissa Horizon Connection Server service for changes to take effect.</fixtext><fix id="F-91317r1291352_fix" /><check system="C-91412r1291351_chk"><check-content-ref href="Omnissa_Horizon_Connection_Server_STIG.xml" name="M" /><check-content>If the "HTTP(S) Secure Tunnel" option is not enabled in the Horizon Connection Server configuration, this requirement is not applicable.
+
+1. On the Horizon Connection Server, navigate to:
+
+&lt;install_directory&gt;\sslgateway\conf
+
+Note: "&lt;install_directory&gt;" defaults to "%PROGRAMFILES%\Omnissa\Horizon\Server" unless changed during installation.
+
+2. Verify the file "locked.properties" exists.
+
+If the "locked.properties" file does not exist, this is a finding.
+
+3. Open "locked.properties" in a text editor.
+
+If there is a "secureProtocols.2" or "secureProtocols.3" setting, this is a finding.</check-content></check></Rule></Group><Group id="V-286731"><title>SRG-APP-000016-AS-000013</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286731r1291356_rule" weight="10.0" severity="medium"><version>HZNV-8X-000004</version><title>The Horizon Connection Server must be configured to use debug level logging.</title><description>&lt;VulnDiscussion&gt;To ensure that all security-relevant information and events are logged, the Horizon Connection Server must be configured to the "debug" logging level. This is the default value, but because it can be changed to other levels, this configuration must be verified and maintained.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Connection Server</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Connection Server</dc:subject><dc:identifier>5772</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000067</ident><fixtext fixref="F-91318r1291355_fix">1. On the Horizon Connection Server, open the Start menu.
+
+2. Find and launch the "Set Horizon Connection Server Log Levels" shortcut. The precise location will vary depending on the Windows Server version and Start menu options.
+
+3. In the resulting command window, select option 2, "View Debug".
+
+4. Press any key to exit the command prompt window.</fixtext><fix id="F-91318r1291355_fix" /><check system="C-91413r1291354_chk"><check-content-ref href="Omnissa_Horizon_Connection_Server_STIG.xml" name="M" /><check-content>1. On the Horizon Connection Server, launch the Registry Editor.
+
+2. Traverse the registry tree to "HKEY_LOCAL_MACHINE\Software\Omnissa\Horizon".
+
+3. Locate the "DebugEnabled" key.
+
+If "DebugEnabled" does not exist, this is a finding.
+
+If "DebugEnabled" exists and does not have a value of "true", this is a finding.</check-content></check></Rule></Group><Group id="V-286732"><title>SRG-APP-000033-AS-000024</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286732r1294274_rule" weight="10.0" severity="medium"><version>HZNV-8X-000005</version><title>The Horizon Connection Server administrators must be limited in terms of quantity, scope, and permissions.</title><description>&lt;VulnDiscussion&gt;Role-based access and least privilege are two fundamental security concepts that must be properly implemented in Horizon Connection Server to ensure the correct users and groups have the appropriate permissions on the relevant objects.
+
+Horizon Connection Server allows for assigning roles (predefined sets of permissions) to specific users and groups on a specific Access Group (set of objects).
+
+Administrators must ensure that minimal permissions are assigned to the correct entities, in the right scope, and that the permissions remain unchanged over time.
+
+Satisfies: SRG-APP-000033-AS-000024, SRG-APP-000118-AS-000078, SRG-APP-000121-AS-000081, SRG-APP-000122-AS-000082, SRG-APP-000123-AS-000083, SRG-APP-000290-AS-000174, SRG-APP-000315-AS-000094, SRG-APP-000340-AS-000185, SRG-APP-000380-AS-000088&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Connection Server</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Connection Server</dc:subject><dc:identifier>5772</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000213</ident><ident system="http://cyber.mil/cci">CCI-000162</ident><ident system="http://cyber.mil/cci">CCI-001493</ident><ident system="http://cyber.mil/cci">CCI-001494</ident><ident system="http://cyber.mil/cci">CCI-001495</ident><ident system="http://cyber.mil/cci">CCI-001496</ident><ident system="http://cyber.mil/cci">CCI-002314</ident><ident system="http://cyber.mil/cci">CCI-002235</ident><ident system="http://cyber.mil/cci">CCI-001813</ident><fixtext fixref="F-91319r1294273_fix">1. Log in to the Horizon Connection Server Console.
+
+2. From the left pane, navigate to Settings &gt;&gt; Administrators.
+
+3. To remove users or groups:
+
+a. In the right pane, from the "Administrators and Groups" tab, select the unnecessary users or groups in the left pane and click the "Remove" button.
+
+b. Click "OK" to confirm removal.
+
+4. To modify assigned permissions:
+
+a. In the right pane, from the "Administrators and Groups" tab, select the appropriate user or group in the left pane.
+
+b. In the right pane, select the role to remove and click "Remove Permissions".
+
+c. Click "OK" to confirm removal.</fixtext><fix id="F-91319r1294273_fix" /><check system="C-91414r1291357_chk"><check-content-ref href="Omnissa_Horizon_Connection_Server_STIG.xml" name="M" /><check-content>1. Log in to the Horizon Connection Server Console.
+
+2. From the left pane, navigate to Settings &gt;&gt; Administrators.
+
+3. In the right pane, click the "Administrators and Groups" tab. 
+
+4. Review each user and group in the left pane and their associated role in the far right pane.
+
+5. Permissions must be as restrictive as possible and their scope (Access Group) as limited as possible. Verify no user or group has unnecessary permissions and that their Access Group is appropriately limited. Pay special attention to the "Local Administrator" and "Administrator" roles on the root Access Group, as those roles have total control over the local and global environment, respectively. Anyone with any administrative role can log in to the Console and view potentially sensitive configurations, system details, and events.
+
+If any user or group has permissions that are more permissive than the minimum necessary, this is a finding.</check-content></check></Rule></Group><Group id="V-286733"><title>SRG-APP-000068-AS-000035</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286733r1291362_rule" weight="10.0" severity="medium"><version>HZNV-8X-000006</version><title>The Horizon Connection Server user interface must display the Standard Mandatory DoW Notice and Consent Banner before granting access to the system.</title><description>&lt;VulnDiscussion&gt;Application servers are required to display the Standard Mandatory DoW Notice and Consent Banner before granting access to the system management interface, providing privacy and security notices consistent with applicable federal laws, Executive Orders, directives, policies, regulations, standards, and guidance that states that: 
+
+(i) users are accessing a U.S. government information system; 
+(ii) system usage may be monitored, recorded, and subject to audit; 
+(iii) unauthorized use of the system is prohibited and subject to criminal and civil penalties; and 
+(iv) the use of the system indicates consent to monitoring and recording.
+
+System use notification messages can be implemented in the form of warning banners displayed when individuals log on to the information system. 
+
+System use notification is intended only for information system access including an interactive logon interface with a human user and is not required when an interactive interface does not exist. 
+
+Use this banner for desktops, laptops, and other devices accommodating banners of 1300 characters. The banner must be implemented as a click-through banner at logon (to the extent permitted by the operating system), meaning it prevents further activity on the information system unless and until the user executes a positive action to manifest agreement by clicking on a box indicating "OK".
+
+"You are accessing a U.S. Government (USG) Information System (IS) that is provided for USG-authorized use only.
+By using this IS (which includes any device attached to this IS), you consent to the following conditions:
+-The USG routinely intercepts and monitors communications on this IS for purposes including, but not limited to, penetration testing, COMSEC monitoring, network operations and defense, personnel misconduct (PM), law enforcement (LE), and counterintelligence (CI) investigations.
+-At any time, the USG may inspect and seize data stored on this IS.
+-Communications using, or data stored on, this IS are not private, are subject to routine monitoring, interception, and search, and may be disclosed or used for any USG-authorized purpose.
+-This IS includes security measures (e.g., authentication and access controls) to protect USG interests--not for your personal benefit or privacy.
+-Notwithstanding the above, using this IS does not constitute consent to PM, LE or CI investigative searching or monitoring of the content of privileged communications, or work product, related to personal representation or services by attorneys, psychotherapists, or clergy, and their assistants. Such communications and work product are private and confidential. See User Agreement for details."&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Connection Server</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Connection Server</dc:subject><dc:identifier>5772</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000048</ident><fixtext fixref="F-91320r1291361_fix">1. Log in to the Horizon Connection Server Console.
+
+2. From the left pane, navigate to Settings &gt;&gt; Global Settings.
+
+3. In the right pane, click the "General Settings" tab.
+
+4. Click "Edit".
+
+5. Scroll down to "Client Settings".
+
+6. Verify the box next to "Display a Pre-Login Message" is checked.
+
+7. In the "Display a Pre-Login Message" field, supply the Standard Mandatory DoW Notice and Consent Banner text:
+
+"You are accessing a U.S. Government (USG) Information System (IS) that is provided for USG-authorized use only.
+By using this IS (which includes any device attached to this IS), you consent to the following conditions:
+-The USG routinely intercepts and monitors communications on this IS for purposes including, but not limited to, penetration testing, COMSEC monitoring, network operations and defense, personnel misconduct (PM), law enforcement (LE), and counterintelligence (CI) investigations.
+-At any time, the USG may inspect and seize data stored on this IS.
+-Communications using, or data stored on, this IS are not private, are subject to routine monitoring, interception, and search, and may be disclosed or used for any USG-authorized purpose.
+-This IS includes security measures (e.g., authentication and access controls) to protect USG interests--not for your personal benefit or privacy.
+-Notwithstanding the above, using this IS does not constitute consent to PM, LE or CI investigative searching or monitoring of the content of privileged communications, or work product, related to personal representation or services by attorneys, psychotherapists, or clergy, and their assistants. Such communications and work product are private and confidential. See User Agreement for details."
+
+8. Click "OK".</fixtext><fix id="F-91320r1291361_fix" /><check system="C-91415r1291360_chk"><check-content-ref href="Omnissa_Horizon_Connection_Server_STIG.xml" name="M" /><check-content>1. Log in to the Horizon Connection Server Console.
+
+2. From the left pane, navigate to Settings &gt;&gt; Global Settings.
+
+3. In the right pane, click the "General Settings" tab and locate "Display a Pre-Login Message" check box under "Client Settings".
+
+If "Display a Pre-Login Message" is not checked, this is a finding.
+
+If the "Display a Pre-Login Message" field does not contain the Standard Mandatory DoW Notice and Consent Banner text, this is a finding.</check-content></check></Rule></Group><Group id="V-286734"><title>SRG-APP-000089-AS-000050</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286734r1291648_rule" weight="10.0" severity="medium"><version>HZNV-8X-000010</version><title>The Horizon Connection Server must be configured with an events database.</title><description>&lt;VulnDiscussion&gt;The Horizon Connection Server stores application level events and actions in a dedicated database rather than log files. This makes day-to-day administration easier while off-loading these events to a separate system for resiliency.
+
+An events database is configured after Connection Server deployment. It must only be configured one time, even in the case of multiple grouped Connection Servers, as the configuration will be applied to the other servers automatically.
+
+Satisfies: SRG-APP-000089-AS-000050, SRG-APP-000091-AS-000052, SRG-APP-000092-AS-000053, SRG-APP-000095-AS-000056, SRG-APP-000096-AS-000059, SRG-APP-000097-AS-000060, SRG-APP-000098-AS-000061, SRG-APP-000099-AS-000062, SRG-APP-000100-AS-000063, SRG-APP-000101-AS-000072, SRG-APP-000266-AS-000168, SRG-APP-000343-AS-000030, SRG-APP-000495-AS-000220, SRG-APP-000499-AS-000224, SRG-APP-000503-AS-000228, SRG-APP-000504-AS-000229, SRG-APP-000505-AS-000230, SRG-APP-000509-AS-000234&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Connection Server</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Connection Server</dc:subject><dc:identifier>5772</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000169</ident><ident system="http://cyber.mil/cci">CCI-000172</ident><ident system="http://cyber.mil/cci">CCI-001464</ident><ident system="http://cyber.mil/cci">CCI-000130</ident><ident system="http://cyber.mil/cci">CCI-000131</ident><ident system="http://cyber.mil/cci">CCI-000132</ident><ident system="http://cyber.mil/cci">CCI-000133</ident><ident system="http://cyber.mil/cci">CCI-000134</ident><ident system="http://cyber.mil/cci">CCI-001487</ident><ident system="http://cyber.mil/cci">CCI-000135</ident><ident system="http://cyber.mil/cci">CCI-001312</ident><ident system="http://cyber.mil/cci">CCI-002234</ident><fixtext fixref="F-91321r1291364_fix">1. Log in to the Horizon Connection Server Console.
+
+2. From the left pane, navigate to Settings &gt;&gt; Event Configuration.
+
+3. In the right pane, under "Event Database", click "Edit" and enter the necessary database information in the fields provided.
+
+4. Click "OK".
+
+Note: Horizon Connection Server supports MSSQL, Oracle, and PostgreSQL database types. Consult Omnissa documentation for more detailed database setup information and minimum required privileges.</fixtext><fix id="F-91321r1291364_fix" /><check system="C-91416r1291363_chk"><check-content-ref href="Omnissa_Horizon_Connection_Server_STIG.xml" name="M" /><check-content>1. Log in to the Horizon Connection Server Console.
+
+2. From the left pane, navigate to Monitor &gt;&gt; Events.
+
+If the right pane is empty or shows "Events DB is not configured", this is a finding.</check-content></check></Rule></Group><Group id="V-286735"><title>SRG-APP-000149-AS-000102</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286735r1291368_rule" weight="10.0" severity="high"><version>HZNV-8X-000039</version><title>The Horizon Connection Server must use multifactor authentication (MFA) for network access to privileged accounts.</title><description>&lt;VulnDiscussion&gt;MFA creates a layered defense and makes it more difficult for an unauthorized person to access the application server. If one factor is compromised or broken, the attacker still has at least one more barrier to breach before successfully breaking into the target. Unlike a simple username/password scenario where the attacker could gain access by knowing both the username and password without the user knowing their account was compromised, multifactor authentication adds the requirement that the attacker must have something from the user, such as a token, or to biometrically be the user.
+
+MFA is defined as: using two or more factors to achieve authentication. 
+
+Factors include: 
+(i) something a user knows (e.g., password/PIN); 
+(ii) something a user has (e.g., cryptographic identification device, token); or 
+(iii) something a user is (e.g., biometric). A CAC or PKI Hardware Token meets this definition.
+
+A privileged account is defined as an information system account with authorizations of a privileged user. These accounts would be capable of accessing the web management interface.
+
+When accessing the application server via a network connection, administrative access to the application server must be PKI Hardware Token enabled.
+
+Satisfies: SRG-APP-000149-AS-000102, SRG-APP-000080-AS-000045, SRG-APP-000151-AS-000103, SRG-APP-000153-AS-000104, SRG-APP-000177-AS-000126, SRG-APP-000391-AS-000239, SRG-APP-000392-AS-000240, SRG-APP-000403-AS-000248, SRG-APP-000820-AS-000170, SRG-APP-000825-AS-000180&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Connection Server</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Connection Server</dc:subject><dc:identifier>5772</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000765</ident><ident system="http://cyber.mil/cci">CCI-000166</ident><ident system="http://cyber.mil/cci">CCI-004045</ident><ident system="http://cyber.mil/cci">CCI-000187</ident><ident system="http://cyber.mil/cci">CCI-001953</ident><ident system="http://cyber.mil/cci">CCI-001954</ident><ident system="http://cyber.mil/cci">CCI-002010</ident><ident system="http://cyber.mil/cci">CCI-004046</ident><ident system="http://cyber.mil/cci">CCI-004047</ident><fixtext fixref="F-91322r1291367_fix">1. Log in to the Horizon Connection Server Console.
+
+2. From the left pane, navigate to Settings &gt;&gt; Servers.
+
+3. In the right pane, select the "Connection Servers" tab. For each connection server listed, select the server and click "Edit".
+
+4. Click the "Authentication" tab and scroll down to "Horizon Administrator Authentication".
+
+5. Verify the value in the drop-down menu under "Smart card authentication for administrators" is set to "Required".
+
+6. Click "OK".</fixtext><fix id="F-91322r1291367_fix" /><check system="C-91417r1291366_chk"><check-content-ref href="Omnissa_Horizon_Connection_Server_STIG.xml" name="M" /><check-content>1. Log in to the Horizon Connection Server Console.
+
+2. From the left pane, navigate to Settings &gt;&gt; Servers.
+
+3. In the right pane, select the "Connection Servers" tab. For each connection server listed, select the server and click "Edit".
+
+4. Click the "Authentication" tab and scroll down to "Horizon Administrator Authentication".
+
+5. Find the currently configured value in the drop-down menu under "Smart card authentication for administrators".
+
+If "Smart card authentication for administrators" is not set to "Required", this is a finding.</check-content></check></Rule></Group><Group id="V-286736"><title>SRG-APP-000172-AS-000120</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286736r1291650_rule" weight="10.0" severity="medium"><version>HZNV-8X-000045</version><title>The Horizon Connection Server must only allow HTTPS connections.</title><description>&lt;VulnDiscussion&gt;If HTTP connections are permitted, authentication credentials, session information, administrative data, and other sensitive communications may be transmitted without encryption. Unencrypted communications are susceptible to eavesdropping, man-in-the-middle attacks, session hijacking, and data manipulation by malicious actors with access to the network path.
+
+The Horizon Connection Server includes an optional configuration that can enable HTTP connectivity for specialized deployment scenarios, such as certain TLS off-load architectures. However, HTTP is not required for normal operation and does not provide the confidentiality and integrity protections necessary for DoW environments. Additionally, authentication mechanisms such as common access card (CAC)/Personal Identity Verification (PIV) authentication require TLS-protected communications and are not supported over HTTP connections.
+
+To ensure the confidentiality and integrity of information transmitted between clients and the Horizon Connection Server, only HTTPS connections must be permitted. Organizations must verify that HTTP access is disabled and that all client communications are protected using approved TLS protocols and cryptographic mechanisms. This http interface is not present in the default configuration but this must be verified and maintained over time.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Connection Server</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Connection Server</dc:subject><dc:identifier>5772</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000197</ident><fixtext fixref="F-91323r1291370_fix">If the "HTTP(S) Secure Tunnel" option is not enabled in the Horizon Connection Server configuration, this requirement is not applicable.
+
+1. On the Horizon Connection Server, navigate to:
+
+&lt;install_directory&gt;\sslgateway\conf
+
+2. Open the "locked.properties" file in a text editor or create it if it does not exist.
+
+3. Open "locked.properties" in a text editor. Remove any "serverProtocol" setting or set it to: serverProtocol=https
+
+4. Save and close the file. 
+
+5. Restart the Omnissa Horizon Connection Server service for changes to take effect.</fixtext><fix id="F-91323r1291370_fix" /><check system="C-91418r1291649_chk"><check-content-ref href="Omnissa_Horizon_Connection_Server_STIG.xml" name="M" /><check-content>If the "HTTP(S) Secure Tunnel" option is not enabled in the Horizon Connection Server configuration, this requirement is not applicable.
+
+1. On the Horizon Connection Server, navigate to:
+
+&lt;install_directory&gt;\sslgateway\conf
+
+Note: "&lt;install_directory&gt;" defaults to "%PROGRAMFILES%\Omnissa\Horizon\Server" unless changed during installation.
+
+2. Verify the file "locked.properties" exists.
+
+If the "locked.properties" file does not exist, this is a finding.
+
+3. Open "locked.properties" in a text editor. Find the "serverProtocol" setting. Verify it is set as follows:
+
+serverProtocol=https
+
+If "serverProtocol" is present and not set as above, this is a finding.
+
+If "serverProtocol" is not present, this is not a finding.</check-content></check></Rule></Group><Group id="V-286737"><title>SRG-APP-000175-AS-000124</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286737r1291374_rule" weight="10.0" severity="medium"><version>HZNV-8X-000047</version><title>The Horizon Connection Server must perform full path validation on server-to-server TLS connection certificates.</title><description>&lt;VulnDiscussion&gt;The Horizon Connection Server performs certificate revocation checking on its own certificate and on those of the security servers paired to it. Each instance also checks the certificates of vCenter and VDI machines whenever it establishes a connection to them. If a SAML 2.0 authenticator is configured for use by a connection server instance, the connection server also performs certificate revocation checking on the SAML 2.0 server certificate.
+
+By default, all certificates in the chain are checked except the root certificate. This must be changed so that the full path, including the root, is validated.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Connection Server</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Connection Server</dc:subject><dc:identifier>5772</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000185</ident><fixtext fixref="F-91324r1291373_fix">1. On the Horizon Connection Server, launch the Registry Editor.
+
+2. Traverse the registry tree to "HKEY_LOCAL_MACHINE\Software\Omnissa\Horizon\Security".
+
+3. If the "CertificateRevocationCheckType" key exists:
+
+a. Right-click "CertificateRevocationCheckType", select "Modify...", and set the value to "3".
+
+b. Click "OK".
+
+4. If the "CertificateRevocationCheckType" key does not exist:
+
+a. Right-click on the "Security" folder and select "New", then "String Value".
+
+b. Set the name to "CertificateRevocationCheckType".
+
+c. Right-click "CertificateRevocationCheckType", select "Modify..." and set the value to "3".
+
+d. Click "OK".
+
+5. Restart the Omnissa Horizon Connection Server service for changes to take effect.</fixtext><fix id="F-91324r1291373_fix" /><check system="C-91419r1291372_chk"><check-content-ref href="Omnissa_Horizon_Connection_Server_STIG.xml" name="M" /><check-content>1. On the Horizon Connection Server, launch the Registry Editor.
+
+2. Traverse the registry tree to "HKEY_LOCAL_MACHINE\Software\Omnissa\Horizon\Security".
+
+3. Locate the "CertificateRevocationCheckType" key.
+
+If the "CertificateRevocationCheckType" key does not exist, this is a finding.
+
+If the "CertificateRevocationCheckType" key does not have a value of "3", this is a finding.</check-content></check></Rule></Group><Group id="V-286738"><title>SRG-APP-000179-AS-000129</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286738r1294276_rule" weight="10.0" severity="high"><version>HZNV-8X-000051</version><title>The Horizon Connection Server must only use FIPS 140-3-validated cryptographic modules.</title><description>&lt;VulnDiscussion&gt;Encryption is only as good as the encryption modules used. Unapproved cryptographic module algorithms cannot be verified and cannot be relied upon to provide confidentiality or integrity, and DoW data may be compromised due to weak algorithms or poor implementation.
+
+The Horizon Connection Server can be configured to exclusively use FIPS 140-3 validated cryptographic modules but only at installation time, not post deployment. Reference Omnissa documentation for up-to-date requirements for enabling FIPS in Omnissa Horizon.
+
+Satisfies: SRG-APP-000179-AS-000129, SRG-APP-000224-AS-000152, SRG-APP-000416-AS-000140, SRG-APP-000439-AS-000274&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Connection Server</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Connection Server</dc:subject><dc:identifier>5772</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000803</ident><ident system="http://cyber.mil/cci">CCI-001188</ident><ident system="http://cyber.mil/cci">CCI-002450</ident><ident system="http://cyber.mil/cci">CCI-002418</ident><fixtext fixref="F-91325r1294275_fix">1. FIPS mode can only be implemented during installation.
+
+2. Redeploy the virtual machine and install the Horizon Connection Server with the FIPS mode option selected.
+
+Note: The Connection Server can only be installed in FIPS mode if Windows Server itself is running in FIPS mode. If not installed in FIPS mode initially, the recommendation is to redeploy the virtual machine, enable FIPS mode in Windows, and install the connection server rather than uninstalling and reinstalling the connection server software, as LDAP issues may occur if reinstalling the software with a different FIPS setting.</fixtext><fix id="F-91325r1294275_fix" /><check system="C-91420r1291375_chk"><check-content-ref href="Omnissa_Horizon_Connection_Server_STIG.xml" name="M" /><check-content>1. On the Horizon Connection Server, launch the Registry Editor.
+
+2. Traverse the registry tree to "HKEY_LOCAL_MACHINE\Software\Omnissa\Horizon".
+
+3. Locate the "FipsMode" key.
+
+If "FipsMode" does not exist, this is a finding.
+
+If "FipsMode" does not have a value of "1", this is a finding.</check-content></check></Rule></Group><Group id="V-286739"><title>SRG-APP-000220-AS-000148</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286739r1291380_rule" weight="10.0" severity="medium"><version>HZNV-8X-000056</version><title>The Horizon Connection Server must time out idle administrative sessions after 15 minutes or less.</title><description>&lt;VulnDiscussion&gt;If communication sessions remain open for extended periods of time, even when unused, there is the potential for an adversary to hijack the session and use it to gain access to the system.
+
+Horizon Connection Server administrative sessions can and must be limited in the amount of idle time that will be allowed before an automatic logoff occurs. By default, 30 minutes of idle time is allowed, but this must be changed to 15 minutes or less (but not 0) for systems on a DoW network. This configuration must be verified and maintained over time.
+
+Satisfies: SRG-APP-000220-AS-000148, SRG-APP-000295-AS-000263&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Connection Server</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Connection Server</dc:subject><dc:identifier>5772</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-001185</ident><ident system="http://cyber.mil/cci">CCI-002361</ident><fixtext fixref="F-91326r1291379_fix">1. Log in to the Horizon Connection Server Console.
+
+2. From the left pane, navigate to Settings &gt;&gt; Global Settings.
+
+3. In the right pane, click the "General Settings" tab.
+
+4. Click "Edit".
+
+5. Under "Horizon Console Settings", set the "Horizon Console Idle Session Timeout" value to "15" (or less), but not "0".
+
+6. Click "OK".</fixtext><fix id="F-91326r1291379_fix" /><check system="C-91421r1291378_chk"><check-content-ref href="Omnissa_Horizon_Connection_Server_STIG.xml" name="M" /><check-content>1. Log in to the Horizon Connection Server Console.
+
+2. From the left pane, navigate to Settings &gt;&gt; Global Settings.
+
+3. In the right pane, locate "Horizon Console Idle Session Timeout" under "Horizon Console Settings".
+
+If the "Horizon Console Idle Session Timeout" value is set to more than "15" or "0", this is a finding.</check-content></check></Rule></Group><Group id="V-286740"><title>SRG-APP-000267-AS-000170</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286740r1291655_rule" weight="10.0" severity="medium"><version>HZNV-8X-000068</version><title>The Horizon Connection Server must protect log files from unauthorized access.</title><description>&lt;VulnDiscussion&gt;Error logs can contain sensitive information about system errors and system architecture that need to be protected from unauthorized access and modification.
+
+By default, Horizon Connection Server logs are only accessible to local Windows administrators. This configuration must be verified and maintained.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Connection Server</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Connection Server</dc:subject><dc:identifier>5772</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-001314</ident><fixtext fixref="F-91327r1291382_fix">1. On the Horizon Connection Server, navigate to: 
+
+%PROGRAMDATA%\Omnissa\Horizon.
+
+2. Right-click the "logs" folder and select "Properties".
+
+3. Click the "Security" tab.
+
+4. Click "Edit".
+
+5. Highlight any groups or users that are not built-in system administrative accounts or the local "Administrators" group.
+
+6. Click "Remove".
+
+7. Click "OK".
+
+8. Click "OK".</fixtext><fix id="F-91327r1291382_fix" /><check system="C-91422r1291381_chk"><check-content-ref href="Omnissa_Horizon_Connection_Server_STIG.xml" name="M" /><check-content>1. On the Horizon Connection Server, navigate to:
+
+%PROGRAMDATA%\Omnissa\Horizon
+
+2. Right-click the "logs" folder and select "Properties".
+
+3. Click the "Security" tab.
+
+4. By default, only built-in system accounts such as "SYSTEM" and "NETWORK SERVICE" and the local "Administrators" group have access to the "logs" folder.
+
+If any other groups or users have any permissions on this folder, this is a finding.</check-content></check></Rule></Group><Group id="V-286741"><title>SRG-APP-000358-AS-000064</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286741r1291386_rule" weight="10.0" severity="medium"><version>HZNV-8X-000081</version><title>The Horizon Connection Server must off-load events to a central log server in real time.</title><description>&lt;VulnDiscussion&gt;Information system logging capability is critical for accurate forensic analysis. Centralized management of log records provides for efficiency in maintenance and management of records, as well as the backup and archiving of those records.
+
+The Horizon Connection Server can be configured to ship all events to a syslog receiver. Multiple servers can be configured but only the User Datagram Protocol (UDP) is supported at this time.
+
+Satisfies: SRG-APP-000358-AS-000064, SRG-APP-000108-AS-000067, SRG-APP-000125-AS-000084, SRG-APP-000126-AS-000085, SRG-APP-000360-AS-000066, SRG-APP-000515-AS-000203, SRG-APP-000795-AS-000130, SRG-APP-000181-AS-000255&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Connection Server</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Connection Server</dc:subject><dc:identifier>5772</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-001851</ident><ident system="http://cyber.mil/cci">CCI-000139</ident><ident system="http://cyber.mil/cci">CCI-001348</ident><ident system="http://cyber.mil/cci">CCI-001350</ident><ident system="http://cyber.mil/cci">CCI-001858</ident><ident system="http://cyber.mil/cci">CCI-003831</ident><ident system="http://cyber.mil/cci">CCI-001876</ident><fixtext fixref="F-91328r1291385_fix">1. Log in to the Horizon Connection Server Console.
+
+2. From the left pane, navigate to Settings &gt;&gt; Event Configuration.
+
+3. In the right pane, under "Syslog", click "Add".
+
+4. Enter the address of the central log server and configure the port as necessary.
+
+5. Click "OK".
+
+6. Repeat for other Connection Servers as applicable.</fixtext><fix id="F-91328r1291385_fix" /><check system="C-91423r1291384_chk"><check-content-ref href="Omnissa_Horizon_Connection_Server_STIG.xml" name="M" /><check-content>1. Log in to the Horizon Connection Server Console.
+
+2. From the left pane, navigate to Settings &gt;&gt; Event Configuration.
+
+3. In the right pane, locate the "Syslog" section with the configured syslog servers listed beneath.
+
+If there are no valid syslog servers configured, this is a finding.</check-content></check></Rule></Group><Group id="V-286742"><title>SRG-APP-000400-AS-000246</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286742r1291389_rule" weight="10.0" severity="medium"><version>HZNV-8X-000094</version><title>The Horizon Connection Server must require common access card (CAC) reauthentication after user idle timeouts.</title><description>&lt;VulnDiscussion&gt;When a user session becomes inactive for an extended period, there is no assurance that the originally authenticated user remains present at the workstation or retains control of the session. An unattended or abandoned virtual desktop session may be accessed by unauthorized individuals, resulting in the disclosure, modification, or destruction of sensitive information and organizational resources.
+
+If a session that has timed out due to inactivity can be resumed without reauthentication, an unauthorized user may be able to assume control of the existing session and continue operating under the identity of the original user. This undermines accountability, weakens nonrepudiation, and increases the risk of unauthorized access to information systems and data.
+
+To mitigate this risk, inactive virtual desktop sessions must be locked when the inactivity timeout period is reached. Access to the locked session must require the user to reauthenticate before resources are made available again. Reauthentication verifies the identity of the user requesting access, helps prevent session hijacking, and ensures that access to organizational resources remains restricted to authorized individuals.
+
+Satisfies: SRG-APP-000400-AS-000246, SRG-APP-000389-AS-000253&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Connection Server</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Connection Server</dc:subject><dc:identifier>5772</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-002007</ident><ident system="http://cyber.mil/cci">CCI-002038</ident><fixtext fixref="F-91329r1291388_fix">1. Log in to the Horizon Connection Server Console.
+
+2. From the left pane, navigate to Settings &gt;&gt; Global Settings.
+
+3. In the right pane, click the "General Settings" tab.
+
+4. Click "Edit".
+
+5. Scroll down to "Client Settings".
+
+6. Check the checkbox next to "Enable 2 Factor Reauthentication".
+
+7. Click "OK".</fixtext><fix id="F-91329r1291388_fix" /><check system="C-91424r1291387_chk"><check-content-ref href="Omnissa_Horizon_Connection_Server_STIG.xml" name="M" /><check-content>1. Log in to the Horizon Connection Server Console.
+
+2. From the left pane, navigate to Settings &gt;&gt; Global Settings.
+
+3. In the right pane, click the "General Settings" tab and locate "Enable 2 Factor Reauthentication" under "Client Settings".
+
+If the checkbox next to "Enable 2 Factor Reauthentication" is not checked, this is a finding.</check-content></check></Rule></Group><Group id="V-286743"><title>SRG-APP-000427-AS-000264</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286743r1291392_rule" weight="10.0" severity="medium"><version>HZNV-8X-000101</version><title>The Horizon Connection Server must be configured with a DoW-issued TLS certificate.</title><description>&lt;VulnDiscussion&gt;Systems operating on DoW networks must establish trust only with certificates issued by approved Public Key Infrastructure (PKI) certification authorities. Certificates issued by untrusted, self-signed, or nonapproved certification authorities cannot provide the level of identity assurance required for DoW operations and may allow attackers to impersonate legitimate services, conduct man-in-the-middle attacks, or intercept sensitive communications.
+
+The Horizon Connection Server uses X.509 certificates to authenticate its identity to Horizon Clients and other Horizon components. If the server presents a certificate that is not issued by a DoW-approved internal or external certification authority, clients may be unable to establish trust in the server's identity, or users may become accustomed to accepting untrusted certificates, increasing the risk of successful spoofing or credential theft.
+
+By default, the Horizon Connection Server is installed with a self-signed certificate intended only for initial deployment and testing. Production deployments must replace the default certificate with one issued by a DoW-approved certification authority. The certificate must be installed and configured for Horizon use in accordance with Omnissa Horizon documentation, including assignment of the required "vdm" friendly name.
+
+Satisfies: SRG-APP-000427-AS-000264, SRG-APP-000514-AS-000137&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Connection Server</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Connection Server</dc:subject><dc:identifier>5772</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-002470</ident><ident system="http://cyber.mil/cci">CCI-002450</ident><fixtext fixref="F-91330r1291391_fix">1. Obtain a web server certificate from a DoW authority, specifying the common name as the Horizon Connection server FQDN, the signing algorithm as "SHA384" or "SHA512", and the key strength of at least "1024 bits".
+
+2. Export the certificate and private key to a password-protected PFX bundle.
+
+3. On the Horizon Connection Server, open "certlm.msc" or "certmgr.msc" (Certificate Management - Local Computer).
+
+4. Rename the existing certificate, if it exists:
+
+a. Select Personal &gt;&gt; Certificates, then in the right pane, locate the certificate with the "Friendly Name" of "vdm".
+
+b. Right-click this certificate, select "Properties", and change the "Friendly name" to "vdm-original" or something similar.
+
+c. Click "OK".
+
+5. Import the new certificate:
+
+a. Right-click on the Personal &gt;&gt; Certificates folder.
+
+b. Select All Tasks &gt;&gt; Import.
+
+c. Click "Next", then "Browse..." and navigate to the .pfx bundle and click "Open".
+
+d. Click "Next", supply the password, select "Mark this key as exportable" and "Include all extended properties", then click "Next", "Next", then "Finish".
+
+e. Right-click on the newly imported certificate, select "Properties", then change the "Friendly name" to "vdm" (this name must match exactly in name and case).
+
+f. Click "OK".
+
+6. Restart the connection server or the Omnissa Horizon Connection Server service for changes to take effect.
+
+NOTE: FIPS mode requires either "SHA384" or "SHA512" for the signing algorithm. If a UAG is in use in the environment and it has been configured to meet NIAP/CFFC requirements, using a signing algorithm of "SHA512" may cause issues.</fixtext><fix id="F-91330r1291391_fix" /><check system="C-91425r1291390_chk"><check-content-ref href="Omnissa_Horizon_Connection_Server_STIG.xml" name="M" /><check-content>1. On the Horizon Connection Server, open "certlm.msc" (Certificate Management - Local Computer). Certificate management for the current user will not work.
+
+2. Select Personal &gt;&gt; Certificates.
+
+3. In the right pane, locate the certificate with the "Friendly Name" of "vdm".
+
+4. For this certificate, locate the issuer in the "Issued By" column.
+
+If the Horizon Connection Server broker certificate is not "Issued By" a trusted DoW certificate authority (CA), this is a finding.</check-content></check></Rule></Group><Group id="V-286744"><title>SRG-APP-000456-AS-000266</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286744r1291395_rule" weight="10.0" severity="medium"><version>HZNV-8X-000113</version><title>All Horizon components must be running supported versions.</title><description>&lt;VulnDiscussion&gt;Security flaws with software applications are discovered daily. Vendors are constantly updating and patching their products to address newly discovered security vulnerabilities.
+
+Organizations (including any contractor to the organization) are required to promptly install security-relevant software updates (e.g., patches, service packs, and hot fixes) to production systems after thorough testing of the patches within a lab environment.
+
+Flaws discovered during security assessments, continuous monitoring, incident response activities, or information system error handling must also be addressed expeditiously.
+
+Satisfies: SRG-APP-000456-AS-000266, SRG-APP-001035-AS-000323&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Connection Server</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Connection Server</dc:subject><dc:identifier>5772</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-002605</ident><ident system="http://cyber.mil/cci">CCI-003376</ident><fixtext fixref="F-91331r1291394_fix">Install or upgrade each Horizon Connection Server to a Omnissa supported version.</fixtext><fix id="F-91331r1291394_fix" /><check system="C-91426r1291393_chk"><check-content-ref href="Omnissa_Horizon_Connection_Server_STIG.xml" name="M" /><check-content>1. Log in to the Horizon Connection Server administrative interface as an administrator.
+
+2. Navigate to Servers and select the "Connection Servers" tab.
+
+3. Analyze the "Version" column information for each Connection Server listed.
+
+4. Cross-reference the build information displayed within Omnissa's site to identify, at minimum, the oldest supported build available.
+
+If the installed version of Horizon is not supported by Omnissa, this is a finding.</check-content></check></Rule></Group><Group id="V-286745"><title>SRG-APP-000015-AS-000010</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286745r1291398_rule" weight="10.0" severity="medium"><version>HZNV-8X-000125</version><title>The Blast Secure Gateway must be configured to only support TLS 1.2 connections.</title><description>&lt;VulnDiscussion&gt;Preventing the disclosure of transmitted information requires that the application server take measures to employ strong cryptographic mechanisms to protect the information during transmission. This is usually achieved using Transport Layer Security (TLS).
+
+TLS must be enabled and non-FIPS-approved SSL versions must be disabled. NIST SP 800-52 specifies the preferred configurations for government systems.
+
+According to NIST and as of publication, TLS 1.1 must not be used and TLS 1.2 will be configured.
+
+Note: Mandating TLS 1.2 may affect certain client types. Test and implement carefully.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Connection Server</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Connection Server</dc:subject><dc:identifier>5772</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-001453</ident><fixtext fixref="F-91332r1291397_fix">1. On the Horizon Connection Server, navigate to: 
+
+&lt;install_directory&gt;\appblastgateway
+
+2. Open or create the "absg.properties" file in a text editor.
+
+3. Add or update the following lines:
+
+localHttpsProtocolLow=tls1.2
+localHttpsProtocolHigh=tls1.2
+
+4. Save and close the file.
+
+5. Restart the Omnissa Horizon Blast Secure Gateway service for changes to take effect.
+
+NOTE: "&lt;install_directory&gt;" defaults to "%PROGRAMFILES%\Omnissa\Horizon\Server" unless changed during installation.</fixtext><fix id="F-91332r1291397_fix" /><check system="C-91427r1291396_chk"><check-content-ref href="Omnissa_Horizon_Connection_Server_STIG.xml" name="M" /><check-content>1. If the Horizon Connection Server is set to "Do not use Blast Secure Gateway", this control is not applicable.
+
+2. On the Horizon Connection Server, navigate to: 
+
+&lt;install_directory&gt;\appblastgateway
+
+If a file named "absg.properties" does not exist, this is a finding.
+
+3. Open "absg.properties" in a text editor and find the "localHttpsProtocolLow" and "localHttpsProtocolHigh" settings.
+
+4. Verify they are set as follows:
+
+localHttpsProtocolLow=tls1.2
+localHttpsProtocolHigh=tls1.2
+
+If the "localHttpsProtocolLow" or "localHttpsProtocolHigh" settings do not exist or are set to nothing, this is not a finding.
+
+NOTE: "&lt;install_directory&gt;" defaults to "%PROGRAMFILES%\Omnissa\Horizon\Server" unless changed during installation.</check-content></check></Rule></Group><Group id="V-286746"><title>SRG-APP-000015-AS-000010</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286746r1291401_rule" weight="10.0" severity="medium"><version>HZNV-8X-000126</version><title>The Horizon Connection Server must force server cipher preference.</title><description>&lt;VulnDiscussion&gt;By default, during the initial setup of a Transport Layer Security (TLS) connection to the Horizon Connection Server, the client sends a list of supported cipher suites in order of preference. The Connection Server then replies with the cipher suite it will use for communication, chosen from the client list.
+
+This is not ideal because it allows the untrusted client to set the boundaries and conditions for the connection. The client could potentially specify known weak cipher combinations that would make the communication more susceptible to interception.
+
+By adding the "honorClientOrder" setting to the "locked.properties" file, the connection server will reject the client preference and force the client to choose from the server ordered list of preferred ciphers.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Connection Server</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Connection Server</dc:subject><dc:identifier>5772</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-001453</ident><fixtext fixref="F-91333r1291400_fix">If the "HTTP(S) Secure Tunnel" option is not enabled in the Horizon Connection Server configuration, this requirement is not applicable.
+
+1. On the Horizon Connection Server, navigate to:
+
+&lt;install_directory&gt;\sslgateway\conf
+
+2. Open the "locked.properties" file in a text editor or create it if it does not exist.
+
+3. Add or change the following lines:
+
+honorClientOrder=false
+
+4. Save and close the file. 
+
+5. Restart the Omnissa Horizon Connection Server service for changes to take effect.</fixtext><fix id="F-91333r1291400_fix" /><check system="C-91428r1291399_chk"><check-content-ref href="Omnissa_Horizon_Connection_Server_STIG.xml" name="M" /><check-content>If the "HTTP(S) Secure Tunnel" option is not enabled in the Horizon Connection Server configuration, this requirement is not applicable.
+
+1. On the Horizon Connection Server, navigate to:
+
+&lt;install_directory&gt;\sslgateway\conf
+
+Note: "&lt;install_directory&gt;" defaults to "%PROGRAMFILES%\Omnissa\Horizon\Server" unless changed during installation.
+
+2. Verify the file "locked.properties" exists.
+
+If the "locked.properties" file does not exist, this is a finding.
+
+3. Open "locked.properties" in a text editor. Find the "honorClientOrder" setting. Verify it is set as follows: 
+
+honorClientOrder=false
+
+If "honorClientOrder" is missing or is not set to "false", this is a finding.</check-content></check></Rule></Group><Group id="V-286747"><title>SRG-APP-000175-AS-000124</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286747r1294277_rule" weight="10.0" severity="medium"><version>HZNV-8X-000127</version><title>The Horizon Connection Server HTTPS Secure Tunnel must validate client and administrator certificates in the case of common access card (CAC) authentication.</title><description>&lt;VulnDiscussion&gt;The Horizon Connection Server can be configured to check the revocation status of Public Key Infrastructure (PKI) certificates over both online certificate status protocol (OCSP) and certificate revocation list (CRL). This capability is disabled by default and must be enabled post-deployment.
+
+There are also a number of other configurations that are supported, including OCSP and CRL location override but those will be site and architecture specific.
+
+The recommended configuration is OCSP with failover to CRL and override the AIA locations via a local OCSP responder, if present.
+
+Note: The Horizon Connection Server OCSP implementation currently only supports a single certificate authority (CA) hierarchy, so an intermediate CA cannot be used. Additionally, all certificates must be signed by the same Root CA.
+
+Example settings:
+
+enableRevocationChecking=true
+ocspCRLFailover=true
+ocspSendNonce=true
+enableOCSP=true
+allowCertCRLs=false
+crlLocation=http://&lt;crl.myagency.mil&gt;
+ocspURL=http://&lt;ca.myagency.mil/ocsp&gt;
+ocspSigningCert=&lt;ca.myagency.mil.cer&gt;
+
+Set enableRevocationChecking to true to enable smart card certificate revocation checking.
+Set ocspCRLFailover to enable CRL checking if OCSP fails.
+Set ocspSendNonce to true to prevent OCSP repeated responses.
+Set enableOCSP to true to enable OCSP certificate revocation checking.
+Set allowCertCRLs to false to disable pulling the CRL distribution point from the certificate.
+Set crlLocation to the URL to use for the CRL distribution point.
+Set ocspURL to the URL of the OCSP Responder.
+Set ocspSigningCert to the location of the file that contains the OCSP Responder's signing certificate.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Connection Server</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Connection Server</dc:subject><dc:identifier>5772</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000185</ident><fixtext fixref="F-91334r1291403_fix">If the "HTTP(S) Secure Tunnel" option is not enabled in the Horizon Connection Server configuration, this requirement is not applicable.
+
+On the Horizon Connection Server, navigate to:
+
+&lt;install_directory&gt;\sslgateway\conf
+
+1. Open the "locked.properties" file in a text editor or create it if it does not exist.
+
+2. Add or change the following lines:
+
+enableRevocationChecking=true
+
+3. Save and close the file. 
+
+4. Restart the Omnissa Horizon Connection Server service for changes to take effect.</fixtext><fix id="F-91334r1291403_fix" /><check system="C-91429r1291402_chk"><check-content-ref href="Omnissa_Horizon_Connection_Server_STIG.xml" name="M" /><check-content>If the "HTTP(S) Secure Tunnel" option is not enabled in the Horizon Connection Server configuration, this requirement is not applicable.
+
+1. On the Horizon Connection Server, navigate to:
+
+&lt;install_directory&gt;\sslgateway\conf
+
+Note: "&lt;install_directory&gt;" defaults to "%PROGRAMFILES%\Omnissa\Horizon\Server" unless changed during installation.
+
+2. Verify the file "locked.properties" exists.
+
+If the "locked.properties" file does not exist, this is a finding.
+
+3. Open "locked.properties" in a text editor. Find the "enableRevocationChecking" setting. Verify it is set as follows: 
+
+enableRevocationChecking=true
+
+If "enableRevocationChecking" is missing or is not set to "true", this is a finding.</check-content></check></Rule></Group><Group id="V-286748"><title>SRG-APP-000910-AS-000300</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286748r1291657_rule" weight="10.0" severity="medium"><version>HZNV-8X-000132</version><title>The Horizon Connection Server must only trust DoW issuers for Public Key Infrastructure (PKI) logins.</title><description>&lt;VulnDiscussion&gt;PKI certificates have visibility external to organizational systems and certificates related to the internal operations of systems, such as application-specific time services. In cryptographic systems with a hierarchical structure, a trust anchor is an authoritative source (i.e., a certificate authority) for which trust is assumed and not derived. A root certificate for a PKI system is an example of a trust anchor. A trust store or certificate store maintains a list of trusted root certificates.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Connection Server</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Connection Server</dc:subject><dc:identifier>5772</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-004909</ident><fixtext fixref="F-91335r1291656_fix">1. On the Horizon Connection Server, export all current DoW root and intermediate CAs in "base64, .cer" format to one directory, such as "C:\Certs". Launch a command prompt as an administrator and execute the following commands:
+
+cd C:\Certs
+for /f %a in ('dir *.cer /b') do @"C:\Program Files\Omnissa\Horizon\Server\jre\bin\keytool.exe" -import -alias %a -file %a -keystore trust.store -noprompt -storepass password -storetype jks
+move trust.store "C:\Program Files\Omnissa\Horizon\Server\sslgateway\conf" /Y
+
+2. Navigate to "C:\Program Files\Omnissa\Horizon\Server\sslgateway\conf" and open "locked.properties" in a text editor. Verify the following lines are present:
+
+trustKeyfile=trust.store
+trustStoretype=jks
+useCertAuth=true
+
+3. Save the file, if necessary.
+
+Note: By default, Horizon Connection Server installs to "C:\Program Files". If this was changed, modify the commands above to point to the installation directory with the "Omnissa" root.
+
+Note: The store password is not security relevant but can be changed, if so desired.
+
+4. Copy the keystore to all Horizon Connection Servers in the system and repeat the process to verify the settings in "locked.properties" on each. Omit this step if multiple connections servers are not used.
+
+5. Restart the Omnissa Horizon Connection Server service for changes to take effect.</fixtext><fix id="F-91335r1291656_fix" /><check system="C-91430r1291405_chk"><check-content-ref href="Omnissa_Horizon_Connection_Server_STIG.xml" name="M" /><check-content>On the Horizon Connection Server, launch a command prompt as an administrator and execute the following commands:
+
+cd "C:\Program Files\Omnissa\Horizon\Server\sslgateway\conf"
+"C:\Program Files\Omnissa\Horizon\Server\jre\bin\keytool.exe" -list -keystore trust.store -storepass password -v|find "Owner"
+
+If any certificates in the keystore are from a non-DoW issuer, this is a finding.
+
+Note: By default, Horizon Connection Server installs to "C:\Program Files". If this was changed, modify the commands above to point to the installation directory with the "Omnissa" root.
+
+Note: The store password is not security-relevant but can be changed, if so desired.
+
+Note: The trust store file name may be different for the site.</check-content></check></Rule></Group><Group id="V-286749"><title>SRG-APP-000516-AS-000237</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286749r1291677_rule" weight="10.0" severity="medium"><version>HZNV-8X-000135</version><title>The Horizon Connection Server HTTPS Secure Tunnel must reauthenticate users after a network interruption.</title><description>&lt;VulnDiscussion&gt;The Horizon Connection Server provides remote access to virtual desktops, applications, and organizational resources from endpoints that may be operating outside the direct physical control of the organization. When a client connection is interrupted due to network failure, device mobility, loss of connectivity, or other communication issues, the server can no longer verify that the endpoint remains under the control of the originally authenticated user.
+
+If a disconnected session can be resumed without reauthentication, an unauthorized individual who gains access to the endpoint or session context may be able to reconnect and assume the identity of the original user. Such access could permit unauthorized use of organizational resources, compromise accountability, and weaken the assurance that actions performed within the session are attributable to the authenticated user.
+
+Requiring reauthentication following a network interruption reestablishes the user's identity before access to the disconnected session is restored. This additional verification helps ensure that the session remains under the control of an authorized user, reduces the risk of session hijacking, and preserves accountability and nonrepudiation for actions performed within the virtual desktop environment.
+
+To maintain the security of remote access sessions and protect organizational resources, disconnected Horizon sessions must require user reauthentication before session access is restored.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Connection Server</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Connection Server</dc:subject><dc:identifier>5772</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91336r1291409_fix">1. Log in to the Horizon Connection Server Console.
+
+2. From the left pane, navigate to Settings &gt;&gt; Global Settings.
+
+3. In the right pane, click the "Security Settings" tab.
+
+4. Click "Edit".
+
+5. Check the box next to "Reauthenticate Secure Tunnel Connections After Network Interruption".
+
+6. Click "OK".</fixtext><fix id="F-91336r1291409_fix" /><check system="C-91431r1291408_chk"><check-content-ref href="Omnissa_Horizon_Connection_Server_STIG.xml" name="M" /><check-content>If the HTTPS Secure Tunnel is not enabled, this control is not applicable.
+
+1. Log in to the Horizon Connection Server Console.
+
+2. From the left pane, navigate to Settings &gt;&gt; Global Settings.
+
+3. In the right pane, click the "Security Settings" tab.
+
+If the "Reauthenticate Secure Tunnel Connections After Network Interruption" value is set to "No", this is a finding.</check-content></check></Rule></Group><Group id="V-286750"><title>SRG-APP-000516-AS-000237</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286750r1291413_rule" weight="10.0" severity="medium"><version>HZNV-8X-000136</version><title>The Horizon Connection Server must disconnect users after a maximum of ten hours.</title><description>&lt;VulnDiscussion&gt;Horizon Connection Server is intended to provide remote desktops and applications, generally during working hours, and for no more than an extended workday. Leaving sessions active for more than what is reasonable for a work day opens the possibility of a session becoming unoccupied and insecure on the client side. For example, if a client connection is opened at 0900, there are few day-to-day reasons that the connection should still be open after 1900; therefore, the connection must be terminated. If the user is still active, they can reauthenticate immediately and continue the session for another ten hours.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Connection Server</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Connection Server</dc:subject><dc:identifier>5772</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91337r1291412_fix">1. Log in to the Horizon Connection Server Console.
+
+2. From the left pane, navigate to Settings &gt;&gt; Global Settings.
+
+3. In the right pane, click the "General Settings" tab.
+
+4. Click "Edit".
+
+5. Scroll down to "Client Settings". Next to "Forcibly Disconnect Users", select "After" from the drop-down menu and fill in "600" minutes (or less) in the text field.
+
+6. Click "OK".</fixtext><fix id="F-91337r1291412_fix" /><check system="C-91432r1291411_chk"><check-content-ref href="Omnissa_Horizon_Connection_Server_STIG.xml" name="M" /><check-content>1. Log in to the Horizon Connection Server Console.
+
+2. From the left pane, navigate to Settings &gt;&gt; Global Settings.
+
+3. In the right pane, click the "General Settings" tab and locate "Forcibly Disconnect Users" under "Client Settings".
+
+If the "Forcibly Disconnect Users" setting is set to "Never", or the value of "Forcibly Disconnect Users" is set to anything greater than "600" minutes (ten hours), this is a finding.</check-content></check></Rule></Group><Group id="V-286751"><title>SRG-APP-000516-AS-000237</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286751r1291678_rule" weight="10.0" severity="medium"><version>HZNV-8X-000137</version><title>The Horizon Connection Server must invalidate single sign-on (SSO) Credentials after 120 minutes of idle time.</title><description>&lt;VulnDiscussion&gt;The Horizon Connection Server provides access to virtual desktops and applications that may remain available to users for extended periods of time. Authentication credentials and session tokens retained beyond an appropriate period of inactivity increase the risk that an unauthorized user could gain access to organizational resources by exploiting a stale or unattended session.
+
+If cached authentication information remains valid indefinitely, users may be able to reconnect to desktops and applications without reestablishing their identity. This increases the likelihood of unauthorized access resulting from unattended workstations, compromised endpoints, shared devices, or session hijacking. Long-lived authentication artifacts also reduce assurance that the individual accessing the resource is the same individual who originally authenticated.
+
+To limit this risk, authentication information maintained by the Horizon Connection Server must be invalidated after 120 minutes. Once the 120-minute period has elapsed, users must reauthenticate before establishing a new desktop connection. Requiring periodic reauthentication helps maintain positive user identification, reduces the exposure associated with stale credentials, and preserves accountability for access to organizational resources.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Connection Server</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Connection Server</dc:subject><dc:identifier>5772</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91338r1291415_fix">1. Log in to the Horizon Connection Server Console.
+
+2. From the left pane, navigate to Settings &gt;&gt; Global Settings.
+
+3. In the right pane, click the "General Settings" tab.
+
+4. Click "Edit".
+
+5. Scroll down to "Single Sign-On (SSO) Settings".
+
+6. Under "Disconnect Applications and Discard SSO Credentials for Idle Users", select "After" from the drop-down menu and fill in "120" minutes (or less) in the text field.
+
+7. Click "OK".</fixtext><fix id="F-91338r1291415_fix" /><check system="C-91433r1291414_chk"><check-content-ref href="Omnissa_Horizon_Connection_Server_STIG.xml" name="M" /><check-content>1. Log in to the Horizon Connection Server Console.
+
+2. From the left pane, navigate to Settings &gt;&gt; Global Settings.
+
+3. In the right pane, click the "General Settings" tab and locate "Disconnect Applications and Discard SSO Credentials for Idle Users" under "Single Sign-On (SSO) Settings".
+
+If the "Disconnect Applications and Discard SSO Credentials for Idle Users" setting is set to "Never", or the value of "Disconnect Applications and Discard SSO Credentials for Idle Users" is set to anything greater than "120" minutes (two hours), this is a finding.</check-content></check></Rule></Group><Group id="V-286752"><title>SRG-APP-000516-AS-000237</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286752r1291679_rule" weight="10.0" severity="medium"><version>HZNV-8X-000138</version><title>The Horizon Connection Server must discard single sign-on (SSO) credentials after 15 minutes.</title><description>&lt;VulnDiscussion&gt;The Horizon Connection Server temporarily caches user authentication information to facilitate SSO access to entitled virtual desktops and applications following successful authentication to the broker. While this capability improves usability by reducing the number of authentication prompts presented to the user, retention of authentication information for extended periods increases the risk of unauthorized access.
+
+If cached SSO credentials remain available for an excessive amount of time, an unauthorized user who gains access to the client device, active session, or authentication context may be able to access virtual desktops and applications without independently proving their identity. Extended credential caching reduces assurance that access requests originate from the authenticated user and increases the potential impact of unattended workstations, compromised endpoints, or session hijacking.
+
+To minimize this risk, cached SSO credentials must be retained only for the minimum period necessary to support the intended user experience. Authentication information cached by the Horizon Connection Server must be discarded after 15 minutes. Once the 15-minute period has elapsed, users must reauthenticate before establishing new desktop or application sessions, even if they remain connected to the broker. This requirement helps maintain positive user identification, reduces exposure associated with cached credentials, and preserves accountability for access to organizational resources.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Connection Server</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Connection Server</dc:subject><dc:identifier>5772</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91339r1291418_fix">1. Log in to the Horizon Connection Server Console.
+
+2. From the left pane, navigate to Settings &gt;&gt; Global Settings.
+
+3. In the right pane, click the "General Settings" tab.
+
+4. Click "Edit".
+
+5. Scroll down to "Single Sign-On (SSO) Settings".
+
+6. Under "Discard SSO Credentials", select "After" from the drop-down menu and fill in "15" minutes in the text field.
+
+7. Click "OK".</fixtext><fix id="F-91339r1291418_fix" /><check system="C-91434r1291417_chk"><check-content-ref href="Omnissa_Horizon_Connection_Server_STIG.xml" name="M" /><check-content>1. Log in to the Horizon Connection Server Console.
+
+2. From the left pane, navigate to Settings &gt;&gt; Global Settings.
+
+3. In the right pane, click the "General Settings" tab and locate "Discard SSO credentials" under "Single Sign-On (SSO) Settings".
+
+If the "Discard SSO Credentials" setting is set to "Never", or the value of "Discard SSO Credentials" is set to anything greater than 15 minutes, this is a finding.</check-content></check></Rule></Group><Group id="V-286753"><title>SRG-APP-000516-AS-000237</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286753r1291422_rule" weight="10.0" severity="medium"><version>HZNV-8X-000139</version><title>The Horizon Connection Server must not allow "Log On As Current User".</title><description>&lt;VulnDiscussion&gt;The Horizon Connection Server supports a "Log On As Current User" capability that allows a Horizon Client to use the credentials associated with the user's local endpoint session to authenticate to the Horizon environment. While this feature can improve user convenience by reducing authentication prompts, it reduces the assurance that the user accessing Horizon resources has been independently and currently authenticated by the Horizon infrastructure.
+
+When "Log On As Current User" is enabled, the Horizon Connection Server relies on the authentication state of the endpoint rather than requiring the user to directly authenticate to the Horizon environment. As a result, the server may be unable to verify the authentication method used at the endpoint, determine whether current organizational authentication requirements have been satisfied, or ensure that certificate-based credentials remain valid and have not been revoked since the endpoint session was established.
+
+Use of endpoint-derived credentials may also increase the risk of unauthorized access from unattended, compromised, or improperly authenticated systems. Requiring users to authenticate directly to the Horizon Connection Server ensures that current authentication policies, certificate validation requirements, account restrictions, and revocation checks are consistently enforced at the time access to Horizon resources is requested.
+
+To maintain strong user authentication and ensure compliance with organizational identity assurance requirements, the "Log On As Current User" capability must be disabled.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Connection Server</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Connection Server</dc:subject><dc:identifier>5772</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91340r1291421_fix">1. Log in to the Horizon Connection Server Console.
+
+2. From the left pane, navigate to Settings &gt;&gt; Servers.
+
+3. In the right pane, select the "Connection Servers" tab.
+
+4. For each connection server listed, select the server and click "Edit".
+
+5. Click the "Authentication" tab.
+
+6. Locate the "Accept logon as current user" checkbox under "Current User Authentication".
+
+7. Uncheck the checkbox next to "Accept logon as current user".
+
+8. Click "OK".</fixtext><fix id="F-91340r1291421_fix" /><check system="C-91435r1291420_chk"><check-content-ref href="Omnissa_Horizon_Connection_Server_STIG.xml" name="M" /><check-content>1. Log in to the Horizon Connection Server Console.
+
+2. From the left pane, navigate to Settings &gt;&gt; Servers.
+
+3. In the right pane, select the "Connection Servers" tab.
+
+4. For each connection server listed, select the server and click "Edit".
+
+5. Click the "Authentication" tab.
+
+6. Locate the "Accept logon as current user" checkbox under "Current User Authentication".
+
+If the "Accept logon as current user" checkbox is checked, this is a finding.
+
+Note: When "Smart card authentication for users" is set to "Required", this setting is automatically disabled and greyed out, and this control would be not applicable.</check-content></check></Rule></Group><Group id="V-286754"><title>SRG-APP-000516-AS-000237</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286754r1291681_rule" weight="10.0" severity="medium"><version>HZNV-8X-000140</version><title>The Horizon Connection Server must require DoW Public Key Infrastructure (PKI) for client logins.</title><description>&lt;VulnDiscussion&gt;Before clients can select a desktop or application to access, they must first authenticate to the broker, which is the connection server itself. If the client is accessing the broker directly, then the allowed authentication methods must be specified. These include RADIUS, SecurID, username/password and smart card.
+
+In the DoW, common access card (CAC) login must be enforced at all times, for all client connections. This can be accomplished through the native capabilities of the connection server or through a paired (separately configured) SAML 2.0 IdP.
+
+If the client is connecting through the Unified Access Gateway (UAG) appliance, this requirement does not apply.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Connection Server</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Connection Server</dc:subject><dc:identifier>5772</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91341r1291680_fix">If the connection server is paired with a UAG that is performing authentication, this requirement is not applicable.
+
+Option One - Use Horizon's native CAC authentication:
+
+1. Log in to the Horizon Connection Server Console.
+
+2. From the left pane, navigate to Settings &gt;&gt; Servers.
+
+3. In the right pane, select the "Connection Servers" tab.
+
+4. For each connection server listed, select the server and click "Edit".
+
+5. Click the "Authentication" tab.
+
+6. Under "Horizon Authentication", in the drop-down below "Smart card authentication for users", select "Required".
+
+7. Click "OK".
+
+Option Two - Delegate CAC authentication to an external IdP:
+
+1. Log in to the Horizon Connection Server Console.
+
+2. From the left pane, navigate to Settings &gt;&gt; Servers.
+
+3. In the right pane, select the "Connection Servers" tab.
+
+4. For each connection server listed, select the server and click "Edit".
+
+5. Click the "Authentication" tab.
+
+6. Under "Horizon Authentication", in the drop-down under "Smart card authentication for users", select "Optional" or "Not Allowed".
+
+7. In the drop-down under "Delegation of authentication to Horizon (SAML 2.0 Authenticator)", select "Allowed" or "Required" depending on the native capability settings in the previous step.
+
+8. Click "Manage SAML Authenticators".
+
+9. Click "Add", then complete the necessary fields.
+
+10. Verify "Enabled for Connection Server" is checked, then click "OK" on each subsequent screen to save the settings.
+
+11. Restart the Omnissa Horizon Connection Server service for changes to take effect.</fixtext><fix id="F-91341r1291680_fix" /><check system="C-91436r1291423_chk"><check-content-ref href="Omnissa_Horizon_Connection_Server_STIG.xml" name="M" /><check-content>If the connection server is paired with a UAG that is performing authentication, this requirement is not applicable.
+
+1. Log in to the Horizon Connection Server Console.
+
+2. From the left pane, navigate to Settings &gt;&gt; Servers.
+
+3. In the right pane, select the "Connection Servers" tab.
+
+4. For each connection server listed, select the server and click "Edit".
+
+5. Click the "Authentication" tab.
+
+6. Locate the drop-down for "Smart card authentication for users" under "Horizon Authentication".
+
+If "Smart card authentication for users" is set to "Optional" or "Not Allowed", a SAML Authenticator must be configured, and that external IdP must be configured to require CAC authentication. If these requirements are not met, this is a finding.
+
+If "Smart card authentication for users" is set to "Required" on each of the listed Connection Servers, this is not a finding.
+
+If another form of DoW-approved PKI is used and configured to be required for client logins, this is not a finding.</check-content></check></Rule></Group><Group id="V-286755"><title>SRG-APP-000516-AS-000237</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286755r1291428_rule" weight="10.0" severity="medium"><version>HZNV-8X-000141</version><title>The Horizon Connection Server must backup its configuration daily.</title><description>&lt;VulnDiscussion&gt;Configuration settings are the set of parameters that can be changed that affect the security posture and/or functionality of the system. Security-related parameters are those parameters impacting the security state of the application, including the parameters required to satisfy other security control requirements.
+
+To ensure the server configuration can be validated or reconfigured in the event of a security related incident, the server configuration must be backed up on a daily basis.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Connection Server</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Connection Server</dc:subject><dc:identifier>5772</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91342r1291427_fix">1. Log in to the Horizon Connection Server Console.
+
+2. From the left pane, navigate to Settings &gt;&gt; Servers.
+
+3. In the right pane, select the "Connection Servers" tab.
+
+4. For each connection server listed, select the server and click "Edit".
+
+5. Click the "Backup" tab.
+
+6. Under "Automatic backup frequency" select a time period that is "Every day" or more frequent.
+
+7. Click "OK".</fixtext><fix id="F-91342r1291427_fix" /><check system="C-91437r1291426_chk"><check-content-ref href="Omnissa_Horizon_Connection_Server_STIG.xml" name="M" /><check-content>1. Log in to the Horizon Connection Server Console.
+
+2. From the left pane, navigate to Settings &gt;&gt; Servers.
+
+3. In the right pane, select the "Connection Servers" tab.
+
+4. For each connection server listed, select the server and click "Edit".
+
+5. Click the "Backup" tab.
+
+6. Verify that "Automatic backup frequency" is set to a least "Every day".
+
+If the connection server is not set to be backed up daily (or less), this is a finding.</check-content></check></Rule></Group><Group id="V-286756"><title>SRG-APP-000516-AS-000237</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286756r1291431_rule" weight="10.0" severity="medium"><version>HZNV-8X-000142</version><title>The Horizon Connection Server Instant Clone domain account must be configured with limited permissions.</title><description>&lt;VulnDiscussion&gt;Configuring the application to implement organizationwide security implementation guides and security checklists ensures compliance with federal standards and establishes a common security baseline across DoW that reflects the most restrictive security posture consistent with operational requirements.
+
+If Instant Clones are used within the Horizon environment, an Active Directory User Account must be created that will be used to manage cloned Computer objects in Active Directory. Following least privilege best practices, this User Account must only be able to perform operations on Computer objects within a specified container in Active Directory.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Connection Server</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Connection Server</dc:subject><dc:identifier>5772</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91343r1291430_fix">1. Log in to Active Directory Users and Computers.
+
+2. Navigate to the specified Instant Clone container.
+
+3. Set the permissions for the Instant Clone Domain Account to:
+
+List Contents
+Read All Properties
+Write All Properties
+Read Permissions
+Reset Password
+Create Computer Objects
+Delete Computer Objects
+
+4. Verify the permissions apply to the correct container and to all child objects of the container.</fixtext><fix id="F-91343r1291430_fix" /><check system="C-91438r1291429_chk"><check-content-ref href="Omnissa_Horizon_Connection_Server_STIG.xml" name="M" /><check-content>1. Log in to the Horizon Connection Server Console.
+
+2. From the left pane, navigate to Settings &gt;&gt; Domains.
+
+3. In the right pane, click the "Domain Accounts" tab.
+
+4. Validate the accounts listed are User accounts in Active Directory and have only the following permissions on the specified Instant Clone container:
+
+List Contents
+Read All Properties
+Write All Properties
+Read Permissions
+Reset Password
+Create Computer Objects
+Delete Computer Objects
+
+5. Verify the permissions apply to the correct container and to all child objects of the container.
+
+If the Instant Clone domain account has more than the minimum required permissions, this is a finding.
+
+If Instant Clones are not used, this is not applicable.</check-content></check></Rule></Group><Group id="V-286757"><title>SRG-APP-000516-AS-000237</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286757r1291659_rule" weight="10.0" severity="medium"><version>HZNV-8X-000143</version><title>The Horizon Connection Server must disable client initiated TLS renegotiation.</title><description>&lt;VulnDiscussion&gt;The SSL/TLS renegotiation vulnerability is a potential cyber threat in cases when a client can initiate a renegotiation process. An attacker can abuse this situation by making the server unavailable with a Denial of Service attack or can execute a Man-in-the-Middle injection attack into the HTTPS sessions. To avoid potential TLS Renegotiation Denial-of-Service attacks the Client Initiated TLS renegotiation setting must be disabled.
+
+Note: The Horizon Connection Server disables this option by default.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Connection Server</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Connection Server</dc:subject><dc:identifier>5772</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91344r1291658_fix">1. On the Horizon Connection Server, launch the Registry Editor.
+
+2. Traverse the registry tree to "HKEY_LOCAL_MACHINE\Software\Omnissa\Horizon\plugins\wsnm\TunnelService\Params".
+
+3. Locate the "JvmOptions" key.
+
+4. If "JvmOptions" exists, right-click "JvmOptions", select "Modify...", and ensure the following option exists:
+
+-Djdk.tls.rejectClientInitiatedRenegotiation=true
+
+5. Click "OK".</fixtext><fix id="F-91344r1291658_fix" /><check system="C-91439r1291432_chk"><check-content-ref href="Omnissa_Horizon_Connection_Server_STIG.xml" name="M" /><check-content>1. On the Horizon Connection Server, launch the Registry Editor.
+
+2. Traverse the registry tree to "HKEY_LOCAL_MACHINE\Software\Omnissa\Horizon\Plugins\wsnm\TunnelService\Params".
+
+3. Locate the "JvmOptions" key.
+
+If "JvmOptions" does not exist or the path does not exist, this is not a finding.
+
+If "JvmOptions" exists and does not include the "-Djdk.tls.rejectClientInitiatedRenegotiation=true" option, this is a finding.</check-content></check></Rule></Group><Group id="V-286758"><title>SRG-APP-000516-AS-000237</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286758r1291660_rule" weight="10.0" severity="medium"><version>HZNV-8X-000144</version><title>The Horizon Connection Server must have X-Frame-Options enabled.</title><description>&lt;VulnDiscussion&gt;The X-Frame-Options HTTP response header can be used to indicate whether or not a browser should be allowed to render a page in a &lt;frame&gt;, &lt;iframe&gt;, &lt;embed&gt;, or &lt;object&gt; element. Sites can use this to avoid click-jacking attacks, by ensuring that their content is not embedded into other sites.
+
+The X-Frame-Options setting is also known as counter clickjacking and is enabled by default on the Horizon Connection Server. For troubleshooting purposes, it can be disabled by adding the entry "X-Frame-Options=OFF" to the "locked.properties" file, but this must be avoided when not troubleshooting. The default configuration of enabled must be verified and maintained.
+
+Note: For supporting browsers, the X-Frame-Options setting is superseded by the Content-Security-Policy "frame-ancestors" setting.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Connection Server</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Connection Server</dc:subject><dc:identifier>5772</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91345r1291436_fix">If the "HTTP(S) Secure Tunnel" option is not enabled in the Horizon Connection Server configuration, this requirement is not applicable.
+
+1. On the Horizon Connection Server, navigate to:
+
+&lt;install_directory&gt;\sslgateway\conf
+
+2. Open the "locked.properties" file in a text editor or create it if it does not exist.
+
+3. Remove the following line:
+
+X-Frame-Options=OFF
+
+4. Save and close the file. 
+
+5. Restart the Omnissa Horizon Connection Server service for changes to take effect.</fixtext><fix id="F-91345r1291436_fix" /><check system="C-91440r1291435_chk"><check-content-ref href="Omnissa_Horizon_Connection_Server_STIG.xml" name="M" /><check-content>If the "HTTP(S) Secure Tunnel" option is not enabled in the Horizon Connection Server configuration, this requirement is not applicable.
+
+1. On the Horizon Connection Server, navigate to:
+
+&lt;install_directory&gt;\sslgateway\conf
+
+Note: "&lt;install_directory&gt;" defaults to "%PROGRAMFILES%\Omnissa\Horizon\Server" unless changed during installation.
+
+2. Verify the file "locked.properties" exists.
+
+If the "locked.properties" file does not exist, this is a finding.
+
+3. Open "locked.properties" in a text editor.
+
+If there is no "X-Frame-Options" setting, this is not a finding.
+
+If "X-Frame-Options" is present and set to "OFF", this is a finding.</check-content></check></Rule></Group><Group id="V-286759"><title>SRG-APP-000516-AS-000237</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286759r1291440_rule" weight="10.0" severity="medium"><version>HZNV-8X-000145</version><title>The Horizon Connection Server must have Origin Checking enabled.</title><description>&lt;VulnDiscussion&gt;RFC 6454 Origin Checking, which protects against cross-site request forging, is enabled by default on the Horizon Connection Server. When an administrator opens the Horizon Console or a user connects to Blast HTML Access, the server checks that the origin URL for the web request matches either the configured secure tunnel URL or "localhost".
+
+When the connection server is load balanced or front-ended by a Unified Access Gateway (UAG) appliance, origin checking will fail. This is commonly resolved by disabling origin checking entirely by specifying "checkOrigin=false" in the "locked.properties" file. This is not the proper solution. Instead, origin checking must be enabled and the load balancer and UAG appliances must be allow listed via the "balancedHost" and "portalHost.X" settings in "locked.properties", respectively.
+
+Additionally, the "locked.properties" should contain a setting for "allowUnexpectedHost=false". This setting currently defaults to "true" and must be explicitly set to "false" to cause requests to be rejected if the Host header does not match an entry on the allow list.
+
+Origin checking can be disabled by adding the entry "checkOrigin=false" to "locked.properties", usually for troubleshooting purposes. The default, "checkOrigin=true" or unspecified configuration must be verified and maintained.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Connection Server</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Connection Server</dc:subject><dc:identifier>5772</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91346r1291439_fix">If the "HTTP(S) Secure Tunnel" option is not enabled in the Horizon Connection Server configuration, this requirement is not applicable.
+
+1. On the Horizon Connection Server, navigate to:
+
+&lt;install_directory&gt;\sslgateway\conf
+
+2. Open the "locked.properties" file in a text editor or create it if it does not exist.
+
+3. Add or change the following lines:
+
+checkOrigin=true
+allowUnexpectedHost=false
+
+4. To allow list a load balancer in front of the connection server, add the following line:
+
+balancedHost=&lt;load-balancer-name-here&gt;
+
+5. To allow list UAG gateways, add every address using the following format and pattern:
+
+portalHost.1=&lt;access-point-name-1&gt;
+portalHost.2=&lt;access-point-name-2&gt;
+
+6. Save and close the file.
+
+7. Restart the Omnissa Horizon Connection Server service for changes to take effect.</fixtext><fix id="F-91346r1291439_fix" /><check system="C-91441r1291438_chk"><check-content-ref href="Omnissa_Horizon_Connection_Server_STIG.xml" name="M" /><check-content>If the "HTTP(S) Secure Tunnel" option is not enabled in the Horizon Connection Server configuration, this requirement is not applicable.
+
+1. On the Horizon Connection Server, navigate to:
+
+&lt;install_directory&gt;\sslgateway\conf
+
+Note: "&lt;install_directory&gt;" defaults to "%PROGRAMFILES%\Omnissa\Horizon\Server" unless changed during installation.
+
+2. Verify the file "locked.properties" exists.
+
+If the "locked.properties" file does not exist, this is a finding.
+
+3. Open "locked.properties" in a text editor. Find the "allowUnexpectedHost" setting. Verify it is set as follows: 
+
+allowUnexpectedHost=false
+
+If "allowUnexpectedHost" is missing or is not set to "false", this is a finding.
+
+4. Find the "checkOrigin" setting. Verify it is set as follows:
+ 
+checkOrigin=true
+
+If "checkOrigin" is missing or is not set to "true", this is a finding.
+
+5. Review the configured load balancer.
+
+If "balancedHost=&lt;load-balancer-name-here&gt;" is not set to a valid load balancer, this is a finding.
+
+6. Review the list of UAGs:
+
+portalHost.1=&lt;access-point-name-1&gt;
+portalHost.2=&lt;access-point-name-2&gt;
+
+If the UAG addresses are not correct and in the order above, this is a finding.</check-content></check></Rule></Group><Group id="V-286760"><title>SRG-APP-000516-AS-000237</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286760r1291662_rule" weight="10.0" severity="medium"><version>HZNV-8X-000146</version><title>The Horizon Connection Server must enable the Content Security Policy (CSP).</title><description>&lt;VulnDiscussion&gt;The Horizon Connection Server CSP feature mitigates a broad class of content injection vulnerabilities, including cross-site scripting (XSS), clickjacking and other code injection attacks resulting from execution of malicious content in the trusted web page context. The connection server defines the policy and the client browser enforces the policy. This feature is enabled by default but must be validated and maintained over time.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Connection Server</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Connection Server</dc:subject><dc:identifier>5772</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91347r1291442_fix">If the "HTTP(S) Secure Tunnel" option is not enabled in the Horizon Connection Server configuration, this requirement is not applicable.
+
+1. On the Horizon Connection Server, navigate to:
+
+&lt;install_directory&gt;\sslgateway\conf
+
+2. Open the "locked.properties" file in a text editor or create it if it does not exist.
+
+3. Remove the following line:
+
+enableCSP=false
+
+4. Save and close the file. 
+
+5. Restart the Omnissa Horizon Connection Server service for changes to take effect.</fixtext><fix id="F-91347r1291442_fix" /><check system="C-91442r1291661_chk"><check-content-ref href="Omnissa_Horizon_Connection_Server_STIG.xml" name="M" /><check-content>If the "HTTP(S) Secure Tunnel" option is not enabled in the Horizon Connection Server configuration, this requirement is not applicable.
+
+1. On the Horizon Connection Server, navigate to:
+
+&lt;install_directory&gt;\sslgateway\conf
+
+Note: "&lt;install_directory&gt;" defaults to "%PROGRAMFILES%\Omnissa\Horizon\Server" unless changed during installation.
+
+2. Verify the file "locked.properties" exists.
+
+If the "locked.properties" file does not exist, this is a finding.
+
+3. Open "locked.properties" in a text editor.
+
+If there is no "enableCSP" setting, this is not a finding.
+
+If "enableCSP" is present and set to "false", this is a finding.</check-content></check></Rule></Group><Group id="V-286761"><title>SRG-APP-000516-AS-000237</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286761r1294279_rule" weight="10.0" severity="medium"><version>HZNV-8X-000147</version><title>The Horizon Connection Server must use default Content Security Policy (CSP) directives.</title><description>&lt;VulnDiscussion&gt;The Horizon Connection Server CSP feature mitigates a broad class of content injection vulnerabilities including cross-site scripting (XSS), clickjacking and other code injection attacks resulting from execution of malicious content in the trusted web page context. The Connection Server has default CSP directives that block XSS attacks, enable x-frame restrictions, and more. If the default configurations are overridden, the protections may be disabled even though the CSP itself is still enabled. This default policy must be validated and maintained over time.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Connection Server</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Connection Server</dc:subject><dc:identifier>5772</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91348r1294278_fix">If the "HTTP(S) Secure Tunnel" option is not enabled in the Horizon Connection Server configuration, this requirement is not applicable.
+
+1. On the Horizon Connection Server, navigate to:
+
+&lt;install_directory&gt;\sslgateway\conf
+
+2. Open the "locked.properties" file in a text editor or create it if it does not exist.
+
+3. Open the "locked.properties" file in a text editor. Find and remove any settings matching the following pattern, if present:
+
+content-security-policy*
+
+4. Save and close the file.
+
+5. Restart the Omnissa Horizon Connection Server service for changes to take effect.</fixtext><fix id="F-91348r1294278_fix" /><check system="C-91443r1291682_chk"><check-content-ref href="Omnissa_Horizon_Connection_Server_STIG.xml" name="M" /><check-content>If the "HTTP(S) Secure Tunnel" option is not enabled in the Horizon Connection Server configuration, this requirement is not applicable.
+
+1. On the Horizon Connection Server, navigate to:
+
+&lt;install_directory&gt;\sslgateway\conf
+
+Note: "&lt;install_directory&gt;" defaults to "%PROGRAMFILES%\Omnissa\Horizon\Server" unless changed during installation.
+
+2. Verify the file "locked.properties" exists.
+
+If the "locked.properties" file does not exist, this is a finding.
+
+3. Open "locked.properties" in a text editor.
+
+If any settings containing the text "content-security-policy" are present, this is a finding.</check-content></check></Rule></Group><Group id="V-286762"><title>SRG-APP-000516-AS-000237</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286762r1291663_rule" weight="10.0" severity="medium"><version>HZNV-8X-000148</version><title>The PC over IP (PCoIP) Secure Gateway must be configured with a DoW-issued Transport Layer Security (TLS) certificate.</title><description>&lt;VulnDiscussion&gt;The DoW will only accept PKI certificates obtained from a DoW-approved internal or external certificate authority (CA). If the CA used for verifying the certificate is not a DoW-approved CA, trust of the CA will not be established.
+
+The PCoIP Secure Gateway supports the replacement of the default, self-signed certificate with one issued by a DoW CA. This is accomplished through the normal Windows Server certificate management tools. For simplicity, it is recommended to use the same certificate as previously configured for the connection server itself via the certificate with the "vdm" friendly name.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Connection Server</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Connection Server</dc:subject><dc:identifier>5772</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91349r1291448_fix">1. On the Horizon Connection Server, launch the Registry Editor.
+
+2. Traverse the registry tree to "HKEY_LOCAL_MACHINE\SOFTWARE\Teradici\SecurityGateway".
+
+Option One - Use the same certificate as the connection server:
+
+1. Create a new String (REG_SZ) key named "SSLCertWinCertFriendlyName".
+
+2. Set its value to "vdm".
+
+Option Two - Use a different certificate for the PCoIP Secure Gateway:
+
+1. Create a new String (REG_SZ) key named "SSLCertWinCertFriendlyName".
+
+2. Set its value ("pcoip", for example).
+
+3. Obtain a web server certificate from a DoW CA, specifying the common name as the Horizon Connection server FQDN, the signing algorithm as "SHA256" and the key strength of at least "1024 bits".
+ 
+4. Export the certificate and private key to a password-protected PFX bundle.
+
+5. Right-click on the Personal &gt;&gt; Certificates folder.
+
+6. Select All Tasks &gt;&gt; Import.
+
+7. Click "Next", then "Browse...", then navigate to the .pfx bundle and click "Open".
+
+8. Click "Next", supply the password, select "Mark this key as exportable" and "Include all extended properties", then click "Next", "Next", and "Finish".
+
+9. Right-click the newly imported certificate and select "Properties".
+
+10. Change the "Friendly name" to what was set earlier ("pcoip", for example). This name must be exact in name and case, as set above. Click "OK".
+
+11. Restart the "Omnissa Horizon PCoIP Security Gateway" service for changes to take effect.</fixtext><fix id="F-91349r1291448_fix" /><check system="C-91444r1291447_chk"><check-content-ref href="Omnissa_Horizon_Connection_Server_STIG.xml" name="M" /><check-content>1. On the Horizon Connection Server, launch the Registry Editor.
+
+2. Traverse the registry tree to "HKEY_LOCAL_MACHINE\SOFTWARE\Teradici\SecurityGateway".
+
+3. Locate the "SSLCertWinCertFriendlyName" key.
+
+If "SSLCertWinCertFriendlyName" does not exist, this is a finding.
+
+If "SSLCertWinCertFriendlyName" is set to "vdm", this is not a finding.
+
+4. If "SSLCertWinCertFriendlyName" is present, but the value is not set to "vdm", perform the following steps:
+
+Note the value of "SSLCertWinCertFriendlyName". This is the friendly name of the PCoIP Secure Gateway certificate.
+
+a. On the Horizon Connection Server, open "certlm.msc" or "certmgr.msc" (Certificate Management - Local Computer).
+
+b. Select Personal &gt;&gt; Certificates.
+
+c. In the right pane, locate the certificate with the "Friendly Name" of the previously noted value of "SSLCertWinCertFriendlyName".
+
+d. For this certificate, locate the issuer in the "Issued By" column.
+
+If the PCoIP Secure Gateway certificate is not "Issued By" a trusted DoW CA, this is a finding.
+
+Note: If the PCoIP Secure Gateway is not enabled, this is not applicable.</check-content></check></Rule></Group><Group id="V-286763"><title>SRG-APP-000516-AS-000237</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286763r1291452_rule" weight="10.0" severity="medium"><version>HZNV-8X-000149</version><title>The Horizon Connection Server must not allow unauthenticated access.</title><description>&lt;VulnDiscussion&gt;The Horizon Connection Server controls access to virtual desktops, published applications, and other organizational resources. To ensure accountability and prevent unauthorized access, users must be positively identified and authenticated before access to any Horizon-managed resource is granted.
+
+The Horizon Connection Server includes an "Unauthenticated Access" capability that allows users to launch designated published applications without authenticating to the Horizon environment. This feature is typically intended for kiosk-style deployments or applications that implement their own authentication and authorization mechanisms. While convenient in certain commercial use cases, unauthenticated access bypasses the primary authentication controls provided by the Horizon infrastructure and reduces assurance that users have been properly identified before accessing organizational resources.
+
+Allowing access without authentication increases the risk of unauthorized use, weakens accountability, and prevents the organization from reliably attributing actions to an individual user. Even when an application provides its own authentication mechanism, permitting unauthenticated access through the Horizon Connection Server bypasses centralized access control and may create opportunities for misuse or unauthorized access to resources.
+
+To maintain positive user identification, enforce organizational authentication policies, and preserve accountability for access to organizational resources, the Horizon Connection Server must not permit unauthenticated access. All users must be authenticated through an approved authentication mechanism before access to Horizon-managed resources is granted.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Connection Server</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Connection Server</dc:subject><dc:identifier>5772</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91350r1291451_fix">1. Log in to the Horizon Connection Server Console.
+
+2. From the left pane, navigate to Settings &gt;&gt; Servers.
+
+3. In the right pane, click the "Connection Servers" tab.
+
+4. For each connection server listed, select the server and click "Edit".
+
+5. Click the "Authentication" tab.
+
+6. Under "Horizon Authentication", in the drop-down under "Unauthenticated Access", select "Disabled".
+
+7. Click "OK".
+
+8. Restart the Omnissa Horizon Connection Server service for changes to take effect.</fixtext><fix id="F-91350r1291451_fix" /><check system="C-91445r1291450_chk"><check-content-ref href="Omnissa_Horizon_Connection_Server_STIG.xml" name="M" /><check-content>1. Log in to the Horizon Connection Server Console.
+
+2. From the left pane, navigate to Settings &gt;&gt; Servers.
+
+3. In the right pane, click the "Connection Servers" tab.
+
+4. For each connection server listed, select the server and click "Edit".
+
+5. Click the "Authentication" tab.
+
+6. Locate the drop-down for "Unauthenticated Access" under "Horizon Authentication".
+
+If "Unauthenticated Access" is set to "Enabled", this is a finding.
+
+Note: If "Smart card authentication for users" is set to "Required", this setting is automatically disabled and greyed out, making this control not applicable.</check-content></check></Rule></Group><Group id="V-286764"><title>SRG-APP-000516-AS-000237</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286764r1291685_rule" weight="10.0" severity="medium"><version>HZNV-8X-000150</version><title>The Horizon Connection Server must be configured to restrict USB passthrough access.</title><description>&lt;VulnDiscussion&gt;One of the many benefits of VDI is the separation of the end user from the "desktop" they are accessing. This helps mitigate the risks imposed by physical access. In a traditional desktop scenario, and from a security perspective, physical access is equivalent to ownership. USB devices are physical devices that interact at the driver layer with the guest operating system and are inherently problematic. There are numerous risks posed by USB, including the driver stack, data loss prevention, and malicious devices. Client USB devices are not necessary for general purpose VDI desktops and must be disabled broadly and only enabled selectively as necessary.
+
+Note: USB mouse, keyboard and smart card devices are abstracted by Horizon and are not affected by these Horizon configurations.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Connection Server</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Connection Server</dc:subject><dc:identifier>5772</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91351r1291684_fix">1. Log in to the Horizon Connection Server Console.
+
+2. From the left pane, navigate to Inventory &gt;&gt; Desktops.
+
+3. In the right pane, click the name of each pool that does not explicitly require access to USB devices.
+
+4. In the next screen, click the "Policies" tab.
+
+5. Click "Edit Policies".
+
+6. In the drop-down next to "USB Access", select "Deny".
+
+7. Click "OK".
+
+8. Click the "Policy Overrides" tab.
+
+9. "Edit" or "Remove" as necessary to ensure that configured users with "USB Access" set to "Allow" are only those with explicit, prior permission.</fixtext><fix id="F-91351r1291684_fix" /><check system="C-91446r1291453_chk"><check-content-ref href="Omnissa_Horizon_Connection_Server_STIG.xml" name="M" /><check-content>Interview the SA. USB devices can be blocked in a number of ways:
+
+1. The desktop OS.
+2. A third party DLP solution.
+3. Horizon Agent configuration and GPOs.
+4. Horizon Connection Server global policies.
+5. Horizon Connection Server per-pool policies.
+
+If options 1, 2, or 3 are implemented on all virtual desktops in this system, this control is not applicable. Option 3 is addressed in the Horizon Agent STIG.
+
+Options 4 and 5 overlap. A Global Policy can be defined to deny USB access but this can be overridden by each desktop pool. We will therefore check and fix this at the pool level.
+
+1. Log in to the Horizon Connection Server Console.
+
+2. From the left pane, navigate to Inventory &gt;&gt; Desktops.
+
+3. In the right pane, click the name of each pool that does not explicitly require access to USB devices.
+
+4. On the next screen, click the "Policies" tab.
+
+5. Confirm that the "Applied Policy" is set to "Deny" for "USB Access".
+
+If the "Applied Policy" is not set to "Deny" for "USB Access", this is a finding.
+
+6. Click the "Policy Overrides" tab.
+
+7. Highlight each user.
+
+8. If "USB Access" is set to "Allow" for any user, ensure the exception is required and authorized.
+
+If any user has an override configured that is not required or authorized, this is a finding.</check-content></check></Rule></Group><Group id="V-286765"><title>SRG-APP-000516-AS-000237</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286765r1291458_rule" weight="10.0" severity="medium"><version>HZNV-8X-000151</version><title>The Horizon Connection Server must prevent Multipurpose Internet Mail Extensions (MIME) type sniffing.</title><description>&lt;VulnDiscussion&gt;MIME types define how a given type of file is intended to be processed by the browser. Modern browsers are capable of determining the content type of a file by byte headers and content inspection, allowing the server dictated type to be overridden. An example would be a ".js" that was sent with a "jpg" mime type versus a JavaScript mime type. The browser would normally correct this and process the file as JavaScript. The danger is that a given file could be disguised as something else on the server, like JavaScript, opening up the door to cross-site scripting. 
+
+To disable browser sniffing of content type, the connection server sends the "x-content-type-options: nosniff" header by default. This configuration must be validated and maintained over time.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Connection Server</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Connection Server</dc:subject><dc:identifier>5772</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91352r1291457_fix">If the "HTTP(S) Secure Tunnel" option is not enabled in the Horizon Connection Server configuration, this requirement is not applicable.
+
+1. On the Horizon Connection Server, navigate to:
+
+&lt;install_directory&gt;\sslgateway\conf
+
+2. Open the "locked.properties" file in a text editor or create it if it does not exist.
+
+3. Remove the following line:
+
+x-content-type-options=OFF
+
+4. Save and close the file.
+
+5. Restart the Omnissa Horizon Connection Server service for changes to take effect.</fixtext><fix id="F-91352r1291457_fix" /><check system="C-91447r1291456_chk"><check-content-ref href="Omnissa_Horizon_Connection_Server_STIG.xml" name="M" /><check-content>If the "HTTP(S) Secure Tunnel" option is not enabled in the Horizon Connection Server configuration, this requirement is not applicable.
+
+1. On the Horizon Connection Server, navigate to:
+
+&lt;install_directory&gt;\sslgateway\conf
+
+Note: "&lt;install_directory&gt;" defaults to "%PROGRAMFILES%\Omnissa\Horizon\Server" unless changed during installation.
+
+2. Verify the file "locked.properties" exists.
+
+If the "locked.properties" file does not exist, this is a finding.
+
+3. Open "locked.properties" in a text editor. If there is no "x-content-type-options" setting, this is not a finding.
+
+If "x-content-type-options" is present and set to "OFF", this is a finding.</check-content></check></Rule></Group><Group id="V-286766"><title>SRG-APP-000516-AS-000237</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286766r1291687_rule" weight="10.0" severity="medium"><version>HZNV-8X-000152</version><title>The Horizon Connection Server must not be enrolled in the Omnissa Customer Experience Improvement Program (CEIP).</title><description>&lt;VulnDiscussion&gt;The Omnissa CEIP collects and transmits information about the Horizon environment to Omnissa for purposes such as product improvement, feature development, troubleshooting, and usage analysis. Although the information collected is intended to assist the vendor in improving the product, transmission of environment, configuration, operational, or usage data outside of organizational control may introduce unnecessary risk.
+
+Information regarding system configurations, software versions, deployment characteristics, usage patterns, and other environmental details may provide insight into the organization's infrastructure and could potentially be aggregated or correlated to reveal information useful to an adversary. Even when data is anonymized or sanitized, organizational policy may prohibit the transmission of system information to external parties unless explicitly authorized.
+
+DoW systems must minimize the disclosure of operational and configuration information to external entities and maintain strict control over information leaving the environment. Participation in CEIP is not required for normal Horizon operation and provides no mission-essential functionality.
+
+To reduce the risk of unauthorized information disclosure and maintain control over organizational data, the Horizon Connection Server must not be enrolled in the Omnissa CEIP.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Connection Server</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Connection Server</dc:subject><dc:identifier>5772</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91353r1291686_fix">1. Log in to the Horizon Connection Server Console.
+
+2. From the left pane, navigate to Settings &gt;&gt; Product Licensing and Usage.
+
+3. In the right pane, click the "Customer Experience Program" tab.
+
+4. Click "Edit Settings".
+
+5. Uncheck the box next to "Join the Omnissa Customer Experience Improvement Program".
+
+6. Click "OK".</fixtext><fix id="F-91353r1291686_fix" /><check system="C-91448r1291459_chk"><check-content-ref href="Omnissa_Horizon_Connection_Server_STIG.xml" name="M" /><check-content>1. Log in to the Horizon Connection Server Console.
+
+2. From the left pane, navigate to Settings &gt;&gt; Product Licensing and Usage.
+
+3. In the right pane, click the "Customer Experience Program" tab.
+
+4. If "Customer Experience Improvement Program" is set to "Enabled", this is a finding.</check-content></check></Rule></Group></Benchmark>

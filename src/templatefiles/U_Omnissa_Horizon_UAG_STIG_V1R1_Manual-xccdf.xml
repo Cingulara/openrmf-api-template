@@ -1,0 +1,753 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type='text/xsl' href='STIG_unclass.xsl'?><Benchmark xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:cpe="http://cpe.mitre.org/language/2.0" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xsi:schemaLocation="http://checklists.nist.gov/xccdf/1.1 http://nvd.nist.gov/schema/xccdf-1.1.4.xsd http://cpe.mitre.org/dictionary/2.0 http://cpe.mitre.org/files/cpe-dictionary_2.1.xsd" id="Omnissa_Horizon_UAG" xml:lang="en" xmlns="http://checklists.nist.gov/xccdf/1.1"><status date="2026-10-07">accepted</status><title>Omnissa Horizon Unified Access Gateway (UAG) Security Technical Implementation Guide</title><description>This Security Technical Implementation Guide is published as a tool to improve the security of Department of War (DoW) information systems. The requirements are derived from the National Institute of Standards and Technology (NIST) 800-53 and related documents. Comments or proposed revisions to this document should be sent via email to the following address: disa.stig_spt@mail.mil.</description><notice id="terms-of-use" xml:lang="en"></notice><front-matter xml:lang="en"></front-matter><rear-matter xml:lang="en"></rear-matter><reference href="https://cyber.mil"><dc:publisher>DISA</dc:publisher><dc:source>STIG.DOD.MIL</dc:source></reference><plain-text id="release-info">Release: 1 Benchmark Date: 30 Sep 2026</plain-text><plain-text id="generator">3.5.2</plain-text><plain-text id="conventionsVersion">1.10.0</plain-text><version>1</version><Profile id="MAC-1_Classified"><title>I - Mission Critical Classified</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-286580" selected="true" /><select idref="V-286581" selected="true" /><select idref="V-286582" selected="true" /><select idref="V-286583" selected="true" /><select idref="V-286584" selected="true" /><select idref="V-286585" selected="true" /><select idref="V-286586" selected="true" /><select idref="V-286587" selected="true" /><select idref="V-286588" selected="true" /><select idref="V-286589" selected="true" /><select idref="V-286590" selected="true" /><select idref="V-286591" selected="true" /><select idref="V-286592" selected="true" /><select idref="V-286593" selected="true" /><select idref="V-286594" selected="true" /><select idref="V-286595" selected="true" /><select idref="V-286596" selected="true" /><select idref="V-286597" selected="true" /><select idref="V-286598" selected="true" /><select idref="V-286599" selected="true" /><select idref="V-286600" selected="true" /><select idref="V-286601" selected="true" /><select idref="V-286602" selected="true" /><select idref="V-286603" selected="true" /></Profile><Profile id="MAC-1_Public"><title>I - Mission Critical Public</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-286580" selected="true" /><select idref="V-286581" selected="true" /><select idref="V-286582" selected="true" /><select idref="V-286583" selected="true" /><select idref="V-286584" selected="true" /><select idref="V-286585" selected="true" /><select idref="V-286586" selected="true" /><select idref="V-286587" selected="true" /><select idref="V-286588" selected="true" /><select idref="V-286589" selected="true" /><select idref="V-286590" selected="true" /><select idref="V-286591" selected="true" /><select idref="V-286592" selected="true" /><select idref="V-286593" selected="true" /><select idref="V-286594" selected="true" /><select idref="V-286595" selected="true" /><select idref="V-286596" selected="true" /><select idref="V-286597" selected="true" /><select idref="V-286598" selected="true" /><select idref="V-286599" selected="true" /><select idref="V-286600" selected="true" /><select idref="V-286601" selected="true" /><select idref="V-286602" selected="true" /><select idref="V-286603" selected="true" /></Profile><Profile id="MAC-1_Sensitive"><title>I - Mission Critical Sensitive</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-286580" selected="true" /><select idref="V-286581" selected="true" /><select idref="V-286582" selected="true" /><select idref="V-286583" selected="true" /><select idref="V-286584" selected="true" /><select idref="V-286585" selected="true" /><select idref="V-286586" selected="true" /><select idref="V-286587" selected="true" /><select idref="V-286588" selected="true" /><select idref="V-286589" selected="true" /><select idref="V-286590" selected="true" /><select idref="V-286591" selected="true" /><select idref="V-286592" selected="true" /><select idref="V-286593" selected="true" /><select idref="V-286594" selected="true" /><select idref="V-286595" selected="true" /><select idref="V-286596" selected="true" /><select idref="V-286597" selected="true" /><select idref="V-286598" selected="true" /><select idref="V-286599" selected="true" /><select idref="V-286600" selected="true" /><select idref="V-286601" selected="true" /><select idref="V-286602" selected="true" /><select idref="V-286603" selected="true" /></Profile><Profile id="MAC-2_Classified"><title>II - Mission Support Classified</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-286580" selected="true" /><select idref="V-286581" selected="true" /><select idref="V-286582" selected="true" /><select idref="V-286583" selected="true" /><select idref="V-286584" selected="true" /><select idref="V-286585" selected="true" /><select idref="V-286586" selected="true" /><select idref="V-286587" selected="true" /><select idref="V-286588" selected="true" /><select idref="V-286589" selected="true" /><select idref="V-286590" selected="true" /><select idref="V-286591" selected="true" /><select idref="V-286592" selected="true" /><select idref="V-286593" selected="true" /><select idref="V-286594" selected="true" /><select idref="V-286595" selected="true" /><select idref="V-286596" selected="true" /><select idref="V-286597" selected="true" /><select idref="V-286598" selected="true" /><select idref="V-286599" selected="true" /><select idref="V-286600" selected="true" /><select idref="V-286601" selected="true" /><select idref="V-286602" selected="true" /><select idref="V-286603" selected="true" /></Profile><Profile id="MAC-2_Public"><title>II - Mission Support Public</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-286580" selected="true" /><select idref="V-286581" selected="true" /><select idref="V-286582" selected="true" /><select idref="V-286583" selected="true" /><select idref="V-286584" selected="true" /><select idref="V-286585" selected="true" /><select idref="V-286586" selected="true" /><select idref="V-286587" selected="true" /><select idref="V-286588" selected="true" /><select idref="V-286589" selected="true" /><select idref="V-286590" selected="true" /><select idref="V-286591" selected="true" /><select idref="V-286592" selected="true" /><select idref="V-286593" selected="true" /><select idref="V-286594" selected="true" /><select idref="V-286595" selected="true" /><select idref="V-286596" selected="true" /><select idref="V-286597" selected="true" /><select idref="V-286598" selected="true" /><select idref="V-286599" selected="true" /><select idref="V-286600" selected="true" /><select idref="V-286601" selected="true" /><select idref="V-286602" selected="true" /><select idref="V-286603" selected="true" /></Profile><Profile id="MAC-2_Sensitive"><title>II - Mission Support Sensitive</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-286580" selected="true" /><select idref="V-286581" selected="true" /><select idref="V-286582" selected="true" /><select idref="V-286583" selected="true" /><select idref="V-286584" selected="true" /><select idref="V-286585" selected="true" /><select idref="V-286586" selected="true" /><select idref="V-286587" selected="true" /><select idref="V-286588" selected="true" /><select idref="V-286589" selected="true" /><select idref="V-286590" selected="true" /><select idref="V-286591" selected="true" /><select idref="V-286592" selected="true" /><select idref="V-286593" selected="true" /><select idref="V-286594" selected="true" /><select idref="V-286595" selected="true" /><select idref="V-286596" selected="true" /><select idref="V-286597" selected="true" /><select idref="V-286598" selected="true" /><select idref="V-286599" selected="true" /><select idref="V-286600" selected="true" /><select idref="V-286601" selected="true" /><select idref="V-286602" selected="true" /><select idref="V-286603" selected="true" /></Profile><Profile id="MAC-3_Classified"><title>III - Administrative Classified</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-286580" selected="true" /><select idref="V-286581" selected="true" /><select idref="V-286582" selected="true" /><select idref="V-286583" selected="true" /><select idref="V-286584" selected="true" /><select idref="V-286585" selected="true" /><select idref="V-286586" selected="true" /><select idref="V-286587" selected="true" /><select idref="V-286588" selected="true" /><select idref="V-286589" selected="true" /><select idref="V-286590" selected="true" /><select idref="V-286591" selected="true" /><select idref="V-286592" selected="true" /><select idref="V-286593" selected="true" /><select idref="V-286594" selected="true" /><select idref="V-286595" selected="true" /><select idref="V-286596" selected="true" /><select idref="V-286597" selected="true" /><select idref="V-286598" selected="true" /><select idref="V-286599" selected="true" /><select idref="V-286600" selected="true" /><select idref="V-286601" selected="true" /><select idref="V-286602" selected="true" /><select idref="V-286603" selected="true" /></Profile><Profile id="MAC-3_Public"><title>III - Administrative Public</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-286580" selected="true" /><select idref="V-286581" selected="true" /><select idref="V-286582" selected="true" /><select idref="V-286583" selected="true" /><select idref="V-286584" selected="true" /><select idref="V-286585" selected="true" /><select idref="V-286586" selected="true" /><select idref="V-286587" selected="true" /><select idref="V-286588" selected="true" /><select idref="V-286589" selected="true" /><select idref="V-286590" selected="true" /><select idref="V-286591" selected="true" /><select idref="V-286592" selected="true" /><select idref="V-286593" selected="true" /><select idref="V-286594" selected="true" /><select idref="V-286595" selected="true" /><select idref="V-286596" selected="true" /><select idref="V-286597" selected="true" /><select idref="V-286598" selected="true" /><select idref="V-286599" selected="true" /><select idref="V-286600" selected="true" /><select idref="V-286601" selected="true" /><select idref="V-286602" selected="true" /><select idref="V-286603" selected="true" /></Profile><Profile id="MAC-3_Sensitive"><title>III - Administrative Sensitive</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-286580" selected="true" /><select idref="V-286581" selected="true" /><select idref="V-286582" selected="true" /><select idref="V-286583" selected="true" /><select idref="V-286584" selected="true" /><select idref="V-286585" selected="true" /><select idref="V-286586" selected="true" /><select idref="V-286587" selected="true" /><select idref="V-286588" selected="true" /><select idref="V-286589" selected="true" /><select idref="V-286590" selected="true" /><select idref="V-286591" selected="true" /><select idref="V-286592" selected="true" /><select idref="V-286593" selected="true" /><select idref="V-286594" selected="true" /><select idref="V-286595" selected="true" /><select idref="V-286596" selected="true" /><select idref="V-286597" selected="true" /><select idref="V-286598" selected="true" /><select idref="V-286599" selected="true" /><select idref="V-286600" selected="true" /><select idref="V-286601" selected="true" /><select idref="V-286602" selected="true" /><select idref="V-286603" selected="true" /></Profile><Group id="V-286580"><title>SRG-NET-000015-ALG-000016</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286580r1290903_rule" weight="10.0" severity="medium"><version>UAGA-8X-000001</version><title>The UAG must enforce approved authorizations for logical access to information and system resources by employing identity-based, role-based, and/or attribute-based security policies.</title><description>&lt;VulnDiscussion&gt;The UAG administrative interface provides two roles, a full administrative role, and a low-privilege administrator role that can perform a limited number of tasks such as read-only operations, system monitoring, downloading logs, and exporting configurations.
+
+Care must be taken to ensure only authorized users are provided access to the UAG administrative interface, and the list of low-privilege administrator accounts is periodically reviewed for accuracy.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Unified Access Gateway (UAG)</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Unified Access Gateway (UAG)</dc:subject><dc:identifier>5773</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000213</ident><fixtext fixref="F-91167r1290902_fix">Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to Advanced Settings &gt;&gt; Account Settings. 
+
+Click the gear icon to edit.
+
+Enable or disable each privileged account to conform to organizational roles.
+
+Click "Save" and "Close".</fixtext><fix id="F-91167r1290902_fix" /><check system="C-91262r1290901_chk"><check-content-ref href="Omnissa_Horizon_Unified_Access_Gateway_(UAG)_STIG.xml" name="M" /><check-content>Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to Advanced Settings &gt;&gt; Account Settings. 
+
+Click the gear icon to edit.
+
+Verify the privileged accounts are configured and enabled based on organizational roles.
+
+If the UAG contains any enabled privileged accounts and do not conform to organizational roles, this is a finding. </check-content></check></Rule></Group><Group id="V-286581"><title>SRG-NET-000041-ALG-000022</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286581r1290906_rule" weight="10.0" severity="medium"><version>UAGA-8X-000011</version><title>The UAG administrative interface must display the Standard Mandatory DoW-approved Notice and Consent Banner before allowing access.</title><description>&lt;VulnDiscussion&gt;Application servers are required to display the Standard Mandatory DoW Notice and Consent Banner before granting access to the system, providing privacy and security notices consistent with applicable federal laws, Executive Orders, directives, policies, regulations, standards, and guidance that states that:
+
+(i) users are accessing a U.S. government information system;
+(ii) system usage may be monitored, recorded, and subject to audit;
+(iii) unauthorized use of the system is prohibited and subject to criminal and civil penalties; and
+(iv) the use of the system indicates consent to monitoring and recording.
+
+System use notification messages can be implemented in the form of warning banners displayed when individuals log on to the information system.
+
+System use notification is intended only for information system access including an interactive logon interface with a human user, and is not required when an interactive interface does not exist.
+
+Use this banner for desktops, laptops, and other devices accommodating banners of 1300 characters. The banner must be implemented as a click-through banner at logon (to the extent permitted by the operating system), meaning it prevents further activity on the information system unless and until the user executes a positive action to manifest agreement by clicking on a box indicating "OK".
+
+"You are accessing a U.S. Government (USG) Information System (IS) that is provided for USG-authorized use only.
+By using this IS (which includes any device attached to this IS), you consent to the following conditions:
+-The USG routinely intercepts and monitors communications on this IS for purposes including, but not limited to, penetration testing, COMSEC monitoring, network operations and defense, personnel misconduct (PM), law enforcement (LE), and counterintelligence (CI) investigations.
+-At any time, the USG may inspect and seize data stored on this IS.
+-Communications using, or data stored on, this IS are not private, are subject to routine monitoring, interception, and search, and may be disclosed or used for any USG-authorized purpose.
+-This IS includes security measures (e.g., authentication and access controls) to protect USG interests--not for your personal benefit or privacy.
+-Notwithstanding the above, using this IS does not constitute consent to PM, LE or CI investigative searching or monitoring of the content of privileged communications, or work product, related to personal representation or services by attorneys, psychotherapists, or clergy, and their assistants. Such communications and work product are private and confidential. See User Agreement for details."&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Unified Access Gateway (UAG)</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Unified Access Gateway (UAG)</dc:subject><dc:identifier>5773</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000048</ident><fixtext fixref="F-91168r1290905_fix">Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to Advanced Settings &gt;&gt; System Configuration.
+
+Click the gear icon to edit.
+
+Scroll down to the "Admin Disclaimer Text" field.
+
+In the "Admin Disclaimer Text" field, supply the Standard Mandatory DoW Notice and Consent Banner text:
+
+"You are accessing a U.S. Government (USG) Information System (IS) that is provided for USG-authorized use only.
+By using this IS (which includes any device attached to this IS), you consent to the following conditions:
+-The USG routinely intercepts and monitors communications on this IS for purposes including, but not limited to, penetration testing, COMSEC monitoring, network operations and defense, personnel misconduct (PM), law enforcement (LE), and counterintelligence (CI) investigations.
+-At any time, the USG may inspect and seize data stored on this IS.
+-Communications using, or data stored on, this IS are not private, are subject to routine monitoring, interception, and search, and may be disclosed or used for any USG-authorized purpose.
+-This IS includes security measures (e.g., authentication and access controls) to protect USG interests--not for your personal benefit or privacy.
+-Notwithstanding the above, using this IS does not constitute consent to PM, LE or CI investigative searching or monitoring of the content of privileged communications, or work product, related to personal representation or services by attorneys, psychotherapists, or clergy, and their assistants. Such communications and work product are private and confidential. See User Agreement for details."
+
+Click "Save".</fixtext><fix id="F-91168r1290905_fix" /><check system="C-91263r1290904_chk"><check-content-ref href="Omnissa_Horizon_Unified_Access_Gateway_(UAG)_STIG.xml" name="M" /><check-content>Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to Advanced Settings &gt;&gt; System Configuration.
+
+Click the gear icon to edit.
+
+Scroll down to the "Admin Disclaimer Text" field.
+
+If the "Admin Disclaimer Text" field does not contain the Standard Mandatory DoW Notice and Consent Banner text, this is a finding.</check-content></check></Rule></Group><Group id="V-286582"><title>SRG-NET-000042-ALG-000023</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286582r1294285_rule" weight="10.0" severity="medium"><version>UAGA-8X-000012</version><title>The UAG user interface must display the Standard Mandatory DoW-approved Notice and Consent Banner before allowing access.</title><description>&lt;VulnDiscussion&gt;Application servers are required to display the Standard Mandatory DoW Notice and Consent Banner before granting access to the system, providing privacy and security notices consistent with applicable federal laws, Executive Orders, directives, policies, regulations, standards, and guidance that states that:
+
+(i) users are accessing a U.S. government information system;
+(ii) system usage may be monitored, recorded, and subject to audit;
+(iii) unauthorized use of the system is prohibited and subject to criminal and civil penalties; and
+(iv) the use of the system indicates consent to monitoring and recording.
+
+System use notification messages can be implemented in the form of warning banners displayed when individuals log on to the information system.
+
+System use notification is intended only for information system access including an interactive logon interface with a human user, and is not required when an interactive interface does not exist.
+
+Use this banner for desktops, laptops, and other devices accommodating banners of 1300 characters. The banner must be implemented as a click-through banner at logon (to the extent permitted by the operating system), meaning it prevents further activity on the information system unless and until the user executes a positive action to manifest agreement by clicking on a box indicating "OK".
+
+"You are accessing a U.S. Government (USG) Information System (IS) that is provided for USG-authorized use only.
+By using this IS (which includes any device attached to this IS), you consent to the following conditions:
+-The USG routinely intercepts and monitors communications on this IS for purposes including, but not limited to, penetration testing, COMSEC monitoring, network operations and defense, personnel misconduct (PM), law enforcement (LE), and counterintelligence (CI) investigations.
+-At any time, the USG may inspect and seize data stored on this IS.
+-Communications using, or data stored on, this IS are not private, are subject to routine monitoring, interception, and search, and may be disclosed or used for any USG-authorized purpose.
+-This IS includes security measures (e.g., authentication and access controls) to protect USG interests--not for your personal benefit or privacy.
+-Notwithstanding the above, using this IS does not constitute consent to PM, LE or CI investigative searching or monitoring of the content of privileged communications, or work product, related to personal representation or services by attorneys, psychotherapists, or clergy, and their assistants. Such communications and work product are private and confidential. See User Agreement for details."
+
+Satisfies: SRG-NET-000042-ALG-000023, SRG-NET-000043-ALG-000024&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Unified Access Gateway (UAG)</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Unified Access Gateway (UAG)</dc:subject><dc:identifier>5773</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000050</ident><ident system="http://cyber.mil/cci">CCI-001384</ident><ident system="http://cyber.mil/cci">CCI-001385</ident><ident system="http://cyber.mil/cci">CCI-001386</ident><ident system="http://cyber.mil/cci">CCI-001387</ident><ident system="http://cyber.mil/cci">CCI-001388</ident><fixtext fixref="F-91169r1294284_fix">If the UAG Horizon Edge Settings are disabled, this control is not applicable.
+
+Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to General Settings &gt;&gt; Edge Service Settings. Toggle the slider to show the settings.
+
+Click the gear icon next to "Horizon Settings".
+
+If necessary, toggle the slider next to "Enable Horizon" to show the settings. Click "More" to expand the settings.
+
+In the "Disclaimer Text" field, supply the Standard Mandatory DoW Notice and Consent Banner text:
+
+"You are accessing a U.S. Government (USG) Information System (IS) that is provided for USG-authorized use only.
+By using this IS (which includes any device attached to this IS), you consent to the following conditions:
+-The USG routinely intercepts and monitors communications on this IS for purposes including, but not limited to, penetration testing, COMSEC monitoring, network operations and defense, personnel misconduct (PM), law enforcement (LE), and counterintelligence (CI) investigations.
+-At any time, the USG may inspect and seize data stored on this IS.
+-Communications using, or data stored on, this IS are not private, are subject to routine monitoring, interception, and search, and may be disclosed or used for any USG-authorized purpose.
+-This IS includes security measures (e.g., authentication and access controls) to protect USG interests--not for your personal benefit or privacy.
+-Notwithstanding the above, using this IS does not constitute consent to PM, LE or CI investigative searching or monitoring of the content of privileged communications, or work product, related to personal representation or services by attorneys, psychotherapists, or clergy, and their assistants. Such communications and work product are private and confidential. See User Agreement for details."
+
+Click "Save".</fixtext><fix id="F-91169r1294284_fix" /><check system="C-91264r1294283_chk"><check-content-ref href="Omnissa_Horizon_Unified_Access_Gateway_(UAG)_STIG.xml" name="M" /><check-content>If the UAG Horizon Edge Settings are disabled, this control is not applicable.
+
+Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to General Settings &gt;&gt; Edge Service Settings. Toggle the slider to show the settings.
+
+Click the gear icon next to "Horizon Settings".
+
+If necessary, toggle the slider next to "Enable Horizon" to show the settings. Click "More" to expand the settings.
+
+If the "Disclaimer Text" field does not contain the Standard Mandatory DoW Notice and Consent Banner text, this is a finding.
+
+Note: The "Disclaimer Text" field will not show unless common access card (CAC) authorization is configured first in "Auth Methods".</check-content></check></Rule></Group><Group id="V-286583"><title>SRG-NET-000062-ALG-000011</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286583r1291665_rule" weight="10.0" severity="medium"><version>UAGA-8X-000016</version><title>The FIPS version of the UAG must be deployed to protect the confidentiality and integrity of remote access sessions.</title><description>&lt;VulnDiscussion&gt;Without confidentiality protection mechanisms, unauthorized individuals may gain access to sensitive information via a remote access session.
+
+Remote access is access to DoW nonpublic information systems by an authorized user (or an information system) communicating through an external, nonorganization-controlled network. Remote access methods include broadband connections, wireless connections, and proxied remote encrypted traffic (e.g., TLS gateways, web content filters, and webmail proxies), for example.
+
+Encryption provides a means to secure the remote connection to prevent unauthorized access to the data traversing the remote access connection, thereby providing a degree of confidentiality. The encryption strength of the mechanism is selected based on the security categorization of the information.
+
+Satisfies: SRG-NET-000062-ALG-000011, SRG-NET-000062-ALG-000092, SRG-NET-000063-ALG-000012, SRG-NET-000230-ALG-000113, SRG-NET-000234-ALG-000116, SRG-NET-000510-ALG-000025, SRG-NET-000510-ALG-000040, SRG-NET-000510-ALG-000111, SRG-NET-000570-ALG-000015, SRG-NET-000575-ALG-000020&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Unified Access Gateway (UAG)</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Unified Access Gateway (UAG)</dc:subject><dc:identifier>5773</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000068</ident><ident system="http://cyber.mil/cci">CCI-001453</ident><ident system="http://cyber.mil/cci">CCI-001184</ident><ident system="http://cyber.mil/cci">CCI-001188</ident><ident system="http://cyber.mil/cci">CCI-002450</ident><fixtext fixref="F-91170r1290911_fix">The UAG is distributed as two distinct .ova packages, the FIPS 140 version and the non-FIPS 140 version. 
+
+There is no way to enable FIPS on the non-FIPS version of the UAG. The fix for this finding is to redeploy the UAG using the FIPS .ova. This is beyond the scope of this STIG but is documented on https://docs.omnissa.com.</fixtext><fix id="F-91170r1290911_fix" /><check system="C-91265r1291664_chk"><check-content-ref href="Omnissa_Horizon_Unified_Access_Gateway_(UAG)_STIG.xml" name="M" /><check-content>Log in to the UAG administrative interface as an administrator.
+
+At the top of the page, the text reads "Unified Access Gateway Appliance vXX.XX". 
+
+When the UAG is the version that uses FIPS 140-validated cryptographic modules, the line below will be "(FIPS)".
+
+If the UAG appliance is not the version that uses FIPS 140-validated cryptographic modules, this is a finding.</check-content></check></Rule></Group><Group id="V-286584"><title>SRG-NET-000062-ALG-000150</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286584r1290915_rule" weight="10.0" severity="medium"><version>UAGA-8X-000018</version><title>The UAG must be configured to comply with the TLS versions required by NIST SP 800-52.</title><description>&lt;VulnDiscussion&gt;Preventing the disclosure of transmitted information requires that the UAG take measures to employ strong cryptographic mechanisms to protect information during transmission. This is typically achieved through the use of Transport Layer Security (TLS).
+
+TLS must be enabled and non-FIPS-approved SSL versions must be disabled. NIST SP 800-52 specifies the preferred configurations for government systems.
+
+According to NIST and as of publication, TLS 1.1 (and earlier) must not be used, while TLS 1.2 and TLS 1.3 must be enabled.
+
+Note: Mandating TLS 1.2 or TLS 1.3 may affect certain client types. Test and implement carefully.
+
+Satisfies: SRG-NET-000062-ALG-000150, SRG-NET-000147-ALG-000095, SRG-NET-000400-ALG-000097&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Unified Access Gateway (UAG)</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Unified Access Gateway (UAG)</dc:subject><dc:identifier>5773</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000068</ident><ident system="http://cyber.mil/cci">CCI-001941</ident><ident system="http://cyber.mil/cci">CCI-000197</ident><fixtext fixref="F-91171r1290914_fix">Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to Advanced Settings &gt;&gt; System Configuration.
+
+Click the gear icon to edit.
+
+Locate the "Enable TLS" sliders. Position the sliders as follows:
+
+"Enable TLS 1.1" : Disabled
+"Enable TLS 1.2 and TLS 1.3" : Enabled
+
+Click "Save".</fixtext><fix id="F-91171r1290914_fix" /><check system="C-91266r1290913_chk"><check-content-ref href="Omnissa_Horizon_Unified_Access_Gateway_(UAG)_STIG.xml" name="M" /><check-content>Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to Advanced Settings &gt;&gt; System Configuration.
+
+Click the gear icon to edit.
+
+Locate the "Enable TLS" sliders. Validate the sliders as follows:
+
+"Enable TLS 1.1" : Disabled
+"Enable TLS 1.2 and TLS 1.3" : Enabled
+
+If the supported TLS protocols are not configured as above, this is a finding.
+
+Note: When the FIPS UAG appliance is deployed, the "Enable TLS 1.1 " slider will be disabled and greyed out. The "Enable TLS 1.2" slider can enabled.</check-content></check></Rule></Group><Group id="V-286585"><title>SRG-NET-000131-ALG-000085</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286585r1290918_rule" weight="10.0" severity="medium"><version>UAGA-8X-000034</version><title>The UAG must not have unnecessary services and functions enabled.</title><description>&lt;VulnDiscussion&gt;The primary function of the UAG is to proxy connections to a Horizon Connection Server. There are multiple methods that clients can use to connect to a Horizon Connection Server, including PCoIP, Blast, HTML Access, and Secure Tunnels. Any of the methods that are not used in the environment must not be enabled to limit attack surface area.
+
+Satisfies: SRG-NET-000131-ALG-000085, SRG-NET-000131-ALG-000086, SRG-NET-000313-ALG-000010&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Unified Access Gateway (UAG)</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Unified Access Gateway (UAG)</dc:subject><dc:identifier>5773</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000381</ident><ident system="http://cyber.mil/cci">CCI-002314</ident><fixtext fixref="F-91172r1290917_fix">Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to "General Settings" &gt;&gt; "Edge Service Settings" &gt;&gt; Toggle the slider to show the settings.
+
+Click the gear icon next to "Horizon Settings".
+
+If necessary, toggle the slider next to "Enable Horizon" to show the settings.
+
+For each item below, enable or disable the toggle based on desired environment settings:
+
+Enable PCOIP
+Enable Blast
+Enable Tunnel
+Enable UDP Tunnel Server
+Disable Web Client
+
+Click "Save".
+
+Navigate to General Settings &gt;&gt; Edge Service Settings. Toggle the slider to show the settings.
+
+Click the gear icon next to each of the following, then enable or disable the toggle based on desired environment settings:
+
+Reverse Proxy Settings (not supported in FIPS mode)
+Tunnel Settings
+Secure Email Gateway Settings
+Content Gateway Settings (not supported in FIPS mode)
+
+Click "Save".</fixtext><fix id="F-91172r1290917_fix" /><check system="C-91267r1290916_chk"><check-content-ref href="Omnissa_Horizon_Unified_Access_Gateway_(UAG)_STIG.xml" name="M" /><check-content>Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to General Settings &gt;&gt; Edge Service Settings. Toggle the slider to show the settings.
+
+Click the gear icon next to "Horizon Settings".
+
+If necessary, toggle the slider next to "Enable Horizon" to show the settings.
+
+Check the status of the following toggle items:
+
+Enable PCOIP
+Enable Blast
+Enable UDP Tunnel Server
+Enable Tunnel
+Disable Web Client
+
+If any item is enabled but not in use in the environment, this is a finding.
+
+Navigate to General Settings &gt;&gt; Edge Service Settings. Toggle the slider to show the settings.
+
+Click the gear icon next to each of the following:
+
+Reverse Proxy Settings (not supported in FIPS mode)
+Tunnel Settings
+Secure Email Gateway Settings
+Content Gateway Settings (not supported in FIPS mode)
+
+If any non-Horizon Edge Service is enabled, but not in use in the environment, this is a finding.</check-content></check></Rule></Group><Group id="V-286586"><title>SRG-NET-000132-ALG-000087</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286586r1294287_rule" weight="10.0" severity="medium"><version>UAGA-8X-000036</version><title>The UAG must be configured to prohibit or restrict the use of functions, ports, protocols, and/or services, as defined in the Ports, Protocols, and Services Management (PPSM) Category Assurance List (CAL) and vulnerability assessments.</title><description>&lt;VulnDiscussion&gt;The use of unauthorized functions, ports, protocols, or services increases the attack surface of the UAG and may expose the system to exploitation. Restricting network-accessible services to only those required for mission operations reduces risk, supports least functionality principles, and helps ensure compliance with organizational PPSM requirements and vulnerability management processes.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Unified Access Gateway (UAG)</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Unified Access Gateway (UAG)</dc:subject><dc:identifier>5773</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000382</ident><fixtext fixref="F-91173r1290920_fix">Configure the UAG to permit only organization-authorized services, ports, and protocols.
+
+Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to General Settings &gt;&gt; Edge Service Settings. Toggle the slider to show the settings.
+
+Disable any Edge service that is not required for operational use.
+
+Remove or restrict any unauthorized listener ports.
+
+Disable any protocol that is not approved by the organization.
+
+Update the configuration to align with the approved PPSM registration and organization security policy.
+
+Save the configuration and restart affected services if required.</fixtext><fix id="F-91173r1290920_fix" /><check system="C-91268r1294286_chk"><check-content-ref href="Omnissa_Horizon_Unified_Access_Gateway_(UAG)_STIG.xml" name="M" /><check-content>Verify the UAG is configured to expose only those services, ports, and protocols authorized by the organization's PPSM registration and approved system baseline.
+
+Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to General Settings &gt;&gt; Edge Service Settings. Toggle the slider to show the settings.
+
+Review all enabled Edge services.
+
+Review the listener ports configured for each enabled service.
+
+Review the protocols enabled for client and administrative access.
+
+Compare the configured services, ports, and protocols against the organization's PPSM registration and approved architecture documentation.
+
+Verify the following:
+
+- Only required services are enabled.
+- Unused services are disabled.
+- Only approved ports are listening.
+- Only approved protocols are enabled.
+- Services identified as unnecessary or vulnerable by the organization have been disabled or otherwise mitigated.
+
+If any unauthorized, unnecessary, or unapproved functions, ports, protocols, or services are enabled, this is a finding.</check-content></check></Rule></Group><Group id="V-286587"><title>SRG-NET-000138-ALG-000089</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286587r1291669_rule" weight="10.0" severity="medium"><version>UAGA-8X-000039</version><title>The UAG must point to a specific Horizon server.</title><description>&lt;VulnDiscussion&gt;A UAG must be paired with a specific Horizon server or a load balancer, depending on site specific architectures. This pairing is required for basic UAG to Horizon operation and ensures that authentication requests go to the proper servers.
+
+Satisfies: SRG-NET-000138-ALG-000089, SRG-NET-000364-ALG-000122&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Unified Access Gateway (UAG)</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Unified Access Gateway (UAG)</dc:subject><dc:identifier>5773</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000764</ident><ident system="http://cyber.mil/cci">CCI-002403</ident><fixtext fixref="F-91174r1290923_fix">Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to General Settings &gt;&gt; Edge Service Settings. Toggle the slider to show the settings.
+
+Click the gear icon next to "Horizon Settings".
+
+If necessary, toggle the slider next to "Enable Horizon" to show the settings.
+
+Ensure the "Connection Server URL" is configured with the correct Horizon Connection Server (or load balancer, depending on architecture) information.
+
+Click "Save".</fixtext><fix id="F-91174r1290923_fix" /><check system="C-91269r1290922_chk"><check-content-ref href="Omnissa_Horizon_Unified_Access_Gateway_(UAG)_STIG.xml" name="M" /><check-content>Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to General Settings &gt;&gt; Edge Service Settings. Toggle the slider to show the settings.
+
+Click the gear icon next to "Horizon Settings".
+
+If necessary, toggle the slider next to "Enable Horizon" to show the settings.
+
+If the "Connection Server URL" is not configured with the correct Horizon Connection Server (or load balancer, depending on architecture) information, this is a finding.
+
+If the UAG is not intended to provide Horizon services, but is used for other services in the environment, this control is not applicable.</check-content></check></Rule></Group><Group id="V-286588"><title>SRG-NET-000140-ALG-000094</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286588r1294288_rule" weight="10.0" severity="medium"><version>UAGA-8X-000040</version><title>The UAG must perform initial validation of user Public Key Infrastructure (PKI) credentials.</title><description>&lt;VulnDiscussion&gt;The UAG must be configured to perform initial validation of user common access card (CAC) certificates before passing authentication on to the Horizon server. The UAG does not perform authentication itself. This is done on the Horizon server, but it can ensure that the user certificate is trusted and allowed to attempt authentication.
+
+Satisfies: SRG-NET-000140-ALG-000094, SRG-NET-000339-ALG-000090&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Unified Access Gateway (UAG)</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Unified Access Gateway (UAG)</dc:subject><dc:identifier>5773</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000766</ident><ident system="http://cyber.mil/cci">CCI-004046</ident><fixtext fixref="F-91175r1290926_fix">Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to General Settings &gt;&gt; Authentication Settings. Toggle the slider to show the settings.
+
+Click the gear icon next to "X.509 Certificate".
+
+Toggle the slider next to "Enable X.509 Certificate". 
+
+Click "Save".</fixtext><fix id="F-91175r1290926_fix" /><check system="C-91270r1290925_chk"><check-content-ref href="Omnissa_Horizon_Unified_Access_Gateway_(UAG)_STIG.xml" name="M" /><check-content>Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to General Settings &gt;&gt; Edge Service Settings. Toggle the slider to show the settings.
+
+Click the gear icon next to "X.509 Certificate".
+
+If the "Enable X.509 Certificate" is not toggled, this is a finding.</check-content></check></Rule></Group><Group id="V-286589"><title>SRG-NET-000164-ALG-000100</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286589r1291694_rule" weight="10.0" severity="medium"><version>UAGA-8X-000042</version><title>The UAG must be configured to determine certificate validity.</title><description>&lt;VulnDiscussion&gt;A certificate's certification path is the path from the end entity certificate to a trusted root certification authority (CA). Certification path validation is necessary for a relying party to make an informed decision regarding acceptance of an end entity certificate.
+
+Certification path validation includes checks such as certificate issuer trust, time validity, and revocation status for each certificate in the certification path. Revocation status information for CA and subject certificates in a certification path is commonly provided via certificate revocation lists (CRLs) or online certificate status protocol (OCSP) responses.
+
+The UAG provides an "Extended Server Certificate Validation" option that will verify information including hostname match, verification status, and validity period.
+
+Satisfies: SRG-NET-000164-ALG-000100, SRG-NET-000345-ALG-000099&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Unified Access Gateway (UAG)</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Unified Access Gateway (UAG)</dc:subject><dc:identifier>5773</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000185</ident><ident system="http://cyber.mil/cci">CCI-004068</ident><fixtext fixref="F-91176r1290929_fix">Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to General Settings &gt;&gt; Authentication Settings. Toggle the slider to show the settings.
+
+Click the gear icon next to "X.509 Certificate".
+
+Toggle the slider next to "Enable Cert Revocation", if necessary.
+
+Ensure that at least one of the following options is enabled:
+
+Option 1: Either the "Use CRL from Certificates" checkbox is enabled or the "CRL Location" text box contains a value.
+
+Option 2: Ensure the "Enable OCSP Revocation" checkbox is enabled, and either the "Use OCSP URL from certificate" checkbox is enabled or the "OCSP URL" text box contains a value.
+
+If both options are enabled (CRL and OCSP), ensure the "Use CRL in case of OCSP Failure" toggle is enabled.
+
+Click "Save".</fixtext><fix id="F-91176r1290929_fix" /><check system="C-91271r1291693_chk"><check-content-ref href="Omnissa_Horizon_Unified_Access_Gateway_(UAG)_STIG.xml" name="M" /><check-content>Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to General Settings &gt;&gt; Authentication Settings. Toggle the slider to show the settings.
+
+Click the gear icon next to "X.509 Certificate".
+
+If "Enable Cert Revocation" is not toggled on, this is a finding.
+
+Verify that at least one of the following options is enabled:
+
+Option 1: Either the "Use CRL from Certificates" checkbox is enabled or the "CRL Location" text box contains a valid value.
+
+Option 2: Verify the "Enable OCSP Revocation" checkbox is enabled, and either the "Use OCSP URL from certificate" checkbox is enabled or the "OCSP URL" text box contains a valid value.
+
+If both options are enabled (CRL and OCSP), verify the "Use CRL in case of OCSP Failure" toggle is enabled.
+
+If neither CRL nor OCSP certificate validation is enabled, this is a finding.</check-content></check></Rule></Group><Group id="V-286590"><title>SRG-NET-000164-ALG-000100</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286590r1290933_rule" weight="10.0" severity="medium"><version>UAGA-8X-000157</version><title>The UAG must validate certificates used for TLS functions by performing RFC 5280-compliant certification path validation.</title><description>&lt;VulnDiscussion&gt;A certificate's certification path is the path from the end entity certificate to a trusted root certification authority (CA). Certification path validation is necessary for a relying party to make an informed decision regarding acceptance of an end entity certificate. 
+
+The UAG provides an "Extended Server Certificate Validation" option that will verify information including hostname match, verification status, and validity period.
+
+Satisfies: SRG-NET-000164-ALG-000100, SRG-NET-000750-ALG-000140&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Unified Access Gateway (UAG)</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Unified Access Gateway (UAG)</dc:subject><dc:identifier>5773</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000185</ident><ident system="http://cyber.mil/cci">CCI-004909</ident><fixtext fixref="F-91177r1290932_fix">Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to Advanced Settings &gt;&gt; System Configuration.
+
+Click the gear icon to edit.
+
+Scroll down to the "Extended Server Certificate Validation" field and enable the toggle.
+
+Click "Save".</fixtext><fix id="F-91177r1290932_fix" /><check system="C-91272r1290931_chk"><check-content-ref href="Omnissa_Horizon_Unified_Access_Gateway_(UAG)_STIG.xml" name="M" /><check-content>Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to Advanced Settings &gt;&gt; System Configuration.
+
+Click the gear icon to edit.
+
+Scroll down to the "Extended Server Certificate Validation" field.
+
+If the "Extended Server Certificate Validation" toggle is not enabled, this is a finding.</check-content></check></Rule></Group><Group id="V-286591"><title>SRG-NET-000213-ALG-000107</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286591r1290936_rule" weight="10.0" severity="medium"><version>UAGA-8X-000047</version><title>The UAG must limit the length of time that a client session can stay connected.</title><description>&lt;VulnDiscussion&gt;Terminating an idle session within a short time period reduces the window of opportunity for unauthorized personnel to take control of a user session. For this reason, the UAG must enforce an absolute limit on client connection times.
+
+Note: This value must be the same as the "Forcibly disconnect users" setting on the Horizon Connection Server(s).
+
+Satisfies: SRG-NET-000213-ALG-000107, SRG-NET-000337-ALG-000096&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Unified Access Gateway (UAG)</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Unified Access Gateway (UAG)</dc:subject><dc:identifier>5773</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-001133</ident><ident system="http://cyber.mil/cci">CCI-002038</ident><fixtext fixref="F-91178r1290935_fix">Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to Advanced Settings &gt;&gt; System Configuration.
+
+Click the gear icon to edit.
+
+Scroll down to the "Session Timeout" field.
+
+Set the "Session Timeout" value within the organization defined permitted time limit.
+
+Click "Save".
+
+Note: The "Session Timeout" value on the UAG must be the same as the "Forcibly disconnect users" value on the Horizon Connection Server(s).</fixtext><fix id="F-91178r1290935_fix" /><check system="C-91273r1290934_chk"><check-content-ref href="Omnissa_Horizon_Unified_Access_Gateway_(UAG)_STIG.xml" name="M" /><check-content>Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to Advanced Settings &gt;&gt; System Configuration.
+
+Click the gear icon to edit.
+
+Scroll down to the "Session Timeout" field.
+
+If the "Session Timeout" is not configured within the organization defined permitted time limit (default is 10 hours), this is a finding.</check-content></check></Rule></Group><Group id="V-286592"><title>SRG-NET-000334-ALG-000050</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286592r1291673_rule" weight="10.0" severity="medium"><version>UAGA-8X-000085</version><title>The UAG must off-load all audit records to a centralized log server.</title><description>&lt;VulnDiscussion&gt;Information stored in one location is vulnerable to accidental or incidental deletion or alteration.
+
+Off-loading is a common process in information systems with limited audit storage capacity.
+
+Satisfies: SRG-NET-000334-ALG-000050, SRG-NET-000511-ALG-000051&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Unified Access Gateway (UAG)</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Unified Access Gateway (UAG)</dc:subject><dc:identifier>5773</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-001851</ident><fixtext fixref="F-91179r1291672_fix">Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to Advanced Settings &gt;&gt; Syslog Server Settings. 
+
+Click the gear icon to edit.
+
+Add a new syslog server:
+
+- Click "Add Syslog Entry", select the desired protocol and fill in all required fields. Ensure that the "Syslog Include System Messages" toggle is enabled.
+
+- Set "Category" drop-down menu to "All Events".
+
+- Click "Add", then click "Save".
+
+Edit an existing syslog server:
+
+- For each syslog server present, click the associated gear icon and enable the "Syslog Include System Messages" toggle.
+
+- Set "Category" drop-down to "All Events".
+
+- Click "OK".</fixtext><fix id="F-91179r1291672_fix" /><check system="C-91274r1290937_chk"><check-content-ref href="Omnissa_Horizon_Unified_Access_Gateway_(UAG)_STIG.xml" name="M" /><check-content>Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to Advanced Settings &gt;&gt; Syslog Server Settings.
+
+Click the gear icon to edit.
+
+If no valid syslog servers are configured, this is a finding.
+
+For each syslog server present, click the associated gear icon and verify the following: 
+
+1. Verify the "Syslog Include System Messages" toggle is enabled.
+
+If the "Syslog Include System Messages" toggle is not enabled on each configured syslog server, this is a finding.
+
+2. Verify the "Category" drop-down menu is equal to "All Events".
+
+If the "Category" is not set to "All Events" on each configured syslog server, this is a finding.</check-content></check></Rule></Group><Group id="V-286593"><title>SRG-NET-000355-ALG-000117</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286593r1294290_rule" weight="10.0" severity="medium"><version>UAGA-8X-000092</version><title>The UAG must only allow Public Key Infrastructure (PKI) login via certificates issued by DoW certificate authorities.</title><description>&lt;VulnDiscussion&gt;Non-DoW approved PKIs have not been evaluated to ensure that they have security controls and identity vetting procedures in place which are sufficient for DoW systems to rely on the identity asserted in the certificate. PKIs lacking sufficient security controls and identity vetting procedures risk being compromised and issuing certificates that enable adversaries to impersonate legitimate users.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Unified Access Gateway (UAG)</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Unified Access Gateway (UAG)</dc:subject><dc:identifier>5773</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-002470</ident><fixtext fixref="F-91180r1294289_fix">Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to General Settings &gt;&gt; Authentication Settings. Toggle the slider to show the settings.
+
+Click the gear icon next to "X.509 Certificate".
+
+Next to "Root and Intermediate CA Certificates", click "View".
+
+Delete any certificates issued by a non-DoW authority.
+
+Click "Save".</fixtext><fix id="F-91180r1294289_fix" /><check system="C-91275r1290940_chk"><check-content-ref href="Omnissa_Horizon_Unified_Access_Gateway_(UAG)_STIG.xml" name="M" /><check-content>Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to General Settings &gt;&gt; Authentication Settings. Toggle the slider to show the settings.
+
+Click the gear icon next to "X.509 Certificate".
+
+Next to "Root and Intermediate CA Certificates", click "View".
+
+If any certificates in the list are issued by a non-DoW authority, this is a finding.</check-content></check></Rule></Group><Group id="V-286594"><title>SRG-NET-000512-ALG-000062</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286594r1290945_rule" weight="10.0" severity="medium"><version>UAGA-8X-000158</version><title>The UAG must have a clock skew tolerance of less than five minutes.</title><description>&lt;VulnDiscussion&gt;The UAG supports Security Assertion Markup Language (SAML) authentication, which relies on the validation of time-based conditions contained within SAML assertions. These conditions include fields such as "NotBefore" and "NotOnOrAfter", which define the period during which an assertion is considered valid.
+
+To account for minor differences between the system clocks of the Identity Provider (IdP) and the UAG, the appliance provides a configurable "Clock Skew Tolerance" setting. This value specifies the maximum allowable time difference, in seconds, that will be accepted during SAML assertion validation.
+
+If the Clock Skew Tolerance value is configured excessively high, expired or not-yet-valid assertions may be accepted beyond the intended validity period, increasing the window of opportunity for replay attacks or unauthorized use of authentication assertions. Limiting the Clock Skew Tolerance to no more than 300 seconds (five minutes) ensures sufficient tolerance for normal clock synchronization variances while minimizing the risk of accepting stale or premature SAML assertions.
+
+Failure to properly configure this setting may weaken the effectiveness of SAML assertion validation and increase the risk of unauthorized access to system resources.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Unified Access Gateway (UAG)</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Unified Access Gateway (UAG)</dc:subject><dc:identifier>5773</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91181r1290944_fix">Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to Advanced Settings &gt;&gt; System Configuration.
+
+Click the gear icon to verify the settings.
+
+Ensure the "Clock Skew Tolerance" value is "300" (five minutes).
+
+Click "Save".</fixtext><fix id="F-91181r1290944_fix" /><check system="C-91276r1290943_chk"><check-content-ref href="Omnissa_Horizon_Unified_Access_Gateway_(UAG)_STIG.xml" name="M" /><check-content>Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to Advanced Settings &gt;&gt; System Configuration.
+
+Click the gear icon to verify the settings.
+
+If the "Clock Skew Tolerance" value is greater than "300" (five minutes), this is a finding.</check-content></check></Rule></Group><Group id="V-286595"><title>SRG-NET-000512-ALG-000062</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286595r1291695_rule" weight="10.0" severity="medium"><version>UAGA-8X-000159</version><title>The UAG must disable host time synchronization and use authoritative Network Time Protocol (NTP) time sources.</title><description>&lt;VulnDiscussion&gt;Determining the correct time a particular application event occurred on a system is critical when conducting forensic analysis and investigating system events.
+
+Synchronization of system clocks is needed to correctly correlate the timing of events that occur across multiple systems. To meet this requirement, the organization must define authoritative time sources and configure each UAG system to use the authoritative time sources.
+
+The UAG provides an option to synchronize the time with the ESXi host, only if running on a VMware ESXi host. This option must be disabled, and NTP time servers configured, to ensure all components (servers, hosts, network devices, etc.) are using the same NTP time sources.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Unified Access Gateway (UAG)</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Unified Access Gateway (UAG)</dc:subject><dc:identifier>5773</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91182r1290947_fix">Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to Advanced Settings &gt;&gt; System Configuration.
+
+Click the gear icon to verify the settings.
+
+Ensure the "Time Sync With Host" toggle is disabled.
+
+Ensure the "NTP Servers" section contains a list of valid authoritative NTP time sources.
+
+Click "Save".</fixtext><fix id="F-91182r1290947_fix" /><check system="C-91277r1290946_chk"><check-content-ref href="Omnissa_Horizon_Unified_Access_Gateway_(UAG)_STIG.xml" name="M" /><check-content>Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to Advanced Settings &gt;&gt; System Configuration.
+
+Click the gear icon to verify the settings.
+
+If the "Time Sync With Host" toggle is enabled, this is a finding.
+
+If the "NTP Servers" does not contain a list of valid authoritative NTP time sources, this is a finding.</check-content></check></Rule></Group><Group id="V-286596"><title>SRG-NET-000512-ALG-000062</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286596r1290951_rule" weight="10.0" severity="medium"><version>UAGA-8X-000160</version><title>The UAG local administrator account must be configured with a password maximum lifetime of 60 days or less.</title><description>&lt;VulnDiscussion&gt;If the application does not limit the lifetime of passwords and force users to change their passwords, there is the risk that the passwords and related accounts could be compromised. One method of minimizing this risk is to force users to use complex passwords and periodically change them.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Unified Access Gateway (UAG)</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Unified Access Gateway (UAG)</dc:subject><dc:identifier>5773</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91183r1290950_fix">Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to Advanced Settings &gt;&gt; System Configuration.
+
+Click the gear icon to verify the settings.
+
+Ensure the "Password Age" is set to "60".
+
+Click "Save".</fixtext><fix id="F-91183r1290950_fix" /><check system="C-91278r1290949_chk"><check-content-ref href="Omnissa_Horizon_Unified_Access_Gateway_(UAG)_STIG.xml" name="M" /><check-content>Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to Advanced Settings &gt;&gt; System Configuration.
+
+Click the gear icon to verify the settings.
+
+If the "Password Age" is set to "0" or is set to a value greater than "60", this is a finding.</check-content></check></Rule></Group><Group id="V-286597"><title>SRG-NET-000512-ALG-000062</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286597r1290954_rule" weight="10.0" severity="medium"><version>UAGA-8X-000161</version><title>The UAG local monitoring accounts must be configured with a password maximum lifetime of 90 days or less.</title><description>&lt;VulnDiscussion&gt;If the application does not limit the lifetime of passwords and force users to change their passwords, there is the risk that the passwords and related accounts could be compromised. One method of minimizing this risk is to force users to use complex passwords and periodically change them.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Unified Access Gateway (UAG)</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Unified Access Gateway (UAG)</dc:subject><dc:identifier>5773</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91184r1290953_fix">Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to Advanced Settings &gt;&gt; System Configuration.
+
+Click the gear icon to verify the settings.
+
+Ensure the "Monitoring User Password Age" is set to "90".
+
+Click "Save".</fixtext><fix id="F-91184r1290953_fix" /><check system="C-91279r1290952_chk"><check-content-ref href="Omnissa_Horizon_Unified_Access_Gateway_(UAG)_STIG.xml" name="M" /><check-content>Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to Advanced Settings &gt;&gt; System Configuration.
+
+Click the gear icon to verify the settings.
+
+If the "Monitoring User Password Age" is set to "0" or a value greater than "90", this is a finding.</check-content></check></Rule></Group><Group id="V-286598"><title>SRG-NET-000512-ALG-000062</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286598r1290957_rule" weight="10.0" severity="medium"><version>UAGA-8X-000162</version><title>The UAG must configure SNMP properly.</title><description>&lt;VulnDiscussion&gt;SNMPv3 supports commercial-grade security, including authentication, authorization, access control, and privacy. Previous versions of the protocol contain well-known security weaknesses that can be easily exploited. As such, SNMPv1 and SNMPv2 receivers must be disabled.
+
+If SNMP is not being used, it must remain disabled. If SNMP is enabled but not properly configured, monitoring information can be sent to a malicious host that can then use this information to plan an attack.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Unified Access Gateway (UAG)</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Unified Access Gateway (UAG)</dc:subject><dc:identifier>5773</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91185r1290956_fix">Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to "Advanced Settings" &gt;&gt; "System Configuration". 
+
+Click the gear icon.
+
+Either set the "Enable SNMP" toggle to "Off", or set it to "On", and ensure the "SNMP Version" is set to "SNMPv3", then fill in all required fields.
+
+Click "Save".</fixtext><fix id="F-91185r1290956_fix" /><check system="C-91280r1290955_chk"><check-content-ref href="Omnissa_Horizon_Unified_Access_Gateway_(UAG)_STIG.xml" name="M" /><check-content>Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to Advanced Settings &gt;&gt; System Configuration. 
+
+Click the gear icon.
+
+If the "Enable SNMP" toggle is set to "On", and the "SNMP Version" dropdown is set to "SNMPv1+SNMPv2c", this is a finding.</check-content></check></Rule></Group><Group id="V-286599"><title>SRG-NET-000512-ALG-000062</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286599r1290960_rule" weight="10.0" severity="medium"><version>UAGA-8X-000163</version><title>The UAG must only generate messages that provide information necessary for corrective actions without revealing sensitive or potentially harmful information in error logs and administrative messages.</title><description>&lt;VulnDiscussion&gt;Any application providing too much information in error logs and in Administrative messages to the screen risks compromising the data and security of the application and system. The structure and content of error messages must be carefully considered by the organization and development team. The application server must not log sensitive information such as passwords, private keys, or other sensitive data. This requirement pertains to logs that are generated by the application server and application server processes, not the applications that may reside on the application server. Those errors are out of the scope of these requirements.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Unified Access Gateway (UAG)</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Unified Access Gateway (UAG)</dc:subject><dc:identifier>5773</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91186r1290959_fix">Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to Support Settings &gt;&gt; Log Level Settings.
+
+Click the gear icon to edit.
+
+Remove any unnecessary log components.
+
+Remove any components with a "DEBUG" or "TRACE" level, unless actively troubleshooting an issue.
+
+Ensure, at a minimum, that an entry for "All - INFO" is added.</fixtext><fix id="F-91186r1290959_fix" /><check system="C-91281r1290958_chk"><check-content-ref href="Omnissa_Horizon_Unified_Access_Gateway_(UAG)_STIG.xml" name="M" /><check-content>Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to Support Settings &gt;&gt; Log Level Settings.
+
+Click the gear icon to edit.
+
+If the log level settings does not contain an entry for "All - INFO", this is a finding.
+
+Note: "DEBUG" and "TRACE" log levels must be applied only during troubleshooting as these levels can reduce performance and increase the verbose log messages. After troubleshooting using the DEBUG or TRACE log levels, the log level must be reset to INFO or the component or subcomponent must be removed from the log settings.</check-content></check></Rule></Group><Group id="V-286600"><title>SRG-NET-000512-ALG-000062</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286600r1294292_rule" weight="10.0" severity="medium"><version>UAGA-8X-000164</version><title>The UAG must be configured with a DoW-issued TLS certificate.</title><description>&lt;VulnDiscussion&gt;Machines on a DoW network must only accept Public Key Infrastructure (PKI) certificates obtained from a DoW-approved internal or external certificate authority (CA). If the CA used for verifying the certificate is not DoW-approved, trust of the CA will not be established.
+
+The UAG supports the replacement of the default, self-signed certificate with one issued by a DoW CA.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Unified Access Gateway (UAG)</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Unified Access Gateway (UAG)</dc:subject><dc:identifier>5773</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91187r1294291_fix">Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to Advanced Settings &gt;&gt; TLS Server Certificate Settings.
+
+Select the certificate type and network interfaces to apply the certificate to, then upload valid DoW-issued certificate files into the required fields.
+
+Click "Save".
+
+Note: If configuring UAG Commercial Solutions for Classified (CSfC) Compliant mode, ensure the certificates are issued with SHA-384 or greater signature. </fixtext><fix id="F-91187r1294291_fix" /><check system="C-91282r1290961_chk"><check-content-ref href="Omnissa_Horizon_Unified_Access_Gateway_(UAG)_STIG.xml" name="M" /><check-content>Navigate to the UAG login page (user and/or admin page, depending on environment setup).
+
+In the browser's URL address bar, find the certificate settings validating the site is secure and select to "View Certificate" (each browser is different).
+
+In the "Certificate" dialog box, click the "Details" tab, then the "Issuer" field.
+
+Validate the issuer is on the DoW-approved issuer list.
+
+If the UAG does not use certificates that have been issued by a DoW-approved Certificate Authority (CA), this is a finding.</check-content></check></Rule></Group><Group id="V-286601"><title>SRG-NET-000512-ALG-000062</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286601r1294295_rule" weight="10.0" severity="medium"><version>UAGA-8X-000165</version><title>The UAG must configure the Response Security Headers.</title><description>&lt;VulnDiscussion&gt;Clickjacking, also known as a "UI redress" attack, is when an attacker uses multiple transparent or opaque layers to trick a user into clicking on a button or link on another page when they were intending to click on the top level page. Thus, the attacker is "hijacking" clicks meant for the original page and routing them to another page, most likely owned by another application, domain, or both.
+
+Using a similar technique, keystrokes can also be hijacked. With a carefully crafted combination of stylesheets, iframes, and text boxes, a user can be led to believe they are typing in the password to their email or bank account but are instead typing into an invisible frame controlled by the attacker.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Unified Access Gateway (UAG)</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Unified Access Gateway (UAG)</dc:subject><dc:identifier>5773</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91188r1294294_fix">If the UAG Horizon Edge Settings are disabled, this control is not applicable.
+
+Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to "General Settings" and set the "Edge Service Settings" toggle to "SHOW".
+
+Click the gear icon to view the Horizon Settings.
+
+Click "More" at the bottom of the dialog.
+
+Add or edit "Response Security Headers" to contain all the following entries:
+
+1. "X-Frame-Options" entry and ensure it has a value of "SAMEORIGIN".
+
+2. "Strict-Transport-Security" entry and ensure it has a value of "max-age=63072000; includeSubdomains; preload".
+
+3. "X-Content-Type-Options" entry and ensure it has a value of "nosniff".
+
+Click "Save".</fixtext><fix id="F-91188r1294294_fix" /><check system="C-91283r1294293_chk"><check-content-ref href="Omnissa_Horizon_Unified_Access_Gateway_(UAG)_STIG.xml" name="M" /><check-content>If the UAG Horizon Edge Settings are disabled, this control is not applicable.
+
+Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to "General Settings" and set the "Edge Service Settings" toggle to "SHOW".
+
+Click the gear icon to view the Horizon Settings.
+
+Click "More" at the bottom of the dialog.
+
+If the "Response Security Headers" do not contain all the following entries, this is a finding.
+
+1. "X-Frame-Options" with a value of "SAMEORIGIN".
+
+2. "Strict-Transport-Security" (The default UAG Strict-Transport-Security value is "max-age=63072000; includeSubdomains; preload").
+
+3. "X-Content-Type-Options" with a value of "nosniff".</check-content></check></Rule></Group><Group id="V-286602"><title>SRG-NET-000512-ALG-000062</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286602r1290969_rule" weight="10.0" severity="medium"><version>UAGA-8X-000135</version><title>The UAG must not provide environment information to third parties.</title><description>&lt;VulnDiscussion&gt;Providing technical details about environmental infrastructure to third parties could unknowingly expose sensitive information to bad actors if intercepted.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Unified Access Gateway (UAG)</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Unified Access Gateway (UAG)</dc:subject><dc:identifier>5773</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91189r1290968_fix">Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to Advanced Settings &gt;&gt; System Configuration.
+
+Click the gear icon to verify the settings.
+
+Ensure the "Join CEIP" toggle is disabled.
+
+Click "Save".</fixtext><fix id="F-91189r1290968_fix" /><check system="C-91284r1290967_chk"><check-content-ref href="Omnissa_Horizon_Unified_Access_Gateway_(UAG)_STIG.xml" name="M" /><check-content>Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to Advanced Settings &gt;&gt; System Configuration.
+
+Click the gear icon to verify the settings.
+
+If the "Join CEIP" toggle is enabled, this is a finding.</check-content></check></Rule></Group><Group id="V-286603"><title>SRG-NET-000352-ALG-000110</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286603r1294298_rule" weight="10.0" severity="medium"><version>UAGA-8X-000169</version><title>The UAG must use cryptographic algorithms approved by the National Security Agency (NSA) to protect Network Security Services (NSS) when transporting classified traffic across an unclassified network.</title><description>&lt;VulnDiscussion&gt;Use of weak or untested encryption algorithms undermines the purposes of using encryption to protect data.
+
+NIST cryptographic algorithms are approved by NSA to protect NSS. Based on an analysis of the impact of quantum computing, cryptographic algorithms specified by CNSSP-15 and approved for use in products in the Commercial Solutions for Classified (CSfC) program have been changed to more stringent protocols and configured with increased bit sizes and other secure characteristics to protect against quantum computing threats. The Commercial National Security Algorithm Suite (CNSA Suite) replaces Suite B.
+
+This requirement also applies to Zero Trust initiatives.
+
+Satisfies: SRG-NET-000352-ALG-000110, SRG-NET-000565-ALG-000010&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Unified Access Gateway (UAG)</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Unified Access Gateway (UAG)</dc:subject><dc:identifier>5773</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-002450</ident><fixtext fixref="F-91190r1294297_fix">If the UAG is not used to remotely access a classified network from an unclassified network, this requirement is not applicable.
+
+Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to Advanced Settings &gt;&gt; System Configuration.
+
+Click the gear icon to edit.
+
+1. Set "TLS Server Cipher Suites" to: TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384
+
+2. Set "TLS Client Cipher Suites" to:
+TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256,TLS_DHE_RSA_WITH_AES_256_GCM_SHA384,TLS_DHE_RSA_WITH_AES_128_GCM_SHA256,TLS_DHE_RSA_WITH_AES_256_CBC_SHA256,TLS_DHE_RSA_WITH_AES_128_CBC_SHA256,TLS_AES_128_GCM_SHA256,TLS_AES_256_GCM_SHA384
+
+3. Set "SSL Provider" to "JDK".
+
+4. Set "TLS Named Groups" to:
+secp256r1,secp384r1,secp521r1,ffdhe2048,ffdhe3072,ffdhe4096,ffdhe6144,ffdhe8192
+
+5. Set "TLS Signature Schemes" to "rsa_pkcs1_sha384".
+
+6. Enable the "Extended Server Certificate Validation" toggle.
+
+7. Set Minimum "SHA Hash Size" is set to "SHA-384".
+
+Note: If configuring UAG CSfC Compliant mode, ensure the certificates are issued with SHA-384 or greater signature.
+
+Click "Save".
+
+Note: Fully operating in CSfC mode may require reconfiguration of SAML providers and syslog. Consult Omnissa documentation for full details.</fixtext><fix id="F-91190r1294297_fix" /><check system="C-91285r1294296_chk"><check-content-ref href="Omnissa_Horizon_Unified_Access_Gateway_(UAG)_STIG.xml" name="M" /><check-content>If the UAG is not used to remotely access a classified network from an unclassified network, this requirement is not applicable.
+
+Log in to the UAG administrative interface as an administrator.
+
+Select "Configure Manually".
+
+Navigate to Advanced Settings &gt;&gt; System Configuration.
+
+Click the gear icon to edit.
+
+1. Verify "TLS Server Cipher Suites" is set to: TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384
+
+2. Verify "TLS Client Cipher Suites" is set to:
+TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256,TLS_DHE_RSA_WITH_AES_256_GCM_SHA384,TLS_DHE_RSA_WITH_AES_128_GCM_SHA256,TLS_DHE_RSA_WITH_AES_256_CBC_SHA256,TLS_DHE_RSA_WITH_AES_128_CBC_SHA256,TLS_AES_128_GCM_SHA256,TLS_AES_256_GCM_SHA384
+
+3. Verify "SSL Provider" is set to "JDK".
+
+4. Verify "TLS Named Groups" is set to:
+secp256r1,secp384r1,secp521r1,ffdhe2048,ffdhe3072,ffdhe4096,ffdhe6144,ffdhe8192
+
+5. Verify "TLS Signature Schemes" is set to "rsa_pkcs1_sha384".
+
+6. Verify the "Extended Server Certificate Validation" toggle is enabled.
+
+7. Verify the minimum "SHA Hash Size" is set to "SHA-384".
+
+If any of the above are not properly configured, this is a finding.</check-content></check></Rule></Group></Benchmark>

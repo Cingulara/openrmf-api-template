@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type='text/xsl' href='STIG_unclass.xsl'?><Benchmark xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:cpe="http://cpe.mitre.org/language/2.0" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xsi:schemaLocation="http://checklists.nist.gov/xccdf/1.1 http://nvd.nist.gov/schema/xccdf-1.1.4.xsd http://cpe.mitre.org/dictionary/2.0 http://cpe.mitre.org/files/cpe-dictionary_2.1.xsd" id="Cisco_IOS_XE_v17x_VPN_STIG" xml:lang="en" xmlns="http://checklists.nist.gov/xccdf/1.1"><status date="2026-12-16">draft</status><title>Cisco IOS XE v17.x Virtual Private Network Security Technical Implementation Guide</title><description>This Security Technical Implementation Guide is published as a tool to improve the security of Department of War (DoW) information systems. The requirements are derived from the National Institute of Standards and Technology (NIST) 800-53 and related documents. Comments or proposed revisions to this document should be sent via email to the following address: disa.stig_spt@mail.mil.</description><notice id="terms-of-use" xml:lang="en"></notice><front-matter xml:lang="en"></front-matter><rear-matter xml:lang="en"></rear-matter><reference href="https://cyber.mil"><dc:publisher>DISA</dc:publisher><dc:source>STIG.DOD.MIL</dc:source></reference><plain-text id="release-info">Release: 0.1 Benchmark Date: 16 Dec 2026</plain-text><plain-text id="generator">3.5.2</plain-text><plain-text id="conventionsVersion">1.10.0</plain-text><version>1</version><Profile id="MAC-1_Classified"><title>I - Mission Critical Classified</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-293289" selected="true" /><select idref="V-293295" selected="true" /><select idref="V-293306" selected="true" /><select idref="V-293307" selected="true" /><select idref="V-293308" selected="true" /><select idref="V-293313" selected="true" /><select idref="V-293314" selected="true" /><select idref="V-293319" selected="true" /><select idref="V-293327" selected="true" /><select idref="V-293332" selected="true" /><select idref="V-293333" selected="true" /><select idref="V-293336" selected="true" /><select idref="V-293339" selected="true" /><select idref="V-293340" selected="true" /><select idref="V-293349" selected="true" /><select idref="V-293350" selected="true" /></Profile><Profile id="MAC-1_Public"><title>I - Mission Critical Public</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-293289" selected="true" /><select idref="V-293295" selected="true" /><select idref="V-293306" selected="true" /><select idref="V-293307" selected="true" /><select idref="V-293308" selected="true" /><select idref="V-293313" selected="true" /><select idref="V-293314" selected="true" /><select idref="V-293319" selected="true" /><select idref="V-293327" selected="true" /><select idref="V-293332" selected="true" /><select idref="V-293333" selected="true" /><select idref="V-293336" selected="true" /><select idref="V-293339" selected="true" /><select idref="V-293340" selected="true" /><select idref="V-293349" selected="true" /><select idref="V-293350" selected="true" /></Profile><Profile id="MAC-1_Sensitive"><title>I - Mission Critical Sensitive</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-293289" selected="true" /><select idref="V-293295" selected="true" /><select idref="V-293306" selected="true" /><select idref="V-293307" selected="true" /><select idref="V-293308" selected="true" /><select idref="V-293313" selected="true" /><select idref="V-293314" selected="true" /><select idref="V-293319" selected="true" /><select idref="V-293327" selected="true" /><select idref="V-293332" selected="true" /><select idref="V-293333" selected="true" /><select idref="V-293336" selected="true" /><select idref="V-293339" selected="true" /><select idref="V-293340" selected="true" /><select idref="V-293349" selected="true" /><select idref="V-293350" selected="true" /></Profile><Profile id="MAC-2_Classified"><title>II - Mission Support Classified</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-293289" selected="true" /><select idref="V-293295" selected="true" /><select idref="V-293306" selected="true" /><select idref="V-293307" selected="true" /><select idref="V-293308" selected="true" /><select idref="V-293313" selected="true" /><select idref="V-293314" selected="true" /><select idref="V-293319" selected="true" /><select idref="V-293327" selected="true" /><select idref="V-293332" selected="true" /><select idref="V-293333" selected="true" /><select idref="V-293336" selected="true" /><select idref="V-293339" selected="true" /><select idref="V-293340" selected="true" /><select idref="V-293349" selected="true" /><select idref="V-293350" selected="true" /></Profile><Profile id="MAC-2_Public"><title>II - Mission Support Public</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-293289" selected="true" /><select idref="V-293295" selected="true" /><select idref="V-293306" selected="true" /><select idref="V-293307" selected="true" /><select idref="V-293308" selected="true" /><select idref="V-293313" selected="true" /><select idref="V-293314" selected="true" /><select idref="V-293319" selected="true" /><select idref="V-293327" selected="true" /><select idref="V-293332" selected="true" /><select idref="V-293333" selected="true" /><select idref="V-293336" selected="true" /><select idref="V-293339" selected="true" /><select idref="V-293340" selected="true" /><select idref="V-293349" selected="true" /><select idref="V-293350" selected="true" /></Profile><Profile id="MAC-2_Sensitive"><title>II - Mission Support Sensitive</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-293289" selected="true" /><select idref="V-293295" selected="true" /><select idref="V-293306" selected="true" /><select idref="V-293307" selected="true" /><select idref="V-293308" selected="true" /><select idref="V-293313" selected="true" /><select idref="V-293314" selected="true" /><select idref="V-293319" selected="true" /><select idref="V-293327" selected="true" /><select idref="V-293332" selected="true" /><select idref="V-293333" selected="true" /><select idref="V-293336" selected="true" /><select idref="V-293339" selected="true" /><select idref="V-293340" selected="true" /><select idref="V-293349" selected="true" /><select idref="V-293350" selected="true" /></Profile><Profile id="MAC-3_Classified"><title>III - Administrative Classified</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-293289" selected="true" /><select idref="V-293295" selected="true" /><select idref="V-293306" selected="true" /><select idref="V-293307" selected="true" /><select idref="V-293308" selected="true" /><select idref="V-293313" selected="true" /><select idref="V-293314" selected="true" /><select idref="V-293319" selected="true" /><select idref="V-293327" selected="true" /><select idref="V-293332" selected="true" /><select idref="V-293333" selected="true" /><select idref="V-293336" selected="true" /><select idref="V-293339" selected="true" /><select idref="V-293340" selected="true" /><select idref="V-293349" selected="true" /><select idref="V-293350" selected="true" /></Profile><Profile id="MAC-3_Public"><title>III - Administrative Public</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-293289" selected="true" /><select idref="V-293295" selected="true" /><select idref="V-293306" selected="true" /><select idref="V-293307" selected="true" /><select idref="V-293308" selected="true" /><select idref="V-293313" selected="true" /><select idref="V-293314" selected="true" /><select idref="V-293319" selected="true" /><select idref="V-293327" selected="true" /><select idref="V-293332" selected="true" /><select idref="V-293333" selected="true" /><select idref="V-293336" selected="true" /><select idref="V-293339" selected="true" /><select idref="V-293340" selected="true" /><select idref="V-293349" selected="true" /><select idref="V-293350" selected="true" /></Profile><Profile id="MAC-3_Sensitive"><title>III - Administrative Sensitive</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-293289" selected="true" /><select idref="V-293295" selected="true" /><select idref="V-293306" selected="true" /><select idref="V-293307" selected="true" /><select idref="V-293308" selected="true" /><select idref="V-293313" selected="true" /><select idref="V-293314" selected="true" /><select idref="V-293319" selected="true" /><select idref="V-293327" selected="true" /><select idref="V-293332" selected="true" /><select idref="V-293333" selected="true" /><select idref="V-293336" selected="true" /><select idref="V-293339" selected="true" /><select idref="V-293340" selected="true" /><select idref="V-293349" selected="true" /><select idref="V-293350" selected="true" /></Profile><Group id="V-293289"><title>SRG-NET-000018-VPN-000015</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293289r1329977_rule" weight="10.0" severity="medium"><version>IOXE-VN-000020</version><title>The Cisco IOS XE VPN Gateway must be configured to enforce approved information flow within the network based on organization-defined information flow control policies.</title><description>&lt;VulnDiscussion&gt;Information flow control regulates where information is allowed to travel within a network and between interconnected networks. The flow of all network traffic must be monitored and controlled so it does not introduce any unacceptable risk to the network infrastructure or data. 
+
+Examples of flow control restrictions include keeping export controlled information from being transmitted in the clear to the internet and blocking information marked as classified that is being transported to an unapproved destination. Information flow control policies and enforcement mechanisms are commonly employed by organizations to control the flow of information between designated sources and destinations (e.g., networks, individuals, devices) within information systems.
+
+Enforcement occurs, for example, in boundary protection devices (e.g., gateways, routers, guards, encrypted tunnels, and firewalls) that employ rule sets or establish configuration settings that restrict information system services, provide a packet filtering capability based on header information, or provide a message filtering capability based on message content (e.g., implementing key word searches or using document characteristics).
+
+This requirement also applies to Zero Trust initiatives.
+
+Satisfies: SRG-NET-000018-VPN-000015, SRG-NET-000015-VPN-000010, SRG-NET-000019-VPN-000040&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x VPN</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x VPN</dc:subject><dc:identifier>5805</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-001368</ident><ident system="http://cyber.mil/cci">CCI-000213</ident><ident system="http://cyber.mil/cci">CCI-001414</ident><fixtext fixref="F-98039r1329976_fix">Configure all VPN authorization policies to include and ACL to control traffic.
+
+FlexVPN example.
+
+(config)#ip access-list standard VPN-CLIENT-ACCESS
+(config-std-nacl)#permit 172.16.0.0 0.0.255.255
+(config-std-nacl)#exit
+
+(config)#crypto ikev2 authorization policy FLEX-POLICY
+(config-ikev2-author-policy)#route set access-list VPN-CLIENT-ACCESS
+
+SSL VPN example.
+
+(config)#ip access-list standard SSL-CLIENT-ACCESS
+(config-std-nacl)#permit 172.16.1.0 0.0.255.255
+(config-std-nacl)#exit
+
+(config)#crypto ssl authorization policy SSL-POLICY
+(config-crypto-ssl-suth-policy)#route set access-list SSL-CLIENT-ACCESS
+(config-crypto-ssl-suth-policy)#exit</fixtext><fix id="F-98039r1329976_fix" /><check system="C-98134r1329975_chk"><check-content-ref href="Cisco_IOS_XE_v17x_VPN_STIG.xml" name="M" /><check-content>Verify all VPN authorization policies are configured with an access control list (ACL) to control the flow of traffic.
+
+FlexVPN example.
+
+ip access-list standard VPN-CLIENT-ACCESS
+ permit 172.16.0.0 0.0.255.255
+
+crypto ikev2 authorization policy FLEX-POLICY
+ route set access-list VPN-CLIENT-ACCESS
+
+SSL VPN example.
+
+ip access-list standard SSL-CLIENT-ACCESS
+ permit 172.16.1.0 0.0.255.255
+
+crypto ssl authorization policy SSL-POLICY
+ route set access-list SSL-CLIENT-ACCESS
+
+If the Cisco IOS XE VPN Gateway is not configured to apply an ACL to each VPN authorization policy, this is a finding.</check-content></check></Rule></Group><Group id="V-293295"><title>SRG-NET-000074-VPN-000250</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293295r1330718_rule" weight="10.0" severity="high"><version>IOXE-VN-000060</version><title>The Cisco IOS XE IPSec VPN must be configured to use a Diffie-Hellman (DH) Group of 16 or 20 for Internet Key Exchange (IKE) Phase 1.</title><description>&lt;VulnDiscussion&gt;Use of an approved DH algorithm ensures the IKE (Phase 1) proposal uses FIPS-validated key management techniques and processes in the production, storage, and control of private/secret cryptographic keys. The security of the DH key exchange is based on the difficulty of solving the discrete logarithm from which the key was derived. Hence, the larger the modulus, the more secure the generated key is considered to be.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x VPN</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x VPN</dc:subject><dc:identifier>5805</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000068</ident><fixtext fixref="F-98045r1330717_fix">Configure the IKEV2 proposal to use Diffie-Hellman group 16 or 20 as shown in the example below:
+
+(config)# crypto ikev2 proposal VPN-IKEV2-PROP
+(config-ikev2-proposal)# encryption aes-gcm-256
+(config-ikev2-proposal)# prf sha384
+(config-ikev2-proposal)# group 20
+(config-ikev2-proposal)# exit</fixtext><fix id="F-98045r1330717_fix" /><check system="C-98140r1330200_chk"><check-content-ref href="Cisco_IOS_XE_v17x_VPN_STIG.xml" name="M" /><check-content>Verify each IKEV2 proposal is configured with a DH group of 16 or 20 shown in the following example:
+
+Note: Group 16 is MODP 4096 and Group 20 is EC P-384, both CNSA 1.0 compliant, and CNSA 2.0 transitional.
+
+crypto ikev2 proposal VPN-IKEV2-PROP
+ encryption aes-gcm-256
+ prf sha384
+ group 20
+
+If any IKEV2 proposal is not configured with a DH group of 16 or 20, this is a finding.</check-content></check></Rule></Group><Group id="V-293306"><title>SRG-NET-000132-VPN-000450</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293306r1330721_rule" weight="10.0" severity="high"><version>IOXE-VN-000070</version><title>The Cisco IOS XE VPN Gateway must be configured to prohibit the use of TLS/SSL VPN connections.</title><description>&lt;VulnDiscussion&gt;To prevent unauthorized connection of devices, unauthorized transfer of information, or unauthorized tunneling (i.e., embedding of data types within data types); organizations must disable or restrict unused or unnecessary physical and logical ports/protocols on information systems.
+
+DoW continually assesses the ports, protocols, and services that can be used for network communications. Some protocols or services have known exploits or security weaknesses. Network traffic using these ports, protocols, and services must be prohibited or restricted in accordance with DoW policy. The Ports, Protocols, and Services Management Category Assurance List (PPSM CAL) and vulnerability assessments provide an authoritative source for ports, protocols, and services that are unauthorized or restricted across boundaries on DoW networks.
+
+The VPN Gateway must be configured to prevent the use of TLS/SSL VPN client connectivity as the device cannot meet TLS 1.2 or FIPS-compliant algorithms required by the DoW.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x VPN</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x VPN</dc:subject><dc:identifier>5805</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000382</ident><fixtext fixref="F-98056r1330720_fix">Disable TLS/SSL VPN configurations by using the "no crypto ssl &lt;&gt;" versions of commands as shown in the example below:
+
+(config)# no crypto ssl proposal &lt;PROPOSAL&gt;
+(config)# no crypto ssl policy &lt;POLICY&gt;
+(config)# no crypto ssl authorization policy &lt;AUTH POLICY&gt;
+(config)# no crypto ssl profile &lt;PROFILE&gt;</fixtext><fix id="F-98056r1330720_fix" /><check system="C-98151r1330719_chk"><check-content-ref href="Cisco_IOS_XE_v17x_VPN_STIG.xml" name="M" /><check-content>Verify the configuration does not include any "crypto ssl" statements as shown in the example below:
+
+Show run | include ^crypto ssl
+
+If any output is returned, this is a finding.</check-content></check></Rule></Group><Group id="V-293307"><title>SRG-NET-000132-VPN-000460</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293307r1330031_rule" weight="10.0" severity="high"><version>IOXE-VN-000080</version><title>The Cisco IOS XE IPsec VPN Gateway must use IKEv2 for IPsec VPN security associations.</title><description>&lt;VulnDiscussion&gt;To prevent unauthorized connection of devices, unauthorized transfer of information, or unauthorized tunneling (i.e., embedding of data types within data types); organizations must disable or restrict unused or unnecessary physical and logical ports/protocols on information systems.
+
+Use of IKEv2 leverages DoS protections because of improved bandwidth management and leverages more secure encryption algorithms.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x VPN</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x VPN</dc:subject><dc:identifier>5805</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000382</ident><fixtext fixref="F-98057r1330030_fix">Replace all "crypto isakmp" VPN configurations with "crypto ikev2" versions.
+
+(config)#crypto ikev2 proposal IKEV2-FIPS-PROP
+(config)#crypto ikev2 policy IKEV2-FIPS-POLICY
+(config)#crypto ikev2 profile IKEV2-FIPS-PROFILE</fixtext><fix id="F-98057r1330030_fix" /><check system="C-98152r1330029_chk"><check-content-ref href="Cisco_IOS_XE_v17x_VPN_STIG.xml" name="M" /><check-content>Review the VPN configuration for older IKEv1 policies as shown in the following example:
+
+crypto isakmp policy 10
+!
+crypto isakmp key &lt;STRONG_PSK&gt; address x.x.x.x
+
+If any output is returned, this is a finding.</check-content></check></Rule></Group><Group id="V-293308"><title>SRG-NET-000132-VPN-000470</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293308r1330723_rule" weight="10.0" severity="medium"><version>IOXE-VN-000090</version><title>The Cisco IOS XE Remote Access VPN Gateway must be configured to prohibit Point-to-Point Tunneling Protocol (PPTP) and Layer 2 Forwarding (L2F).</title><description>&lt;VulnDiscussion&gt;The PPTP and L2F are obsolete method for implementing virtual private networks. Both protocols may be easy to use and readily available, but they have many well-known security issues and exploits. Encryption and authentication are both weak.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x VPN</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x VPN</dc:subject><dc:identifier>5805</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000382</ident><fixtext fixref="F-98058r1330033_fix">Remove any vpdn group configurations that use the PPTP or L2F protocols.
+
+no vpdn-group &lt;group number&gt;</fixtext><fix id="F-98058r1330033_fix" /><check system="C-98153r1330722_chk"><check-content-ref href="Cisco_IOS_XE_v17x_VPN_STIG.xml" name="M" /><check-content>Review the Virtual Private Dialup Networking configurations as shown in the example below:
+
+vpdn enable
+ vpdn-group 1
+ accept-dialin
+  protocol pptp
+  virtual-template 1
+
+vpdn enable
+ vpdn-group 2
+ accept-dialin
+  protocol l2f
+  virtual-template 2
+
+If "protocol pptp" or "protocol l2f" appears in the configuration, this is a finding.</check-content></check></Rule></Group><Group id="V-293313"><title>SRG-NET-000147-VPN-000530</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293313r1330726_rule" weight="10.0" severity="medium"><version>IOXE-VN-000110</version><title>The Cisco Ios XE IPsec VPN Gateway must be configured to enable anti-replay mechanisms for security associations.</title><description>&lt;VulnDiscussion&gt;Anti-replay is an IPsec security mechanism at a packet level, which helps to avoid unwanted users from intercepting and modifying an ESP packet.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x VPN</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x VPN</dc:subject><dc:identifier>5805</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-001941</ident><fixtext fixref="F-98063r1330048_fix">Remove the "replay disable" commands from the configuration to allow anti-replay to be enabled by default.
+
+For global enable:
+no crypto ipsec security-association replay disable
+
+For specific IPSec profiles:
+no crypto ipsec profile MY_PROFILE set security-association replay disable</fixtext><fix id="F-98063r1330048_fix" /><check system="C-98158r1330725_chk"><check-content-ref href="Cisco_IOS_XE_v17x_VPN_STIG.xml" name="M" /><check-content>Anti-replay is enabled by default, and will not normally show in the configuration unless manually disabled.
+
+Review the VPN configuration for anti-replay disable commands as shown in the following example:
+
+For global disable:
+crypto ipsec security-association replay disable
+
+For specific IPSec profiles:
+crypto ipsec profile MY_PROFILE set security-association replay disable
+
+If any configuration exists to disable anti-replay, this is a finding.</check-content></check></Rule></Group><Group id="V-293314"><title>SRG-NET-000164-VPN-000560</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293314r1330728_rule" weight="10.0" severity="medium"><version>IOXE-VN-000130</version><title>The Cisco IOS XE VPN Gateway, when utilizing PKI-based authentication, must be configured to use only DoW-approved trust anchors.</title><description>&lt;VulnDiscussion&gt;Without path validation, an informed trust decision by the relying party cannot be made when presented with any certificate not already explicitly trusted. To meet this requirement, the information system must create trusted channels between itself and remote trusted authorized IT product (e.g., syslog server) entities that protect the confidentiality and integrity of communications. The information system must create trusted paths between itself and remote administrators and users that protect the confidentiality and integrity of communications.
+
+A trust anchor is an authoritative entity represented via a public key and associated data. It is most often used in the context of public key infrastructures, X.509 digital certificates, and DNSSEC. However, applications that do not use a trusted path are not approved for nonlocal and remote management of DoW information systems.
+
+Use of SSHv2 to establish a trusted channel is approved. Use of FTP, TELNET, HTTP, and SNMPV1 is not approved since they violate the trusted channel rule set. Use of web management tools that are not validated by common criteria may also violate the trusted channel rule set.
+
+When there is a chain of trust, usually the top entity to be trusted becomes the trust anchor; it can be, for example, a certification authority (CA). A certification path starts with the subject certificate and proceeds through a number of intermediate certificates up to a trusted root certificate, typically issued by a trusted CA.
+
+This requirement verifies that a certification path to an accepted trust anchor is used for certificate validation and that the path includes status information. Path validation is necessary for a relying party to make an informed trust decision when presented with any certificate not already explicitly trusted. Status information for certification paths includes certificate revocation lists or online certificate status protocol responses. Validation of the certificate status information is out of scope for this requirement.
+
+Satisfies: SRG-NET-000164-VPN-000560, SRG-NET-000138-VPN-000490, SRG-NET-000148-VPN-000540, SRG-NET-000166-VPN-000590, SRG-NET-000169-VPN-000610, SRG-NET-000325-VPN-001125, SRG-NET-000326-VPN-001126, SRG-NET-000343-VPN-001370&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x VPN</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x VPN</dc:subject><dc:identifier>5805</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000185</ident><ident system="http://cyber.mil/cci">CCI-000764</ident><ident system="http://cyber.mil/cci">CCI-000778</ident><ident system="http://cyber.mil/cci">CCI-000187</ident><ident system="http://cyber.mil/cci">CCI-000804</ident><ident system="http://cyber.mil/cci">CCI-002205</ident><ident system="http://cyber.mil/cci">CCI-000366</ident><ident system="http://cyber.mil/cci">CCI-002207</ident><ident system="http://cyber.mil/cci">CCI-001958</ident><fixtext fixref="F-98064r1330051_fix">Configure Cisco IOS XE with a trustpoint using a DoW-approved CA.
+
+(config)#crypto pki trustpoint &lt;trustpoint-name&gt;
+(config)(ca-trustpoint)#enrollment url &lt;url name&gt;
+(config)(ca-trustpoint)#exit
+
+(config)#crypto pki enroll &lt;trustpoint-name&gt;
+
+Follow prompts to obtain a certificate from the approved CA.</fixtext><fix id="F-98064r1330051_fix" /><check system="C-98159r1330727_chk"><check-content-ref href="Cisco_IOS_XE_v17x_VPN_STIG.xml" name="M" /><check-content>Verify each configured CA trustpoint has been issued by a DoW-approved certificate authority.
+
+Note: This requirement is not applicable if not using any public key certificates.
+
+1. Retrieve the list of configured trustpoints.
+
+show crypto pki trustpoints
+
+2. Verify each configured certificate has been issued by a DoW-approved CA.
+
+show crypto pki certificates &lt;trustpoint name&gt;
+
+Certificate
+  Status: Available
+  Certificate Usage: General Purpose
+  Issuer:
+    cn=&lt;AUTHORIZED_DoW_ISSUING_CA&gt;
+    ou=&lt;PKI_ORGANIZATION&gt;
+    o=Department of War
+    c=US
+  Subject:
+    Name: router01.example.mil
+
+If any configured trustpoint has not been issued by a DoW-approved service provider, this is a finding.</check-content></check></Rule></Group><Group id="V-293319"><title>SRG-NET-000230-VPN-000780</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293319r1330730_rule" weight="10.0" severity="high"><version>IOXE-VN-000190</version><title>The Cisco IOS XE IPSec VPN must be configured to use FIPS-validated SHA-2 at 384 bits or higher for Internet Key Exchange (IKE).</title><description>&lt;VulnDiscussion&gt;Without cryptographic integrity protections, information can be altered by unauthorized users without detection.
+
+This requirement is applicable to the configuration of IKE Phase 1 and Phase 2.
+
+Satisfies: SRG-NET-000230-VPN-000780, SRG-NET-000063-VPN-000210, SRG-NET-000063-VPN-000220, SRG-NET-000168-VPN-000600, SRG-NET-000400-VPN-001940&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x VPN</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x VPN</dc:subject><dc:identifier>5805</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-001184</ident><ident system="http://cyber.mil/cci">CCI-001453</ident><ident system="http://cyber.mil/cci">CCI-000803</ident><ident system="http://cyber.mil/cci">CCI-000197</ident><fixtext fixref="F-98069r1330729_fix">Configure the IKEV2 proposal to use a hash algorithm of at least SHA-2 384 as shown in the example below:
+
+(config)# crypto ikev2 proposal VPN-IKEV2-PROP
+(config-ikev2-proposal)# encryption aes-gcm-256
+(config-ikev2-proposal)# prf sha384
+(config-ikev2-proposal)# group 20
+(config-ikev2-proposal)# exit</fixtext><fix id="F-98069r1330729_fix" /><check system="C-98164r1330203_chk"><check-content-ref href="Cisco_IOS_XE_v17x_VPN_STIG.xml" name="M" /><check-content>Verify each IKEV2 proposal is configured with a hash algorithm of at least SHA-2 384 as shown in the following example:
+
+crypto ikev2 proposal VPN-IKEV2-PROP
+ encryption aes-gcm-256
+ prf sha384
+ group 20
+
+If any IKEV2 proposal is not configured with a hash algorithm of at least SHA-2 384, this is a finding.</check-content></check></Rule></Group><Group id="V-293327"><title>SRG-NET-000317-VPN-001090</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293327r1330732_rule" weight="10.0" severity="high"><version>IOXE-VN-000200</version><title>The Cisco IOS XE IPsec VPN Gateway must use AES encryption for the Internet Key Exchange (IKE) proposal to protect confidentiality of remote access sessions.</title><description>&lt;VulnDiscussion&gt;Without confidentiality protection mechanisms, unauthorized individuals may gain access to sensitive information via a remote access session.
+
+Remote access is access to DoW nonpublic information systems by an authorized user (or an information system) communicating through an external, nonorganization-controlled network.
+
+AES is the FIPS-validated cipher block cryptographic algorithm approved for use in DoW. For an algorithm implementation to be listed on a FIPS 140-3 cryptographic module validation certificate as an approved security function, the algorithm implementation must meet all the requirements of FIPS 140-3 and must successfully complete the cryptographic algorithm validation process. Currently, NIST has approved the following confidentiality modes to be used with approved block ciphers in a series of special publications: ECB, CBC, OFB, CFB, CTR, XTS-AES, FF1, FF3, CCM, GCM, KW, KWP, and TKW.
+
+Satisfies: SRG-NET-000317-VPN-001090, SRG-NET-000371-VPN-001650&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x VPN</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x VPN</dc:subject><dc:identifier>5805</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000068</ident><ident system="http://cyber.mil/cci">CCI-002418</ident><fixtext fixref="F-98077r1330731_fix">Configure the IKEV2 proposal to use an encryption algorithm of at least AES-256 as shown in the following example:
+
+(config)# crypto ikev2 proposal VPN-IKEV2-PROP
+(config-ikev2-proposal)# encryption aes-gcm-256
+(config-ikev2-proposal)# prf sha384
+(config-ikev2-proposal)# group 20
+(config-ikev2-proposal)# exit</fixtext><fix id="F-98077r1330731_fix" /><check system="C-98172r1330206_chk"><check-content-ref href="Cisco_IOS_XE_v17x_VPN_STIG.xml" name="M" /><check-content>Verify each IKEV2 proposal is configured with an encryption algorithm of at least AES-256 as shown in the following example:
+
+crypto ikev2 proposal VPN-IKEV2-PROP
+ encryption aes-gcm-256
+ prf sha384
+ group 20
+
+If any IKEV2 proposal is not configured with an encryption algorithm of at least AES-256, this is a finding.</check-content></check></Rule></Group><Group id="V-293332"><title>SRG-NET-000337-VPN-001290</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293332r1331706_rule" weight="10.0" severity="medium"><version>IOXE-VN-000230</version><title>The Cisco IOS XE VPN Gateway must renegotiate the IPsec security association (SA) after eight hours or less.</title><description>&lt;VulnDiscussion&gt;The IPsec SA and its corresponding key will expire either after the number of seconds or amount of traffic volume has exceeded the configured limit. A new SA is negotiated before the lifetime threshold of the existing SA is reached to ensure a new SA is ready for use when the old one expires. The longer the lifetime of the IPsec SA, the longer the lifetime of the session key used to protect IP traffic. The SA is less secure with a longer lifetime because an attacker has a greater opportunity to collect traffic encrypted by the same key and subject it to cryptanalysis. However, a shorter lifetime causes IPsec peers to renegotiate Phase II more often, resulting in the expenditure of additional resources.
+
+Satisfies: SRG-NET-000337-VPN-001290, SRG-NET-000213-VPN-000721&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x VPN</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x VPN</dc:subject><dc:identifier>5805</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-002036</ident><ident system="http://cyber.mil/cci">CCI-001133</ident><ident system="http://cyber.mil/cci">CCI-000057</ident><fixtext fixref="F-98082r1330733_fix">Configure the IKEV2 profile to renegotiate the SA no later than 8 hours as shown in the following example:
+
+(config)# crypto ipsec profile VPN-IPSEC-PROFILE
+(ipsec-profile)# set security-association lifetime seconds 28800
+(ipsec-profile)# set security-association lifetime kilobytes disable
+(ipsec-profile)# exit</fixtext><fix id="F-98082r1330733_fix" /><check system="C-98177r1331705_chk"><check-content-ref href="Cisco_IOS_XE_v17x_VPN_STIG.xml" name="M" /><check-content>Verify each IPsec profile is configured to renegotiate the SA no later than 8 hours as shown in the following example:
+
+ crypto ipsec profile VPN-IPSEC-PROFILE
+  set security-association lifetime seconds 28800
+  set security-association lifetime kilobytes disable
+
+If the IPsec profile is not configured to renegotiate the SA no later than 8 hours, this is a finding.</check-content></check></Rule></Group><Group id="V-293333"><title>SRG-NET-000337-VPN-001300</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293333r1330736_rule" weight="10.0" severity="medium"><version>IOXE-VN-000240</version><title>The Cisco IOS XE VPN Gateway must renegotiate the Internet Key Exchange (IKE) security association (SA) after eight hours or less.</title><description>&lt;VulnDiscussion&gt;When a VPN gateway creates an IPsec SA, resources must be allocated to maintain the SA. These resources are wasted during periods of IPsec endpoint inactivity, which could result in the gateway’s inability to create new SAs for other endpoints, thereby preventing new sessions from connecting. The IKE idle timeout may also be set to allow SAs associated with inactive endpoints to be deleted before the SA lifetime has expired, although this setting is not recommended.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x VPN</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x VPN</dc:subject><dc:identifier>5805</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-002036</ident><fixtext fixref="F-98083r1330735_fix">Configure the IKEV2 profile to renegotiate the SA no later than 8 hours as shown in the following example:
+
+(config)# crypto ikev2 profile VPN-ENDPOINTS-PROFILE
+(config-ikev2-profile)# lifetime 28800
+(config-ikev2-profile)# exit</fixtext><fix id="F-98083r1330735_fix" /><check system="C-98178r1330107_chk"><check-content-ref href="Cisco_IOS_XE_v17x_VPN_STIG.xml" name="M" /><check-content>Verify each IKEV2 profile is configured to renegotiate the SA no later than 8 hours as shown in the following example:
+
+ crypto ikev2 profile VPN-ENDPOINTS-PROFILE
+ !
+ lifetime 28800
+
+If the IKEV2 profile is not configured to renegotiate the SA no later than 8 hours, this is a finding.</check-content></check></Rule></Group><Group id="V-293336"><title>SRG-NET-000345-VPN-002430</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293336r1330738_rule" weight="10.0" severity="medium"><version>IOXE-VN-000260</version><title>The Cisco IOS XE VPN Gateway must be configured to support certificate revocation.</title><description>&lt;VulnDiscussion&gt;Situations may arise in which the certificate issued by a certificate authority (CA) may need to be revoked before the lifetime of the certificate expires. One example is if the certificate is known to have been compromised.
+
+When an incoming Internet Key Exchange (IKE) session is initiated for a remote client or peer whose certificate is revoked, the revocation list configured for use by the VPN server is checked to see if the certificate is valid. If the certificate is revoked, IKE will fail and an IPsec security association will not be established for the remote endpoint.
+
+Satisfies: SRG-NET-000345-VPN-002430, SRG-NET-000580-VPN-002431, SRG-NET-000580-VPN-002432&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x VPN</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x VPN</dc:subject><dc:identifier>5805</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-004068</ident><fixtext fixref="F-98086r1330117_fix">Configure OCSP revocation checking on all configured PKI trustpoints as shown in the following example:
+
+(config)# crypto pki trustpoint CORP-CA
+(ca-trustpoint)# ocsp url http://ocsp.example.mil:80
+(ca-trustpoint)# revocation-check ocsp
+(ca-trustpoint)# exit</fixtext><fix id="F-98086r1330117_fix" /><check system="C-98181r1330737_chk"><check-content-ref href="Cisco_IOS_XE_v17x_VPN_STIG.xml" name="M" /><check-content>Verify each configured PKI trustpoint is configured to utilize OCSP certificate revocation as shown in the example below:
+
+crypto pki trustpoint &lt;TRUSTPOINT_NAME&gt;
+ ocsp url http://&lt;ocsp-responder-host-or-ip&gt;:&lt;port&gt;
+ revocation-check ocsp
+
+If any configured PKI trustpoint does not include OCSP for revocation checking, this is a finding.</check-content></check></Rule></Group><Group id="V-293339"><title>SRG-NET-000369-VPN-001620</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293339r1330127_rule" weight="10.0" severity="medium"><version>IOXE-VN-000270</version><title>The Cisco IOS XE Remote Access VPN Gateway must disable split-tunneling for remote clients VPNs.</title><description>&lt;VulnDiscussion&gt;Split tunneling would in effect allow unauthorized external connections, making the system more vulnerable to attack and to exfiltration of organizational information.
+
+A VPN hardware or software client with split tunneling enabled provides an unsecured backdoor to the enclave from the Internet. With split tunneling enabled, a remote client has access to the Internet while at the same time has established a secured path to the enclave via an IPsec tunnel. A remote client connected to the Internet that has been compromised by an attacker in the Internet, provides an attack base to the enclave’s private network via the IPsec tunnel. Hence, it is imperative that the VPN gateway enforces a no split-tunneling policy to all remote clients.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x VPN</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x VPN</dc:subject><dc:identifier>5805</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-002397</ident><fixtext fixref="F-98089r1330126_fix">Remove the access list from the IKEV2 authorization policy as shown in the following example:
+
+(config)# crypto ikev2 authorization policy ikev2-auth-policy
+(config-ikev2-author-policy)# no route set access-list split_tunnel
+(config-ikev2-author-policy)# end</fixtext><fix id="F-98089r1330126_fix" /><check system="C-98184r1330125_chk"><check-content-ref href="Cisco_IOS_XE_v17x_VPN_STIG.xml" name="M" /><check-content>Verify the IKEV2 authorization policy does not include a split tunnel access list.
+
+show run | include route set access-list
+
+If any output is returned, this is a finding.</check-content></check></Rule></Group><Group id="V-293340"><title>SRG-NET-000371-VPN-001640</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293340r1331709_rule" weight="10.0" severity="high"><version>IOXE-VN-000280</version><title>The Cisco IOS XE IPsec VPN Gateway must specify Perfect Forward Secrecy (PFS) during Internet Key Exchange (IKE) negotiation.</title><description>&lt;VulnDiscussion&gt;PFS generates each new encryption key independently from the previous key. Without PFS, compromise of one key will compromise all communications.
+
+The phase 2 (Quick Mode) Security Association (SA) is used to create an IPsec session key. Hence, its rekey or key regeneration procedure is very important. The phase 2 rekey can be performed with or without PFS. With PFS, every time a new IPsec Security Association is negotiated during the Quick Mode, a new Diffie-Hellman (DH) exchange occurs. The new DH shared secret will be included with original keying material (SYKEID_d, initiator nonce, and responder nonce) from phase 1 for generating a new IPsec session key. If PFS is not used, the IPsec session key will always be completely dependent on the original keying material from the Phase-1. Hence, if an older key is compromised at any time, it is possible that all new keys may be compromised.
+
+The DH exchange is performed in the same manner as was done in phase 1 (Main or Aggressive Mode). However, the phase 2 exchange is protected by encrypting the phase 2 packets with the key derived from the phase 1 negotiation. Because DH negotiations during phase 2 are encrypted, the new IPsec session key has an added element of secrecy.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x VPN</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x VPN</dc:subject><dc:identifier>5805</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-002418</ident><fixtext fixref="F-98090r1331708_fix">Configure the IPsec profile to use PFS with DH group 16 or 20 using the example below:
+
+(config)# crypto ipsec profile VPN-IPSEC-PROFILE
+(ipsec-profile)# set pfs group20
+(ipsec-profile)# exit</fixtext><fix id="F-98090r1331708_fix" /><check system="C-98185r1331707_chk"><check-content-ref href="Cisco_IOS_XE_v17x_VPN_STIG.xml" name="M" /><check-content>Verify each IPsec profile contains a configuration for PFS using DH group 16 or 20 as shown in the example below:
+
+ crypto ipsec profile VPN-IPSEC-PROFILE
+  !
+  set pfs group20
+
+If the IPsec profile does not contain a configuration for PFS using DH group 16 or 20, this is a finding.</check-content></check></Rule></Group><Group id="V-293349"><title>SRG-NET-000522-VPN-002320</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293349r1330743_rule" weight="10.0" severity="medium"><version>IOXE-VN-000320</version><title>The Cisco IOS XE site-to-site VPN Gateway must be configured to store only cryptographic representations of pre-shared Keys (PSKs).</title><description>&lt;VulnDiscussion&gt;PSKs must be protected at all times, and encryption is the standard method for protecting passwords. If PSKs are not encrypted, they can be plainly read and easily compromised. Use of passwords for authentication is intended only for limited situations and must not be used as a replacement for two-factor CAC-enabled authentication.
+
+NIST SP 800-52 Rev 2 provides guidance for using pre-shared keys with VPN gateways. PSKs may only be used in networks where both the client and server belong to the same organization.
+
+PSKs used for site-to-site VPNs are considered by the SRG as a type of password. If this shared secret is already encrypted and not in plaintext, this meets this requirement. This requirement requires configuration of FIPS-approved cipher block algorithm and block cipher modes for encryption. This method uses a one-way hashing encryption algorithm with a salt value to validate a user's password without having to store the actual password. Performance and time required to access are factors that must be considered, and the one-way hash is the most feasible means of securing the password and providing an acceptable measure of password security.
+
+Use a keyed hash message authentication code (HMAC). HMAC calculates a message authentication code via a cryptographic hash function used in conjunction with an encryption key. The key must be protected as with any private key.
+
+Satisfies: SRG-NET-000522-VPN-002320, SRG-NET-000165-VPN-000570&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x VPN</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x VPN</dc:subject><dc:identifier>5805</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-004062</ident><ident system="http://cyber.mil/cci">CCI-000186</ident><fixtext fixref="F-98099r1330742_fix">Enable IOS XE Secure Storage in the configuration using the following example:
+
+(config)#service private-config-encryption
+(config)#end
+#write memory</fixtext><fix id="F-98099r1330742_fix" /><check system="C-98194r1330155_chk"><check-content-ref href="Cisco_IOS_XE_v17x_VPN_STIG.xml" name="M" /><check-content>1. Verify IOS XE Secure Storage is enabled in the configuration as shown in the following example:
+
+service private-config-encryption
+
+2. Verify the feature is active on the router.
+
+show parser encrypt file status
+
+Feature: Enabled
+File Format: Cipher Text
+Encryption Version: Ver1
+
+If IOS XE Secure Storage is not enabled, or returns Plain Text in the status, this is a finding.</check-content></check></Rule></Group><Group id="V-293350"><title>SRG-NET-000525-VPN-002330</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293350r1331712_rule" weight="10.0" severity="high"><version>IOXE-VN-000330</version><title>The Cisco IOS XE IPsec VPN must use AES-256 or greater encryption for the IPsec proposal to protect the confidentiality of remote access sessions.</title><description>&lt;VulnDiscussion&gt;Without confidentiality protection mechanisms, unauthorized individuals may gain access to sensitive information via a remote access session.
+
+Remote access is access to DoW nonpublic information systems by an authorized user (or an information system) communicating through an external, nonorganization-controlled network.
+
+A block cipher mode is an algorithm that features the use of a symmetric key block cipher algorithm to provide an information service, such as confidentiality or authentication.
+
+AES is the FIPS-validated cipher block cryptographic algorithm approved for use in DoW. For an algorithm implementation to be listed on a FIPS 140-3 cryptographic module validation certificate as an approved security function, the algorithm implementation must meet all the requirements of FIPS 140-3 and must successfully complete the cryptographic algorithm validation process. Currently, NIST has approved the following confidentiality modes to be used with approved block ciphers in a series of special publications: ECB, CBC, OFB, CFB, CTR, XTS-AES, FF1, FF3, CCM, GCM, KW, KWP, and TKW.
+
+Satisfies: SRG-NET-000525-VPN-002330, SRG-NET-000372-VPN-001660&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x VPN</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x VPN</dc:subject><dc:identifier>5805</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000068</ident><ident system="http://cyber.mil/cci">CCI-002421</ident><fixtext fixref="F-98100r1331711_fix">Configure each IPsec profile to use an encryption algorithm of at least AES-256 using the example below:
+
+(config)# crypto ipsec transform-set VPN-ESP-GCM esp-gcm 256
+(cfg-crypto-trans)# mode tunnel
+(cfg-crypto-trans)# exit
+!
+(config)# crypto ipsec profile VPN-IPSEC-PROFILE
+(ipsec-profile)# set transform-set VPN-ESP-GCM
+(ipsec-profile)# exit</fixtext><fix id="F-98100r1331711_fix" /><check system="C-98195r1331710_chk"><check-content-ref href="Cisco_IOS_XE_v17x_VPN_STIG.xml" name="M" /><check-content>Verify each IPsec profile is configured with an encryption algorithm of at least AES-256 as shown in the example below:
+
+crypto ipsec transform-set VPN-ESP-GCM esp-gcm 256
+ mode tunnel
+!
+crypto ipsec profile VPN-IPSEC-PROFILE
+ set transform-set VPN-ESP-GCM
+
+If any IPsec profile is not configured with an encryption algorithm of at least AES-256, this is a finding.</check-content></check></Rule></Group></Benchmark>

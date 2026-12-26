@@ -1,0 +1,502 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type='text/xsl' href='STIG_unclass.xsl'?><Benchmark xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:cpe="http://cpe.mitre.org/language/2.0" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xsi:schemaLocation="http://checklists.nist.gov/xccdf/1.1 http://nvd.nist.gov/schema/xccdf-1.1.4.xsd http://cpe.mitre.org/dictionary/2.0 http://cpe.mitre.org/files/cpe-dictionary_2.1.xsd" id="Omnissa_Horizon_Agent" xml:lang="en" xmlns="http://checklists.nist.gov/xccdf/1.1"><status date="2026-10-08">accepted</status><title>Omnissa Horizon Agent Security Technical Implementation Guide</title><description>This Security Technical Implementation Guide is published as a tool to improve the security of Department of War (DoW) information systems. The requirements are derived from the National Institute of Standards and Technology (NIST) 800-53 and related documents. Comments or proposed revisions to this document should be sent via email to the following address: disa.stig_spt@mail.mil.</description><notice id="terms-of-use" xml:lang="en"></notice><front-matter xml:lang="en"></front-matter><rear-matter xml:lang="en"></rear-matter><reference href="https://cyber.mil"><dc:publisher>DISA</dc:publisher><dc:source>STIG.DOD.MIL</dc:source></reference><plain-text id="release-info">Release: 1 Benchmark Date: 30 Sep 2026</plain-text><plain-text id="generator">3.5.2</plain-text><plain-text id="conventionsVersion">1.10.0</plain-text><version>1</version><Profile id="MAC-1_Classified"><title>I - Mission Critical Classified</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-286829" selected="true" /><select idref="V-286830" selected="true" /><select idref="V-286831" selected="true" /><select idref="V-286832" selected="true" /><select idref="V-286833" selected="true" /><select idref="V-286834" selected="true" /><select idref="V-286835" selected="true" /><select idref="V-286836" selected="true" /><select idref="V-286837" selected="true" /><select idref="V-286838" selected="true" /><select idref="V-286839" selected="true" /><select idref="V-286840" selected="true" /><select idref="V-286841" selected="true" /><select idref="V-286842" selected="true" /><select idref="V-286843" selected="true" /><select idref="V-286844" selected="true" /><select idref="V-286845" selected="true" /><select idref="V-286846" selected="true" /><select idref="V-286847" selected="true" /><select idref="V-286848" selected="true" /></Profile><Profile id="MAC-1_Public"><title>I - Mission Critical Public</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-286829" selected="true" /><select idref="V-286830" selected="true" /><select idref="V-286831" selected="true" /><select idref="V-286832" selected="true" /><select idref="V-286833" selected="true" /><select idref="V-286834" selected="true" /><select idref="V-286835" selected="true" /><select idref="V-286836" selected="true" /><select idref="V-286837" selected="true" /><select idref="V-286838" selected="true" /><select idref="V-286839" selected="true" /><select idref="V-286840" selected="true" /><select idref="V-286841" selected="true" /><select idref="V-286842" selected="true" /><select idref="V-286843" selected="true" /><select idref="V-286844" selected="true" /><select idref="V-286845" selected="true" /><select idref="V-286846" selected="true" /><select idref="V-286847" selected="true" /><select idref="V-286848" selected="true" /></Profile><Profile id="MAC-1_Sensitive"><title>I - Mission Critical Sensitive</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-286829" selected="true" /><select idref="V-286830" selected="true" /><select idref="V-286831" selected="true" /><select idref="V-286832" selected="true" /><select idref="V-286833" selected="true" /><select idref="V-286834" selected="true" /><select idref="V-286835" selected="true" /><select idref="V-286836" selected="true" /><select idref="V-286837" selected="true" /><select idref="V-286838" selected="true" /><select idref="V-286839" selected="true" /><select idref="V-286840" selected="true" /><select idref="V-286841" selected="true" /><select idref="V-286842" selected="true" /><select idref="V-286843" selected="true" /><select idref="V-286844" selected="true" /><select idref="V-286845" selected="true" /><select idref="V-286846" selected="true" /><select idref="V-286847" selected="true" /><select idref="V-286848" selected="true" /></Profile><Profile id="MAC-2_Classified"><title>II - Mission Support Classified</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-286829" selected="true" /><select idref="V-286830" selected="true" /><select idref="V-286831" selected="true" /><select idref="V-286832" selected="true" /><select idref="V-286833" selected="true" /><select idref="V-286834" selected="true" /><select idref="V-286835" selected="true" /><select idref="V-286836" selected="true" /><select idref="V-286837" selected="true" /><select idref="V-286838" selected="true" /><select idref="V-286839" selected="true" /><select idref="V-286840" selected="true" /><select idref="V-286841" selected="true" /><select idref="V-286842" selected="true" /><select idref="V-286843" selected="true" /><select idref="V-286844" selected="true" /><select idref="V-286845" selected="true" /><select idref="V-286846" selected="true" /><select idref="V-286847" selected="true" /><select idref="V-286848" selected="true" /></Profile><Profile id="MAC-2_Public"><title>II - Mission Support Public</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-286829" selected="true" /><select idref="V-286830" selected="true" /><select idref="V-286831" selected="true" /><select idref="V-286832" selected="true" /><select idref="V-286833" selected="true" /><select idref="V-286834" selected="true" /><select idref="V-286835" selected="true" /><select idref="V-286836" selected="true" /><select idref="V-286837" selected="true" /><select idref="V-286838" selected="true" /><select idref="V-286839" selected="true" /><select idref="V-286840" selected="true" /><select idref="V-286841" selected="true" /><select idref="V-286842" selected="true" /><select idref="V-286843" selected="true" /><select idref="V-286844" selected="true" /><select idref="V-286845" selected="true" /><select idref="V-286846" selected="true" /><select idref="V-286847" selected="true" /><select idref="V-286848" selected="true" /></Profile><Profile id="MAC-2_Sensitive"><title>II - Mission Support Sensitive</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-286829" selected="true" /><select idref="V-286830" selected="true" /><select idref="V-286831" selected="true" /><select idref="V-286832" selected="true" /><select idref="V-286833" selected="true" /><select idref="V-286834" selected="true" /><select idref="V-286835" selected="true" /><select idref="V-286836" selected="true" /><select idref="V-286837" selected="true" /><select idref="V-286838" selected="true" /><select idref="V-286839" selected="true" /><select idref="V-286840" selected="true" /><select idref="V-286841" selected="true" /><select idref="V-286842" selected="true" /><select idref="V-286843" selected="true" /><select idref="V-286844" selected="true" /><select idref="V-286845" selected="true" /><select idref="V-286846" selected="true" /><select idref="V-286847" selected="true" /><select idref="V-286848" selected="true" /></Profile><Profile id="MAC-3_Classified"><title>III - Administrative Classified</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-286829" selected="true" /><select idref="V-286830" selected="true" /><select idref="V-286831" selected="true" /><select idref="V-286832" selected="true" /><select idref="V-286833" selected="true" /><select idref="V-286834" selected="true" /><select idref="V-286835" selected="true" /><select idref="V-286836" selected="true" /><select idref="V-286837" selected="true" /><select idref="V-286838" selected="true" /><select idref="V-286839" selected="true" /><select idref="V-286840" selected="true" /><select idref="V-286841" selected="true" /><select idref="V-286842" selected="true" /><select idref="V-286843" selected="true" /><select idref="V-286844" selected="true" /><select idref="V-286845" selected="true" /><select idref="V-286846" selected="true" /><select idref="V-286847" selected="true" /><select idref="V-286848" selected="true" /></Profile><Profile id="MAC-3_Public"><title>III - Administrative Public</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-286829" selected="true" /><select idref="V-286830" selected="true" /><select idref="V-286831" selected="true" /><select idref="V-286832" selected="true" /><select idref="V-286833" selected="true" /><select idref="V-286834" selected="true" /><select idref="V-286835" selected="true" /><select idref="V-286836" selected="true" /><select idref="V-286837" selected="true" /><select idref="V-286838" selected="true" /><select idref="V-286839" selected="true" /><select idref="V-286840" selected="true" /><select idref="V-286841" selected="true" /><select idref="V-286842" selected="true" /><select idref="V-286843" selected="true" /><select idref="V-286844" selected="true" /><select idref="V-286845" selected="true" /><select idref="V-286846" selected="true" /><select idref="V-286847" selected="true" /><select idref="V-286848" selected="true" /></Profile><Profile id="MAC-3_Sensitive"><title>III - Administrative Sensitive</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-286829" selected="true" /><select idref="V-286830" selected="true" /><select idref="V-286831" selected="true" /><select idref="V-286832" selected="true" /><select idref="V-286833" selected="true" /><select idref="V-286834" selected="true" /><select idref="V-286835" selected="true" /><select idref="V-286836" selected="true" /><select idref="V-286837" selected="true" /><select idref="V-286838" selected="true" /><select idref="V-286839" selected="true" /><select idref="V-286840" selected="true" /><select idref="V-286841" selected="true" /><select idref="V-286842" selected="true" /><select idref="V-286843" selected="true" /><select idref="V-286844" selected="true" /><select idref="V-286845" selected="true" /><select idref="V-286846" selected="true" /><select idref="V-286847" selected="true" /><select idref="V-286848" selected="true" /></Profile><Group id="V-286829"><title>SRG-APP-000003</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286829r1294194_rule" weight="10.0" severity="medium"><version>HZNV-AG-000010</version><title>The Horizon Agent must set a session idle timeout.</title><description>&lt;VulnDiscussion&gt;Idle sessions present an increased risk of being hijacked. If a user steps away from their desk and is no longer in positive control of their session, that session is in danger of being assumed by another user. Idle sessions can also waste valuable datacenter resources, which in turn may lead to a lack of resources for new, active users.
+
+An organizationally defined idle timeout value must be configured to override the Horizon default value of "never".
+
+Satisfies: SRG-APP-000003, SRG-APP-000190&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Agent</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Agent</dc:subject><dc:identifier>5770</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000057</ident><ident system="http://cyber.mil/cci">CCI-001133</ident><fixtext fixref="F-91416r1294193_fix">Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon settings to the VDI desktops or RDS hosts.
+
+Navigate to Computer Configuration &gt;&gt; Policies &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Agent Configuration &gt;&gt; Agent Configuration.
+
+Double-click the "Idle Time Until Disconnect (VDI)" setting.
+
+Verify "Idle Time Until Disconnect (VDI)" is set to "Enabled".
+
+In the drop-down menu next to "Idle Timeout", select an appropriate, site-specific timeout value that is not "Never".
+
+Click "OK".
+
+Double-click the "RDS Idle Time Until Disconnect" setting.
+
+Verify "RDS Idle Time Until Disconnect" is set to "Enabled".
+
+In the drop-down menu next to "RDS Idle Timeout", select an appropriate, site-specific timeout value that is not "Never".
+
+Click "OK".</fixtext><fix id="F-91416r1294193_fix" /><check system="C-91511r1294192_chk"><check-content-ref href="Omnissa_Horizon_Agent_STIG.xml" name="M" /><check-content>Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon settings to the VDI desktops or RDS hosts.
+
+Navigate to Computer Configuration &gt;&gt; Policies &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Agent Configuration &gt;&gt; Agent Configuration.
+
+Double-click the "Idle Time Until Disconnect (VDI)" setting.
+
+If "Idle Time Until Disconnect (VDI)" is set to either "Not Configured" or "Disabled", this is a finding.
+
+In the drop-down menu next to "Idle Timeout", if "Never" is selected, this is a finding.
+
+Double-click the "RDS Idle Time Until Disconnect" setting.
+
+If "RDS Idle Time Until Disconnect" is set to either "Not Configured" or "Disabled", this is a finding.
+
+In the drop-down menu next to "RDS Idle Timeout", if "Never" is selected, this is a finding.</check-content></check></Rule></Group><Group id="V-286830"><title>SRG-APP-000295</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286830r1289265_rule" weight="10.0" severity="medium"><version>HZNV-AG-000600</version><title>The Horizon Agent must set a disconnected session time limit.</title><description>&lt;VulnDiscussion&gt;Disconnected sessions present an increased risk of being hijacked. If a user steps away from their desk, that disconnected session is in danger of being reinstantiated by another user. Disconnected sessions can also waste valuable datacenter resources, which in turn may lead to a lack of resources for new, active users.
+
+An organizationally defined disconnected session timeout value must be configured to override the Horizon default value of "never".&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Agent</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Agent</dc:subject><dc:identifier>5770</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-002361</ident><fixtext fixref="F-91417r1288254_fix">Verify the "vdm_agent*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon settings to the VDI desktops or RDS hosts.
+
+Navigate to Computer Configuration &gt;&gt; Policies &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Agent Configuration &gt;&gt; Agent Configuration.
+
+Double-click the "Disconnected Session Time Limit (VDI)" setting.
+
+Verify "Disconnected Session Time Limit (VDI)" is set to "Enabled".
+
+In the drop-down menu next to "Disconnect Timeout", select an appropriate, site-specific timeout value that is not "Never".
+
+Click "OK".</fixtext><fix id="F-91417r1288254_fix" /><check system="C-91512r1288253_chk"><check-content-ref href="Omnissa_Horizon_Agent_STIG.xml" name="M" /><check-content>Verify the "vdm_agent*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon settings to the VDI desktops or RDS hosts.
+
+Navigate to Computer Configuration &gt;&gt; Policies &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Agent Configuration &gt;&gt; Agent Configuration.
+
+Double-click the "Disconnected Session Time Limit (VDI)" setting.
+
+If "Disconnected Session Time Limit (VDI)" is set to either "Not Configured" or "Disabled", this is a finding.
+
+In the drop-down menu next to "Disconnect Timeout", if "Never" is selected, this is a finding.</check-content></check></Rule></Group><Group id="V-286831"><title>SRG-APP-000295</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286831r1289266_rule" weight="10.0" severity="medium"><version>HZNV-AG-000605</version><title>The Horizon Agent must set an RDS connection to disconnect after an organization-defined maximum time.</title><description>&lt;VulnDiscussion&gt;Horizon VDI is intended to provide remote desktops and applications, generally during working hours, and for no more than an extended workday. Leaving sessions active for more than what is reasonable for a work day opens the possibility of a session becoming unoccupied and insecure on the client side. For example, if a client connection is opened at 0900, there are few day-to-day reasons that the connection should still be open after 1900; therefore, the connection must be terminated. If the user is still active and environment settings allow it, they can reauthenticate immediately and continue the session.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Agent</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Agent</dc:subject><dc:identifier>5770</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-002361</ident><fixtext fixref="F-91418r1288257_fix">Verify the "vdm_agent*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon settings to the VDI desktops or RDS hosts.
+
+Navigate to Computer Configuration &gt;&gt; Policies &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Agent Configuration &gt;&gt; Agent Configuration.
+
+Double-click the "RDS Connection Time Until Disconnect" setting.
+
+Verify "RDS Connection Time Until Disconnect" is set to "Enabled".
+
+In the drop-down menu next to "RDS Connection Timeout", select an appropriate, site-specific timeout value that is not "Never".
+
+Click "OK".</fixtext><fix id="F-91418r1288257_fix" /><check system="C-91513r1288256_chk"><check-content-ref href="Omnissa_Horizon_Agent_STIG.xml" name="M" /><check-content>Verify the "vdm_agent*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon settings to the VDI desktops or RDS hosts.
+
+Navigate to Computer Configuration &gt;&gt; Policies &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Agent Configuration &gt;&gt; Agent Configuration.
+
+Double-click the "RDS Connection Time Until Disconnect" setting.
+
+If "RDS Connection Time Until Disconnect" is set to either "Not Configured" or "Disabled", this is a finding.
+
+In the drop-down menu next to "RDS Connection Timeout", if "Never" is selected, this is a finding.</check-content></check></Rule></Group><Group id="V-286832"><title>SRG-APP-000295</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286832r1289267_rule" weight="10.0" severity="medium"><version>HZNV-AG-000610</version><title>The Horizon Agent must set an RDS disconnected session time limit.</title><description>&lt;VulnDiscussion&gt;Disconnected sessions present an increased risk of being hijacked. If a user steps away from their desk, that disconnected session is in danger of being reinstantiated by another user. Disconnected sessions can also waste valuable datacenter resources, which may lead to a lack of resources for new, active users.
+
+An organizationally defined disconnected RDS session timeout value must be configured to override the default value of "never".&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Agent</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Agent</dc:subject><dc:identifier>5770</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-002361</ident><fixtext fixref="F-91419r1288260_fix">Verify the "vdm_agent*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon settings to the VDI desktops or RDS hosts.
+
+Navigate to Computer Configuration &gt;&gt; Policies &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Agent Configuration &gt;&gt; Agent Configuration.
+
+Double-click the "RDS Disconnected Time Until Logoff" setting.
+
+Verify "RDS Disconnected Time Until Logoff" is set to "Enabled".
+
+In the drop-down menu next to "RDS Disconnect Timeout", select an appropriate, site-specific timeout value that is not "Never".
+
+Click "OK".</fixtext><fix id="F-91419r1288260_fix" /><check system="C-91514r1288259_chk"><check-content-ref href="Omnissa_Horizon_Agent_STIG.xml" name="M" /><check-content>Verify the "vdm_agent*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon settings to the VDI desktops or RDS hosts.
+
+Navigate to Computer Configuration &gt;&gt; Policies &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Agent Configuration &gt;&gt; Agent Configuration.
+
+Double-click the "RDS Disconnected Time Until Logoff" setting.
+
+If "RDS Disconnected Time Until Logoff" is set to either "Not Configured" or "Disabled", this is a finding.
+
+In the drop-down menu next to "RDS Disconnect Timeout", if "Never" is selected, this is a finding.</check-content></check></Rule></Group><Group id="V-286833"><title>SRG-APP-000439</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286833r1289263_rule" weight="10.0" severity="high"><version>HZNV-AG-000985</version><title>The Horizon Agent must be installed in FIPS mode.</title><description>&lt;VulnDiscussion&gt;Encryption is only as good as the encryption modules used. Unapproved cryptographic module algorithms cannot be verified and cannot be relied upon to provide confidentiality or integrity, and DoW data may be compromised due to weak algorithms or poor implementation.
+
+The Horizon Connection Server and Agent can both be configured to exclusively use FIPS 140-3-validated cryptographic modules but only at installation time, not post deployment. Reference Horizon documentation for up-to-date requirements for enabling FIPS during the Horizon Agent install.
+
+Satisfies: SRG-APP-000439, SRG-APP-000014, SRG-APP-000015, SRG-APP-000156, SRG-APP-000157, SRG-APP-000179, SRG-APP-000183, SRG-APP-000219, SRG-APP-000224, SRG-APP-000231, SRG-APP-000440, SRG-APP-000514, SRG-APP-000555, SRG-APP-000560, SRG-APP-000565, SRG-APP-000585, SRG-APP-000600, SRG-APP-000610, SRG-APP-000630, SRG-APP-000635, SRG-APP-000645&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Agent</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Agent</dc:subject><dc:identifier>5770</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-002418</ident><ident system="http://cyber.mil/cci">CCI-000068</ident><ident system="http://cyber.mil/cci">CCI-001453</ident><ident system="http://cyber.mil/cci">CCI-001941</ident><ident system="http://cyber.mil/cci">CCI-000803</ident><ident system="http://cyber.mil/cci">CCI-000884</ident><ident system="http://cyber.mil/cci">CCI-001184</ident><ident system="http://cyber.mil/cci">CCI-001188</ident><ident system="http://cyber.mil/cci">CCI-001199</ident><ident system="http://cyber.mil/cci">CCI-002421</ident><ident system="http://cyber.mil/cci">CCI-002450</ident><ident system="http://cyber.mil/cci">CCI-001967</ident><ident system="http://cyber.mil/cci">CCI-000382</ident><fixtext fixref="F-91420r1288263_fix">FIPS mode can only be implemented during installation. Reinstall the Horizon Agent on the template Virtual Machine and select the option to enable FIPS mode.
+
+Note: The Horizon Agent can only be installed in FIPS mode if the Windows machine itself is running in FIPS mode.</fixtext><fix id="F-91420r1288263_fix" /><check system="C-91515r1289262_chk"><check-content-ref href="Omnissa_Horizon_Agent_STIG.xml" name="M" /><check-content>On the template Virtual Machine or on a resultant cloned machine where the Horizon Agent is installed, launch the Registry Editor.
+
+Navigate the registry tree to "HKLM\Software\Omnissa\Horizon" and locate the "FipsMode" key.
+
+If "FipsMode" does not exist, or does not have a value of "1", this is a finding.</check-content></check></Rule></Group><Group id="V-286834"><title>SRG-APP-000516</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286834r1288267_rule" weight="10.0" severity="medium"><version>HZNV-AG-001265</version><title>The Horizon Agent must disable access to a virtual desktop infrastructure (VDI) PC-over-IP (PCoIP) session from a vSphere console.</title><description>&lt;VulnDiscussion&gt;Data loss prevention is a primary concern for the DoW. Positive control of data must be maintained at all times, and data must only be allowed to be viewed by authorized individuals.
+
+By default, the Horizon Agent does not allow access to a PCoIP session from a vSphere console. This configuration option must be validated and maintained over time.
+
+Note: This control applies to VDI PCoIP sessions, and not RDSH sessions.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Agent</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Agent</dc:subject><dc:identifier>5770</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91421r1288266_fix">Verify the "pcoip.admx" template has been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon settings to the VDI desktops or RDS hosts.
+
+Navigate to Computer Configuration &gt;&gt; Policies &gt;&gt; Administrative Templates &gt;&gt; PCoIP Session Variables &gt;&gt; Not Overridable Administrator Settings.
+
+Double-click the "Enable access to a PCoIP session from a vSphere console" setting.
+
+Verify "Enable access to a PCoIP session from a vSphere console" is set to "Disabled".
+
+Click "OK".</fixtext><fix id="F-91421r1288266_fix" /><check system="C-91516r1288265_chk"><check-content-ref href="Omnissa_Horizon_Agent_STIG.xml" name="M" /><check-content>Verify the "pcoip.admx" template has been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon settings to the VDI desktops.
+
+Navigate to Computer Configuration &gt;&gt; Policies &gt;&gt; Administrative Templates &gt;&gt; PCoIP Session Variables &gt;&gt; Not Overridable Administrator Settings.
+
+If "Enable access to a PCoIP session from a vSphere console" is set to "Enabled", this is a finding.</check-content></check></Rule></Group><Group id="V-286835"><title>SRG-APP-000516</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286835r1288270_rule" weight="10.0" severity="medium"><version>HZNV-AG-001270</version><title>The Horizon Agent must enable screen blanking for Blast to disable access to a VDI Blast session from a vSphere console.</title><description>&lt;VulnDiscussion&gt;Data loss prevention is a primary concern for the DoW. Positive control of data must be maintained at all times, and data must only be allowed to be viewed by authorized individuals.
+
+By default, the Horizon Agent will display a blank screen for an active session when accessed through the VM console, but allows for mirroring the Blast screen to the VM console. This configuration option must be disabled, validated and maintained over time.
+
+Note: This control applies to VDI Blast sessions, and not RDSH sessions.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Agent</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Agent</dc:subject><dc:identifier>5770</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91422r1288269_fix">Verify the "vdm_agent*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon settings to the VDI desktops or RDS hosts.
+
+Navigate to Computer Configuration &gt;&gt; Policies &gt;&gt; Administrative Templates &gt;&gt; Horizon Blast.
+
+Double-click the "Screen Blanking" setting.
+
+Verify "Screen Blanking" is set to "Enabled".
+
+Click "OK".</fixtext><fix id="F-91422r1288269_fix" /><check system="C-91517r1288268_chk"><check-content-ref href="Omnissa_Horizon_Agent_STIG.xml" name="M" /><check-content>Verify the "vdm_agent*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon settings to the VDI desktops or RDS hosts.
+
+Navigate to Computer Configuration &gt;&gt; Policies &gt;&gt; Administrative Templates &gt;&gt; Horizon Blast.
+
+If "Screen Blanking" is set to "Disabled" or "Not Configured", this is a finding.</check-content></check></Rule></Group><Group id="V-286836"><title>SRG-APP-000516</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286836r1294392_rule" weight="10.0" severity="medium"><version>HZNV-AG-001275</version><title>The Horizon Agent must block USB mass storage.</title><description>&lt;VulnDiscussion&gt;The Horizon Agent has the capability to granularly control what, if any, USB devices are allowed to be passed from the local client to the agent on the virtual desktop. By default, Horizon blocks certain device families from being redirected to the remote desktop or application.
+
+While there are legitimate reasons to pass USB devices to the desktop, these must be carefully analyzed for necessity. At a minimum, USB Mass Storage devices must never be passed through, in keeping with DoW data loss prevention policies. As thumb drives are disallowed for physical PCs, so should they be for virtual desktops. This can be accomplished in several ways, including natively in the Horizon Agent.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Agent</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Agent</dc:subject><dc:identifier>5770</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91423r1294214_fix">Verify the "vdm_agent*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon settings to the VDI desktops or RDS hosts.
+
+Navigate to Computer Configuration &gt;&gt; Policies &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Agent Configuration &gt;&gt; Horizon USB Configuration.
+
+Option 1: Allow all, deny by exception.
+
+Set "Exclude All Devices" to "Not Configured" or "Disabled".
+
+Set "Exclude Device Family" to "Enabled" with the value "o:storage" included.
+
+Option 2: Deny all, allow by exception.
+
+Set "Exclude All Devices" to "Enabled".
+
+Set "Include Device Family" to not contain "a:storage" or "o:storage".
+
+Click "OK".</fixtext><fix id="F-91423r1294214_fix" /><check system="C-91518r1294392_chk"><check-content-ref href="Omnissa_Horizon_Agent_STIG.xml" name="M" /><check-content>USB mass storage devices can be blocked in a number of ways:
+
+1. The desktop OS.
+2. A third party DLP solution.
+3. The "USB Redirection" optional Horizon Agent feature not being selected during install on any VDI image.
+4. On the Connection Server via individual pool policies or global policies.
+
+If any of these methods are already employed, the risk is already addressed and this requirement is not applicable.
+
+If USB devices are not otherwise blocked, the Horizon Agent must be configured to block storage devices.
+
+Verify the "vdm_agent*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon settings to the VDI desktops or RDS hosts.
+
+Navigate to Computer Configuration &gt;&gt; Policies &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Agent Configuration &gt;&gt; Horizon USB Configuration.
+
+Option 1: Allow all, deny by exception.
+
+Verify "Exclude All Devices" is set to "Not Configured" or "Disabled".
+
+If "Exclude Device Family" is not set to "Enabled" with the value "o:storage" included, this is a finding.
+
+Option 2: Deny all, allow by exception.
+
+Verify "Exclude All Devices" is set to "Enabled".
+
+If "Include Device Family" is set to "Enabled" and includes the value "storage", this is a finding.
+
+If either option above is true, this is a finding.</check-content></check></Rule></Group><Group id="V-286837"><title>SRG-APP-000516</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286837r1288276_rule" weight="10.0" severity="medium"><version>HZNV-AG-001295</version><title>The Horizon Agent must not allow client drive redirection.</title><description>&lt;VulnDiscussion&gt;Data loss prevention is a primary concern for the DoW. Positive control of data must be maintained at all times, and data must only be allowed to flow over channels that are provided for that explicit purpose and are monitored appropriately.
+
+By default, the Horizon Client, Agent, and guest operating systems will coordinate to allow drives local to the client to be redirected over the Client connection and mounted in the virtual desktop. This configuration must be modified to disallow drive sharing to protect sensitive DoW data from being maliciously, accidentally, or casually removed from the controlled environment.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Agent</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Agent</dc:subject><dc:identifier>5770</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91424r1288275_fix">Verify the "vdm_agent*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon settings to the VDI desktops or RDS hosts.
+
+Navigate to Computer Configuration &gt;&gt; Policies &gt;&gt; Administrative Templates &gt;&gt; Windows Components &gt;&gt; Remote Desktop Services &gt;&gt; Remote Desktop Session Host &gt;&gt; Device and Resource Redirection.
+
+Double-click the "Do not allow drive redirection" setting.
+
+Verify "Do not allow drive redirection" is set to "Enabled".
+
+Click "OK".</fixtext><fix id="F-91424r1288275_fix" /><check system="C-91519r1288274_chk"><check-content-ref href="Omnissa_Horizon_Agent_STIG.xml" name="M" /><check-content>Verify the "vdm_agent*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon settings to the VDI desktops or RDS hosts.
+
+Navigate to Computer Configuration &gt;&gt; Policies &gt;&gt; Administrative Templates &gt;&gt; Windows Components &gt;&gt; Remote Desktop Services &gt;&gt; Remote Desktop Session Host &gt;&gt; Device and Resource Redirection.
+
+Double-click the "Do not allow drive redirection" setting.
+
+If "Do not allow drive redirection" is not set to "Enabled", this is a finding.</check-content></check></Rule></Group><Group id="V-286838"><title>SRG-APP-000516</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286838r1288279_rule" weight="10.0" severity="medium"><version>HZNV-AG-001305</version><title>The Horizon Agent must audit clipboard actions.</title><description>&lt;VulnDiscussion&gt;Data loss prevention is a primary concern for the DoW. Positive control of data must be maintained at all times, and data must only be allowed to flow over channels that are provided for that explicit purpose and are monitored appropriately.
+
+By default, the Horizon Agent will block clipboard "copy/paste" actions from the VDI desktop to the client but will allow "copy/paste" actions from the client to the VDI desktop. All such allowed actions must be audited for potential future forensic purposes.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Agent</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Agent</dc:subject><dc:identifier>5770</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91425r1288278_fix">Verify the "vdm_agent*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon settings to the VDI desktops or RDS hosts.
+
+Navigate to Computer Configuration &gt;&gt; Policies &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Agent Configuration &gt;&gt; Clipboard Redirection.
+
+Double-click the "Configure clipboard audit" setting.
+
+Verify "Configure clipboard audit" is set to "Enabled".
+
+In the drop-down menu under "Configure clipboard audit", select "Enabled in both directions".
+
+Click "OK".</fixtext><fix id="F-91425r1288278_fix" /><check system="C-91520r1288277_chk"><check-content-ref href="Omnissa_Horizon_Agent_STIG.xml" name="M" /><check-content>Verify the "vdm_agent*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon settings to the VDI desktops or RDS hosts.
+
+Navigate to Computer Configuration &gt;&gt; Policies &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Agent Configuration &gt;&gt; Clipboard Redirection.
+
+Double-click the "Configure clipboard audit" setting.
+
+If "Configure clipboard audit" is set to either "Not Configured" or "Disabled", this is a finding.
+
+In the drop-down menu under "Configure clipboard audit", if "Enabled in both directions" is not selected, this is a finding.</check-content></check></Rule></Group><Group id="V-286839"><title>SRG-APP-000516</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286839r1288282_rule" weight="10.0" severity="medium"><version>HZNV-AG-001310</version><title>The Horizon Agent must not allow file transfers.</title><description>&lt;VulnDiscussion&gt;Data loss prevention is a primary concern for the DoW. Positive control of data must be maintained at all times, and data must only be allowed to flow over channels that are provided for that explicit purpose and are monitored appropriately.
+
+By default, the Horizon Agent will allow file transfers from the client to the VDI desktop. This must be configured to be disabled in both directions.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Agent</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Agent</dc:subject><dc:identifier>5770</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91426r1288281_fix">Verify the "vdm_agent*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon settings to the VDI desktops or RDS hosts.
+
+Navigate to Computer Configuration &gt;&gt; Policies &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Agent Configuration &gt;&gt; Clipboard Redirection.
+
+Double-click the "Configure file transfer" setting.
+
+Verify "Configure file transfer" is set to "Enabled".
+
+In the drop-down menu under "Configure file transfer", select "Disabled both upload and download".
+
+Click "OK".</fixtext><fix id="F-91426r1288281_fix" /><check system="C-91521r1288280_chk"><check-content-ref href="Omnissa_Horizon_Agent_STIG.xml" name="M" /><check-content>Verify the "vdm_agent*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon settings to the VDI desktops or RDS hosts.
+
+Navigate to Computer Configuration &gt;&gt; Policies &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Agent Configuration &gt;&gt; Clipboard Redirection.
+
+Double-click the "Configure file transfer" setting.
+
+If "Configure file transfer" is not set to "Enabled", this is a finding.
+
+In the drop-down menu under "Configure file transfer", if "Disabled both upload and download" is not selected, this is a finding.</check-content></check></Rule></Group><Group id="V-286840"><title>SRG-APP-000516</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286840r1288285_rule" weight="10.0" severity="medium"><version>HZNV-AG-001315</version><title>The Horizon Agent must not allow drag and drop.</title><description>&lt;VulnDiscussion&gt;Data loss prevention is a primary concern for the DoW. Positive control of data must be maintained at all times, and data must only be allowed to flow over channels that are provided for that explicit purpose and are monitored appropriately.
+
+By default, the Horizon Agent will allow drag and drop actions from the client to the VDI desktop. This must be configured to be disabled in both directions.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Agent</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Agent</dc:subject><dc:identifier>5770</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91427r1288284_fix">Verify the "vdm_agent*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon settings to the VDI desktops or RDS hosts.
+
+Navigate to Computer Configuration &gt;&gt; Policies &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Agent Configuration &gt;&gt; Drag and Drop.
+
+Double-click the "Configure drag and drop direction" setting.
+
+Verify "Configure drag and drop direction" is set to "Enabled".
+
+In the drop-down menu under "Configure drag and drop", select "Disabled in both directions".
+
+Click "OK".</fixtext><fix id="F-91427r1288284_fix" /><check system="C-91522r1288283_chk"><check-content-ref href="Omnissa_Horizon_Agent_STIG.xml" name="M" /><check-content>Verify the "vdm_agent*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon settings to the VDI desktops or RDS hosts.
+
+Navigate to Computer Configuration &gt;&gt; Policies &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Agent Configuration &gt;&gt; Drag and Drop.
+
+Double-click the "Configure drag and drop direction" setting.
+
+If "Configure drag and drop direction" is not set to "Enabled", this is a finding.
+
+In the drop-down menu under "Configure drag and drop", if "Disabled in both directions" is not selected, this is a finding.</check-content></check></Rule></Group><Group id="V-286841"><title>SRG-APP-000516</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286841r1288288_rule" weight="10.0" severity="medium"><version>HZNV-AG-001330</version><title>The Horizon Agent must not redirect client printers.</title><description>&lt;VulnDiscussion&gt;Data loss prevention is a primary concern for the DoW. Positive control of data must be maintained at all times, and data must only be allowed to flow over channels that are provided for that explicit purpose and are monitored appropriately.
+
+By default, the Horizon Client, Agent, and guest operating systems will coordinate to allow printers local to the client to be redirected over the Client connection and made available in the virtual desktop.
+
+This configuration must be modified to disallow printer redirection to protect sensitive DoW data from being maliciously, accidentally, or casually printed from the controlled environment.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Agent</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Agent</dc:subject><dc:identifier>5770</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91428r1288287_fix">Verify the "vdm_agent*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon settings to the VDI desktops or RDS hosts.
+
+Navigate to Computer Configuration &gt;&gt; Policies &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Agent Configuration &gt;&gt; Omnissa Integrated Printing.
+
+Double-click the "Do not redirect client printer(s)" setting.
+
+Verify "Do not redirect client printer(s)" is set to "Enabled".
+
+Click "OK".</fixtext><fix id="F-91428r1288287_fix" /><check system="C-91523r1288286_chk"><check-content-ref href="Omnissa_Horizon_Agent_STIG.xml" name="M" /><check-content>Verify the "vdm_agent*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon settings to the VDI desktops or RDS hosts.
+
+Navigate to Computer Configuration &gt;&gt; Policies &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Agent Configuration &gt;&gt; Omnissa Integrated Printing.
+
+If "Do not redirect client printer(s)" is set to "Not Configured" or "Disabled", this is a finding.</check-content></check></Rule></Group><Group id="V-286842"><title>SRG-APP-000516</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286842r1288291_rule" weight="10.0" severity="medium"><version>HZNV-AG-001335</version><title>The Horizon Agent must block VDI desktop-to-client clipboard actions.</title><description>&lt;VulnDiscussion&gt;Data loss prevention is a primary concern for the DoW. Positive control of data must be maintained at all times, and data must only be allowed to flow over channels that are provided for that explicit purpose and are monitored appropriately.
+
+By default, the Horizon Agent will block clipboard "copy/paste" actions from the VDI desktop to the client but will allow those actions from the client to the VDI desktop. This configuration must be validated and maintained over time.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Agent</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Agent</dc:subject><dc:identifier>5770</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91429r1288290_fix">Verify the "vdm_agent*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon settings to the VDI desktops or RDS hosts.
+
+Navigate to Computer Configuration &gt;&gt; Policies &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Agent Configuration &gt;&gt; Clipboard Redirection.
+
+Double-click the "Configure clipboard redirection" setting.
+
+Option 1: Allow copy/paste from the client to the virtual desktop, but not the reverse. This is the default behavior.
+
+Verify "Configure clipboard redirection" is set to "Disabled".
+
+Click "OK".
+
+Option 2: Disallow all clipboard sharing between the client and the virtual desktop.
+
+Verify "Configure clipboard redirection" is set to "Enabled".
+
+From the drop-down menu, select "Disabled in both directions".
+
+Click "OK".</fixtext><fix id="F-91429r1288290_fix" /><check system="C-91524r1288289_chk"><check-content-ref href="Omnissa_Horizon_Agent_STIG.xml" name="M" /><check-content>Verify the "vdm_agent*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon settings to the VDI desktops or RDS hosts.
+
+Navigate to Computer Configuration &gt;&gt; Policies &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Agent Configuration &gt;&gt; Clipboard Redirection.
+
+Double-click the "Configure clipboard redirection" setting.
+
+If "Configure clipboard redirection" is set to either "Not Configured" or "Disabled", this is not a finding.
+
+In the drop-down menu under "Configure clipboard redirection", if either "Enabled server to client only" or "Enabled in both directions" is selected, this is a finding.</check-content></check></Rule></Group><Group id="V-286843"><title>SRG-APP-000516</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286843r1288294_rule" weight="10.0" severity="medium"><version>HZNV-AG-001340</version><title>The Horizon Agent must only run allowed scripts on user connect.</title><description>&lt;VulnDiscussion&gt;The Horizon Agent has the capability to run scripts when a user connects, disconnects, or reconnects. While this can be useful in setting up a user environment, in certain circumstances the running of such scripts should be delegated to native windows capabilities where possible. These settings are powerful and can serve as a potential space for a privileged attacker to persist.
+
+By default, this setting is unconfigured. Should the site require this setting, ensure it is audited and its configuration valid at all times.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Agent</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Agent</dc:subject><dc:identifier>5770</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91430r1288293_fix">Verify the "vdm_agent*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon settings to the VDI desktops or RDS hosts.
+
+Navigate to Computer Configuration &gt;&gt; Policies &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Agent Configuration &gt;&gt; Agent Configuration.
+
+Double-click the "CommandsToRunOnConnect" setting.
+
+Option 1:
+
+Verify "CommandsToRunOnConnect" is set to "Disabled". 
+
+Click "OK".
+
+Option 2:
+
+Verify "CommandsToRunOnConnect" is set to "Enabled".
+
+Click the "Show..." button next to "Commands". Highlight each unapproved command and press the "Delete" key.
+
+Click "OK".
+
+Click "OK".</fixtext><fix id="F-91430r1288293_fix" /><check system="C-91525r1288292_chk"><check-content-ref href="Omnissa_Horizon_Agent_STIG.xml" name="M" /><check-content>Verify the "vdm_agent*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon settings to the VDI desktops or RDS hosts.
+
+Navigate to Computer Configuration &gt;&gt; Policies &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Agent Configuration &gt;&gt; Agent Configuration.
+
+Double-click the "CommandsToRunOnConnect" setting.
+
+If "CommandsToRunOnConnect" is set to either "Not Configured" or "Disabled", this is not a finding.
+
+Click the "Show..." button next to "Commands". If there are any commands listed that are not required, expected, and approved, this is a finding.</check-content></check></Rule></Group><Group id="V-286844"><title>SRG-APP-000516</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286844r1288297_rule" weight="10.0" severity="medium"><version>HZNV-AG-001740</version><title>The Horizon Agent must disable TrueSSO.</title><description>&lt;VulnDiscussion&gt;The Horizon Agent has the capability to run scripts when a user connects, disconnects, or reconnects. While this can be useful in setting up a user environment, in certain circumstances the running of such scripts should be delegated to native windows capabilities where possible. These settings are powerful and can serve as a potential space for a privileged attacker to persist.
+
+By default, this setting is unconfigured. Should the site require this setting, ensure it is audited and its configuration valid at all times.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Agent</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Agent</dc:subject><dc:identifier>5770</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91431r1288296_fix">Verify the "vdm_agent*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon settings to the VDI desktops or RDS hosts.
+
+Navigate to Computer Configuration &gt;&gt; Policies &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Agent Configuration &gt;&gt; Agent Configuration &gt;&gt; TrueSSO Configuration.
+
+Double-click the "Disable TrueSSO" setting.
+
+Verify "Disable TrueSSO" is set to "Enabled".
+
+Click "OK".</fixtext><fix id="F-91431r1288296_fix" /><check system="C-91526r1288295_chk"><check-content-ref href="Omnissa_Horizon_Agent_STIG.xml" name="M" /><check-content>Verify the "vdm_agent*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon settings to the VDI desktops or RDS hosts.
+
+Navigate to Computer Configuration &gt;&gt; Policies &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Agent Configuration &gt;&gt; Agent Configuration &gt;&gt; TrueSSO Configuration.
+
+Double-click the "Disable TrueSSO" setting.
+
+If "Disable TrueSSO" is set to either "Not Configured" or "Disabled", this is a finding.</check-content></check></Rule></Group><Group id="V-286845"><title>SRG-APP-000605</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286845r1288300_rule" weight="10.0" severity="medium"><version>HZNV-AG-001770</version><title>The Horizon Agent must validate the entire issuance chain of certificates.</title><description>&lt;VulnDiscussion&gt;The Horizon Agent validates certificate issuance chains up to, but not including the root certificate authority (CA) by default. This behavior must be changed to validate the entire chain, including root.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Agent</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Agent</dc:subject><dc:identifier>5770</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000185</ident><fixtext fixref="F-91432r1288299_fix">Verify the "hzn_common.admx" template has been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon settings to the VDI desktops or RDS hosts.
+
+Navigate to Computer Configuration &gt;&gt; Policies &gt;&gt; Administrative Templates &gt;&gt; Horizon Common Configuration &gt;&gt; Security Configuration.
+
+Double-click the "Type of certificate revocation check" setting.
+
+Verify "Type of certificate revocation check" is set to "Enabled".
+
+In the drop-down menu below "Type of certificate revocation check", select "WholeChain".
+
+Click "OK".</fixtext><fix id="F-91432r1288299_fix" /><check system="C-91527r1288298_chk"><check-content-ref href="Omnissa_Horizon_Agent_STIG.xml" name="M" /><check-content>Verify the "hzn_common.admx" template has been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon settings to the VDI desktops or RDS hosts.
+
+Navigate to Computer Configuration &gt;&gt; Policies &gt;&gt; Administrative Templates &gt;&gt; Horizon Common Configuration &gt;&gt; Security Configuration.
+
+Double-click the "Type of certificate revocation check" setting.
+
+If "Type of certificate revocation check" is not set to "Enabled", this is a finding.
+
+In the drop-down menu below "Type of certificate revocation check", if "WholeChain" is not selected, this is a finding.</check-content></check></Rule></Group><Group id="V-286846"><title>SRG-APP-001035</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286846r1294231_rule" weight="10.0" severity="high"><version>HZNV-AG-001795</version><title>The Horizon Agent must be a version supported by Omnissa.</title><description>&lt;VulnDiscussion&gt;Unsupported software and systems should not be used because fixes to newly identified bugs will not be implemented by the vendor. The lack of support can result in potential vulnerabilities.
+
+Software and systems at unsupported servicing levels or releases will not receive security updates for new vulnerabilities, which leaves them subject to exploitation.
+
+When maintenance updates and patches are no longer available, software is no longer considered supported and should be upgraded or decommissioned.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Agent</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Agent</dc:subject><dc:identifier>5770</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-003376</ident><fixtext fixref="F-91433r1294230_fix">On the template virtual machine, remove the outdated agent and install the latest version supported by the Connection Server.</fixtext><fix id="F-91433r1294230_fix" /><check system="C-91528r1294229_chk"><check-content-ref href="Omnissa_Horizon_Agent_STIG.xml" name="M" /><check-content>On the template virtual machine or on a resultant cloned machine where the Horizon Agent is installed, launch the Registry Editor.
+
+Navigate the registry tree to "HKLM\Software\Omnissa\Horizon" and locate the "ProductVersion" key.
+
+If the value of "ProductVersion" is not a supported version, this is a finding.</check-content></check></Rule></Group><Group id="V-286847"><title>SRG-APP-000516</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286847r1288306_rule" weight="10.0" severity="medium"><version>HZNV-AG-001710</version><title>The Horizon Agent must only run allowed scripts on user disconnect.</title><description>&lt;VulnDiscussion&gt;The Horizon Agent has the capability to run scripts when a user connects, disconnects, or reconnects. While this can be useful in setting up a user environment, in certain circumstances the running of such scripts should be delegated to native windows capabilities where possible. These settings are powerful and can serve as a potential space for a privileged attacker to persist. 
+
+By default, this setting is unconfigured. Should the site require this setting, ensure it is audited and its configuration valid at all times.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Agent</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Agent</dc:subject><dc:identifier>5770</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91434r1288305_fix">Verify the "vdm_agent*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon settings to the VDI desktops or RDS hosts.
+
+Navigate to Computer Configuration &gt;&gt; Policies &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Agent Configuration &gt;&gt; Agent Configuration.
+
+Double-click the "CommandsToRunOnDisconnect" setting.
+
+Option 1:
+
+Verify "CommandsToRunOnDisconnect" is set to "Disabled". 
+
+Click "OK".
+
+Option 2:
+
+Verify "CommandsToRunOnDisconnect" is set to "Enabled".
+
+Click the "Show..." button next to "Commands". Highlight each unapproved command and press the "Delete" key.
+
+Click "OK".
+
+Click "OK".</fixtext><fix id="F-91434r1288305_fix" /><check system="C-91529r1288304_chk"><check-content-ref href="Omnissa_Horizon_Agent_STIG.xml" name="M" /><check-content>Verify the "vdm_agent*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon settings to the VDI desktops or RDS hosts.
+
+Navigate to Computer Configuration &gt;&gt; Policies &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Agent Configuration &gt;&gt; Agent Configuration.
+
+Double-click the "CommandsToRunOnDisconnect" setting.
+
+If "CommandsToRunOnDisconnect" is set to either "Not Configured" or "Disabled", this is not a finding.
+
+Click the "Show..." button next to "Commands". If there are any commands listed that are not required, expected, and approved, this is a finding.</check-content></check></Rule></Group><Group id="V-286848"><title>SRG-APP-000516</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-286848r1288309_rule" weight="10.0" severity="medium"><version>HZNV-AG-001735</version><title>The Horizon Agent must only run allowed scripts on user reconnect.</title><description>&lt;VulnDiscussion&gt;The Horizon Agent has the capability to run scripts when a user connects, disconnects, or reconnects. While this can be useful in setting up a user environment, in certain circumstances the running of such scripts should be delegated to native windows capabilities where possible. These settings are powerful and can serve as a potential space for a privileged attacker to persist.
+
+By default, this setting is unconfigured. Should the site require this setting, ensure it is audited and its configuration valid at all times.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Omnissa Horizon Agent</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Omnissa Horizon Agent</dc:subject><dc:identifier>5770</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-91435r1288308_fix">Verify the "vdm_agent*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon settings to the VDI desktops or RDS hosts.
+
+Navigate to Computer Configuration &gt;&gt; Policies &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Agent Configuration &gt;&gt; Agent Configuration.
+
+Double-click the "CommandsToRunOnReconnect" setting.
+
+Option 1:
+
+Verify "CommandsToRunOnReconnect" is set to "Disabled". 
+
+Click "OK".
+
+Option 2:
+
+Verify "CommandsToRunOnReconnect" is set to "Enabled".
+
+Click the "Show..." button next to "Commands". Highlight each unapproved command and press the "Delete" key.
+
+Click "OK".
+
+Click "OK".</fixtext><fix id="F-91435r1288308_fix" /><check system="C-91530r1288307_chk"><check-content-ref href="Omnissa_Horizon_Agent_STIG.xml" name="M" /><check-content>Verify the "vdm_agent*.admx" templates have been added to the Active Directory Domain.
+
+Open the "Group Policy Management" MMC snap-in, then open the applicable GPO that is applying the Horizon settings to the VDI desktops or RDS hosts.
+
+Navigate to Computer Configuration &gt;&gt; Policies &gt;&gt; Administrative Templates &gt;&gt; Omnissa Horizon Agent Configuration &gt;&gt; Agent Configuration.
+
+Double-click the "CommandsToRunOnReconnect" setting.
+
+If "CommandsToRunOnReconnect" is set to either "Not Configured" or "Disabled", this is not a finding.
+
+Click the "Show..." button next to "Commands". If there are any commands listed that are not required, expected, and approved, this is a finding.</check-content></check></Rule></Group></Benchmark>
