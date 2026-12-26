@@ -16,7 +16,8 @@ for making checklists.
 * /swagger/ gives you the API structure.
 
 ## Making your local Docker image
-docker build --rm -t openrmf-api-template:0.13 .
+make docker
+make dockerhub
 
 ## creating the user
 * ~/mongodb/bin/mongo 'mongodb://root:myp2ssw0rd@localhost'

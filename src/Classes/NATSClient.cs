@@ -4,7 +4,8 @@
 using System;
 using System.Collections.Generic;
 using System.Text;
-using NATS.Client;
+using NATS.Net;
+using NATS.Client.Core;
 using openrmf_templates_api.Models;
 using Newtonsoft.Json;
 using System.Linq;
@@ -12,7 +13,60 @@ using System.Linq;
 namespace openrmf_templates_api.Classes
 {
     public static class NATSClient
-    {        
+    {
+
+        #region NATS Setup
+        // add the options for the server, reconnecting, and the handler events
+        public static NatsOpts GetNATSOptions()
+        {
+            var opts = new NatsOpts
+            {
+                Url = Environment.GetEnvironmentVariable("NATSSERVERURL"),
+                // Keep trying to reconnect forever
+                MaxReconnectRetry = -1,
+                // Wait 2 seconds between reconnect attempts
+                ReconnectWaitMax = TimeSpan.FromSeconds(2),
+                Name = "openrmf-api-template"
+            };
+
+            return opts;
+        }
+
+        public static NatsClient GetNATSClient() {
+            NatsClient natsClient = new NatsClient(GetNATSOptions());
+            var connection = natsClient.Connection;
+            var hasConnected = 0;
+
+            connection.ServerError += async (sender, args) =>
+            {
+                Console.WriteLine($"NATS server error: {args.Error}");
+                await Task.CompletedTask;
+            };
+
+            connection.ConnectionOpened += async (sender, args) =>
+            {
+                var eventName = Interlocked.Exchange(ref hasConnected, 1) == 0
+                    ? "Connection opened"
+                    : "Connection reconnected";
+                Console.WriteLine($"NATS {eventName}: {args}");
+                await Task.CompletedTask;
+            };
+
+            connection.ConnectionDisconnected += async (sender, args) =>
+            {
+                Console.WriteLine($"NATS connection disconnected: {args}");
+                await Task.CompletedTask;
+            };
+
+            connection.ReconnectFailed += async (sender, args) =>
+            {
+                Console.WriteLine($"NATS reconnect attempt failed: {args}");
+                await Task.CompletedTask;
+            };
+            return natsClient;
+        }
+        #endregion
+
         /// <summary>
         /// Return a single checklist based on the unique ID.
         /// </summary>
@@ -29,7 +83,7 @@ namespace openrmf_templates_api.Classes
             Options opts = ConnectionFactory.GetDefaultOptions();
             opts.MaxReconnect = -1;
             opts.ReconnectWait = 1000;
-            opts.Name = "openrmf-api-compliance";
+            opts.Name = "openrmf-api-template";
             opts.Url = Environment.GetEnvironmentVariable("NATSSERVERURL");
             opts.AsyncErrorEventHandler += (sender, events) =>
             {
