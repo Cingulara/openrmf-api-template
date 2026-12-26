@@ -1,6 +1,6 @@
 using System;
 using MongoDB.Bson;
-using NATS.Client;
+using NATS.Client.Core;
 using openrmf_templates_api.Models;
 using Xunit;
 
@@ -172,7 +172,7 @@ public class ModelContractTests
     public void NATSServer_AllowsConnectionAssignment()
     {
         var server = new NATSServer();
-        var connection = new Moq.Mock<IConnection>();
+        var connection = new Moq.Mock<INatsClient>();
 
         server.connection = connection.Object;
 
