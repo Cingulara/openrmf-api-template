@@ -422,6 +422,7 @@ namespace openrmf_templates_api.Classes
                 .Replace("<HOST_IP />","<HOST_IP></HOST_IP>")
                 .Replace("<HOST_MAC />","<HOST_MAC></HOST_MAC>")
                 .Replace("<HOST_FQDN />","<HOST_FQDN></HOST_FQDN>")
+                .Replace("<TARGET_COMMENT />","<TARGET_COMMENT></TARGET_COMMENT>")
                 .Replace("<TECH_AREA />","<TECH_AREA></TECH_AREA>")
                 .Replace("<WEB_DB_SITE />","<WEB_DB_SITE></WEB_DB_SITE>")
                 .Replace("<WEB_DB_INSTANCE />","<WEB_DB_INSTANCE></WEB_DB_INSTANCE>");

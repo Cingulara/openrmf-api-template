@@ -82,6 +82,9 @@ namespace openrmf_templates_api.Classes
                     case "HOST_FQDN":
                         asset.HOST_FQDN = child.InnerText;
                         break;
+                    case "TARGET_COMMENT":
+                        asset.TARGET_COMMENT = child.InnerText;
+                        break;
                     case "TECH_AREA":
                         asset.TECH_AREA = child.InnerText;
                         break;
