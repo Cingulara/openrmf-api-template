@@ -1,0 +1,699 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type='text/xsl' href='STIG_unclass.xsl'?><Benchmark xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:cpe="http://cpe.mitre.org/language/2.0" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xsi:schemaLocation="http://checklists.nist.gov/xccdf/1.1 http://nvd.nist.gov/schema/xccdf-1.1.4.xsd http://cpe.mitre.org/dictionary/2.0 http://cpe.mitre.org/files/cpe-dictionary_2.1.xsd" id="Cisco_IOS_XE_v17x_NDM_STIG" xml:lang="en" xmlns="http://checklists.nist.gov/xccdf/1.1"><status date="2026-12-16">draft</status><title>Cisco IOS XE v17.x Network Device Management Security Technical Implementation Guide</title><description>This Security Technical Implementation Guide is published as a tool to improve the security of Department of War (DoW) information systems. The requirements are derived from the National Institute of Standards and Technology (NIST) 800-53 and related documents. Comments or proposed revisions to this document should be sent via email to the following address: disa.stig_spt@mail.mil.</description><notice id="terms-of-use" xml:lang="en"></notice><front-matter xml:lang="en"></front-matter><rear-matter xml:lang="en"></rear-matter><reference href="https://cyber.mil"><dc:publisher>DISA</dc:publisher><dc:source>STIG.DOD.MIL</dc:source></reference><plain-text id="release-info">Release: 0.1 Benchmark Date: 16 Dec 2026</plain-text><plain-text id="generator">3.5.2</plain-text><plain-text id="conventionsVersion">1.10.0</plain-text><version>1</version><Profile id="MAC-1_Classified"><title>I - Mission Critical Classified</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-293228" selected="true" /><select idref="V-293229" selected="true" /><select idref="V-293230" selected="true" /><select idref="V-293231" selected="true" /><select idref="V-293232" selected="true" /><select idref="V-293233" selected="true" /><select idref="V-293234" selected="true" /><select idref="V-293235" selected="true" /><select idref="V-293236" selected="true" /><select idref="V-293237" selected="true" /><select idref="V-293238" selected="true" /><select idref="V-293239" selected="true" /><select idref="V-293240" selected="true" /><select idref="V-293241" selected="true" /><select idref="V-293242" selected="true" /><select idref="V-293243" selected="true" /><select idref="V-293244" selected="true" /><select idref="V-293245" selected="true" /><select idref="V-293246" selected="true" /><select idref="V-293247" selected="true" /><select idref="V-293248" selected="true" /><select idref="V-293249" selected="true" /><select idref="V-293250" selected="true" /><select idref="V-293251" selected="true" /><select idref="V-293252" selected="true" /><select idref="V-293253" selected="true" /><select idref="V-293254" selected="true" /><select idref="V-293255" selected="true" /><select idref="V-293256" selected="true" /><select idref="V-293257" selected="true" /><select idref="V-293258" selected="true" /><select idref="V-293259" selected="true" /><select idref="V-293260" selected="true" /></Profile><Profile id="MAC-1_Public"><title>I - Mission Critical Public</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-293228" selected="true" /><select idref="V-293229" selected="true" /><select idref="V-293230" selected="true" /><select idref="V-293231" selected="true" /><select idref="V-293232" selected="true" /><select idref="V-293233" selected="true" /><select idref="V-293234" selected="true" /><select idref="V-293235" selected="true" /><select idref="V-293236" selected="true" /><select idref="V-293237" selected="true" /><select idref="V-293238" selected="true" /><select idref="V-293239" selected="true" /><select idref="V-293240" selected="true" /><select idref="V-293241" selected="true" /><select idref="V-293242" selected="true" /><select idref="V-293243" selected="true" /><select idref="V-293244" selected="true" /><select idref="V-293245" selected="true" /><select idref="V-293246" selected="true" /><select idref="V-293247" selected="true" /><select idref="V-293248" selected="true" /><select idref="V-293249" selected="true" /><select idref="V-293250" selected="true" /><select idref="V-293251" selected="true" /><select idref="V-293252" selected="true" /><select idref="V-293253" selected="true" /><select idref="V-293254" selected="true" /><select idref="V-293255" selected="true" /><select idref="V-293256" selected="true" /><select idref="V-293257" selected="true" /><select idref="V-293258" selected="true" /><select idref="V-293259" selected="true" /><select idref="V-293260" selected="true" /></Profile><Profile id="MAC-1_Sensitive"><title>I - Mission Critical Sensitive</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-293228" selected="true" /><select idref="V-293229" selected="true" /><select idref="V-293230" selected="true" /><select idref="V-293231" selected="true" /><select idref="V-293232" selected="true" /><select idref="V-293233" selected="true" /><select idref="V-293234" selected="true" /><select idref="V-293235" selected="true" /><select idref="V-293236" selected="true" /><select idref="V-293237" selected="true" /><select idref="V-293238" selected="true" /><select idref="V-293239" selected="true" /><select idref="V-293240" selected="true" /><select idref="V-293241" selected="true" /><select idref="V-293242" selected="true" /><select idref="V-293243" selected="true" /><select idref="V-293244" selected="true" /><select idref="V-293245" selected="true" /><select idref="V-293246" selected="true" /><select idref="V-293247" selected="true" /><select idref="V-293248" selected="true" /><select idref="V-293249" selected="true" /><select idref="V-293250" selected="true" /><select idref="V-293251" selected="true" /><select idref="V-293252" selected="true" /><select idref="V-293253" selected="true" /><select idref="V-293254" selected="true" /><select idref="V-293255" selected="true" /><select idref="V-293256" selected="true" /><select idref="V-293257" selected="true" /><select idref="V-293258" selected="true" /><select idref="V-293259" selected="true" /><select idref="V-293260" selected="true" /></Profile><Profile id="MAC-2_Classified"><title>II - Mission Support Classified</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-293228" selected="true" /><select idref="V-293229" selected="true" /><select idref="V-293230" selected="true" /><select idref="V-293231" selected="true" /><select idref="V-293232" selected="true" /><select idref="V-293233" selected="true" /><select idref="V-293234" selected="true" /><select idref="V-293235" selected="true" /><select idref="V-293236" selected="true" /><select idref="V-293237" selected="true" /><select idref="V-293238" selected="true" /><select idref="V-293239" selected="true" /><select idref="V-293240" selected="true" /><select idref="V-293241" selected="true" /><select idref="V-293242" selected="true" /><select idref="V-293243" selected="true" /><select idref="V-293244" selected="true" /><select idref="V-293245" selected="true" /><select idref="V-293246" selected="true" /><select idref="V-293247" selected="true" /><select idref="V-293248" selected="true" /><select idref="V-293249" selected="true" /><select idref="V-293250" selected="true" /><select idref="V-293251" selected="true" /><select idref="V-293252" selected="true" /><select idref="V-293253" selected="true" /><select idref="V-293254" selected="true" /><select idref="V-293255" selected="true" /><select idref="V-293256" selected="true" /><select idref="V-293257" selected="true" /><select idref="V-293258" selected="true" /><select idref="V-293259" selected="true" /><select idref="V-293260" selected="true" /></Profile><Profile id="MAC-2_Public"><title>II - Mission Support Public</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-293228" selected="true" /><select idref="V-293229" selected="true" /><select idref="V-293230" selected="true" /><select idref="V-293231" selected="true" /><select idref="V-293232" selected="true" /><select idref="V-293233" selected="true" /><select idref="V-293234" selected="true" /><select idref="V-293235" selected="true" /><select idref="V-293236" selected="true" /><select idref="V-293237" selected="true" /><select idref="V-293238" selected="true" /><select idref="V-293239" selected="true" /><select idref="V-293240" selected="true" /><select idref="V-293241" selected="true" /><select idref="V-293242" selected="true" /><select idref="V-293243" selected="true" /><select idref="V-293244" selected="true" /><select idref="V-293245" selected="true" /><select idref="V-293246" selected="true" /><select idref="V-293247" selected="true" /><select idref="V-293248" selected="true" /><select idref="V-293249" selected="true" /><select idref="V-293250" selected="true" /><select idref="V-293251" selected="true" /><select idref="V-293252" selected="true" /><select idref="V-293253" selected="true" /><select idref="V-293254" selected="true" /><select idref="V-293255" selected="true" /><select idref="V-293256" selected="true" /><select idref="V-293257" selected="true" /><select idref="V-293258" selected="true" /><select idref="V-293259" selected="true" /><select idref="V-293260" selected="true" /></Profile><Profile id="MAC-2_Sensitive"><title>II - Mission Support Sensitive</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-293228" selected="true" /><select idref="V-293229" selected="true" /><select idref="V-293230" selected="true" /><select idref="V-293231" selected="true" /><select idref="V-293232" selected="true" /><select idref="V-293233" selected="true" /><select idref="V-293234" selected="true" /><select idref="V-293235" selected="true" /><select idref="V-293236" selected="true" /><select idref="V-293237" selected="true" /><select idref="V-293238" selected="true" /><select idref="V-293239" selected="true" /><select idref="V-293240" selected="true" /><select idref="V-293241" selected="true" /><select idref="V-293242" selected="true" /><select idref="V-293243" selected="true" /><select idref="V-293244" selected="true" /><select idref="V-293245" selected="true" /><select idref="V-293246" selected="true" /><select idref="V-293247" selected="true" /><select idref="V-293248" selected="true" /><select idref="V-293249" selected="true" /><select idref="V-293250" selected="true" /><select idref="V-293251" selected="true" /><select idref="V-293252" selected="true" /><select idref="V-293253" selected="true" /><select idref="V-293254" selected="true" /><select idref="V-293255" selected="true" /><select idref="V-293256" selected="true" /><select idref="V-293257" selected="true" /><select idref="V-293258" selected="true" /><select idref="V-293259" selected="true" /><select idref="V-293260" selected="true" /></Profile><Profile id="MAC-3_Classified"><title>III - Administrative Classified</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-293228" selected="true" /><select idref="V-293229" selected="true" /><select idref="V-293230" selected="true" /><select idref="V-293231" selected="true" /><select idref="V-293232" selected="true" /><select idref="V-293233" selected="true" /><select idref="V-293234" selected="true" /><select idref="V-293235" selected="true" /><select idref="V-293236" selected="true" /><select idref="V-293237" selected="true" /><select idref="V-293238" selected="true" /><select idref="V-293239" selected="true" /><select idref="V-293240" selected="true" /><select idref="V-293241" selected="true" /><select idref="V-293242" selected="true" /><select idref="V-293243" selected="true" /><select idref="V-293244" selected="true" /><select idref="V-293245" selected="true" /><select idref="V-293246" selected="true" /><select idref="V-293247" selected="true" /><select idref="V-293248" selected="true" /><select idref="V-293249" selected="true" /><select idref="V-293250" selected="true" /><select idref="V-293251" selected="true" /><select idref="V-293252" selected="true" /><select idref="V-293253" selected="true" /><select idref="V-293254" selected="true" /><select idref="V-293255" selected="true" /><select idref="V-293256" selected="true" /><select idref="V-293257" selected="true" /><select idref="V-293258" selected="true" /><select idref="V-293259" selected="true" /><select idref="V-293260" selected="true" /></Profile><Profile id="MAC-3_Public"><title>III - Administrative Public</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-293228" selected="true" /><select idref="V-293229" selected="true" /><select idref="V-293230" selected="true" /><select idref="V-293231" selected="true" /><select idref="V-293232" selected="true" /><select idref="V-293233" selected="true" /><select idref="V-293234" selected="true" /><select idref="V-293235" selected="true" /><select idref="V-293236" selected="true" /><select idref="V-293237" selected="true" /><select idref="V-293238" selected="true" /><select idref="V-293239" selected="true" /><select idref="V-293240" selected="true" /><select idref="V-293241" selected="true" /><select idref="V-293242" selected="true" /><select idref="V-293243" selected="true" /><select idref="V-293244" selected="true" /><select idref="V-293245" selected="true" /><select idref="V-293246" selected="true" /><select idref="V-293247" selected="true" /><select idref="V-293248" selected="true" /><select idref="V-293249" selected="true" /><select idref="V-293250" selected="true" /><select idref="V-293251" selected="true" /><select idref="V-293252" selected="true" /><select idref="V-293253" selected="true" /><select idref="V-293254" selected="true" /><select idref="V-293255" selected="true" /><select idref="V-293256" selected="true" /><select idref="V-293257" selected="true" /><select idref="V-293258" selected="true" /><select idref="V-293259" selected="true" /><select idref="V-293260" selected="true" /></Profile><Profile id="MAC-3_Sensitive"><title>III - Administrative Sensitive</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-293228" selected="true" /><select idref="V-293229" selected="true" /><select idref="V-293230" selected="true" /><select idref="V-293231" selected="true" /><select idref="V-293232" selected="true" /><select idref="V-293233" selected="true" /><select idref="V-293234" selected="true" /><select idref="V-293235" selected="true" /><select idref="V-293236" selected="true" /><select idref="V-293237" selected="true" /><select idref="V-293238" selected="true" /><select idref="V-293239" selected="true" /><select idref="V-293240" selected="true" /><select idref="V-293241" selected="true" /><select idref="V-293242" selected="true" /><select idref="V-293243" selected="true" /><select idref="V-293244" selected="true" /><select idref="V-293245" selected="true" /><select idref="V-293246" selected="true" /><select idref="V-293247" selected="true" /><select idref="V-293248" selected="true" /><select idref="V-293249" selected="true" /><select idref="V-293250" selected="true" /><select idref="V-293251" selected="true" /><select idref="V-293252" selected="true" /><select idref="V-293253" selected="true" /><select idref="V-293254" selected="true" /><select idref="V-293255" selected="true" /><select idref="V-293256" selected="true" /><select idref="V-293257" selected="true" /><select idref="V-293258" selected="true" /><select idref="V-293259" selected="true" /><select idref="V-293260" selected="true" /></Profile><Group id="V-293228"><title>SRG-APP-000001-NDM-000200</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293228r1330230_rule" weight="10.0" severity="medium"><version>IOXE-ND-000010</version><title>Cisco IOS-XE must be configured to limit the number of concurrent management sessions to not exceed three.</title><description>&lt;VulnDiscussion&gt;Device management includes the ability to control the number of administrators and management sessions that manage a device. Limiting the number of allowed administrators and sessions per administrator based on account type, role, or access type is helpful in limiting risks related to denial-of-service (DoS) attacks.
+
+This requirement addresses concurrent sessions for administrative accounts and does not address concurrent sessions by a single administrator via multiple administrative accounts. The maximum number of concurrent sessions should be defined based upon mission needs and the operational environment for each system. At a minimum, limits must be set for SSH, HTTPS, account of last resort, and root account sessions.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x NDM</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x NDM</dc:subject><dc:identifier>5804</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000054</ident><fixtext fixref="F-97978r1330229_fix">Configure the device to limit the number of concurrent management sessions to not exceed "3" as shown in the example below:
+
+(config)#ip http max-connections 3 
+(config)#line vty 0 2 
+(config-line)#transport input ssh
+(config-line)#exit
+(config)#line vty 3 15 
+(config-line)# transport input none  
+(config-line)#end
+
+To configure session limiting, use the example below:
+
+(config)#line vty 0 15
+(config-line)#session-limit 2
+(config-line)#transport input ssh</fixtext><fix id="F-97978r1330229_fix" /><check system="C-98073r1330228_chk"><check-content-ref href="Cisco_IOS_XE_v17x_NDM_STIG.xml" name="M" /><check-content>Verify concurrent management sessions are limited to "3" or less as shown in the example below:
+
+ip http secure-server 
+ip http max-connections 3 
+… 
+
+For platforms that support the session-limit command:
+
+line vty 0 15
+session-limit 2
+transport input ssh
+
+For those platforms that do not support the session-limit command, the sessions can also be limited by reducing the number of active vty lines as shown in the example below:
+
+line vty 0 2
+transport input ssh
+line vty 3 15
+transport input none 
+
+If Cisco IOS XE is not configured to limit the number of concurrent management sessions, this is a finding.</check-content></check></Rule></Group><Group id="V-293229"><title>SRG-APP-000038-NDM-000213</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293229r1329797_rule" weight="10.0" severity="medium"><version>IOXE-ND-000070</version><title>Cisco IOS-XE must be configured to enforce approved authorizations for controlling the flow of management information within the device based on control policies.</title><description>&lt;VulnDiscussion&gt;A mechanism to detect and prevent unauthorized communication flow must be configured or provided as part of the system design. If management information flow is not enforced based on approved authorizations, the network device may become compromised. Information flow control regulates where management information is allowed to travel within a network device. The flow of all management information must be monitored and controlled so it does not introduce any unacceptable risk to the network device or data. 
+
+Application-specific examples of enforcement occur in systems that employ rule sets or establish configuration settings that restrict information system services or message-filtering capability based on message content (e.g., implementing key word searches or using document characteristics).
+
+Applications providing information flow control must be able to enforce approved authorizations for controlling the flow of management information within the system in accordance with applicable policy.
+
+This requirement also applies to Zero Trust initiatives.
+
+Satisfies: SRG-APP-000038-NDM-000213, SRG-APP-000435-NDM-000315, SRG-APP-000880-NDM-000290&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x NDM</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x NDM</dc:subject><dc:identifier>5804</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-001368</ident><ident system="http://cyber.mil/cci">CCI-002385</ident><ident system="http://cyber.mil/cci">CCI-004192</ident><fixtext fixref="F-97979r1329796_fix">Configure Cisco IOS XE to restrict management access to specific IP addresses via SSH as shown in the example below:
+
+(config)#ip access-list standard MANAGEMENT_NET 
+(config-std-nacl)#permit x.x.x.0 0.0.0.255 
+(config-std-nacl)#exit 
+(config)#line vty 0 1 
+(config-line)#transport input ssh 
+(config-line)#access-class MANAGEMENT_NET in 
+(config-line)#end</fixtext><fix id="F-97979r1329796_fix" /><check system="C-98074r1329795_chk"><check-content-ref href="Cisco_IOS_XE_v17x_NDM_STIG.xml" name="M" /><check-content>1. Verify the line vty has an ACL inbound applied as shown in the example below:
+
+line vty 0 1
+ access-class MANAGEMENT_NET in
+ transport input ssh
+
+2. Verify the ACL permits only hosts from the management network to access the router.
+
+ip access-list extended MANAGEMENT_NET 
+permit ip x.x.x.0 0.0.0.255 any
+deny   ip any any log-input
+
+If Cisco IOS XE is not configured to enforce approved authorizations for controlling the flow of management information within the device based on control policies, this is a finding.</check-content></check></Rule></Group><Group id="V-293230"><title>SRG-APP-000065-NDM-000214</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293230r1329800_rule" weight="10.0" severity="medium"><version>IOXE-ND-000080</version><title>Cisco IOS-XE must be configured to enforce the limit of three consecutive invalid logon attempts, after which time it must lock out the user account from accessing the device for 15 minutes.</title><description>&lt;VulnDiscussion&gt;By limiting the number of failed login attempts, the risk of unauthorized system access via user password guessing, otherwise known as brute-forcing, is reduced.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x NDM</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x NDM</dc:subject><dc:identifier>5804</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000044</ident><fixtext fixref="F-97980r1329799_fix">Configure Cisco IOS XE to enforce the limit of three consecutive invalid logon attempts as shown in the example below:
+
+(config)#login block-for 900 attempts 3 within 120</fixtext><fix id="F-97980r1329799_fix" /><check system="C-98075r1329798_chk"><check-content-ref href="Cisco_IOS_XE_v17x_NDM_STIG.xml" name="M" /><check-content>Verify Cisco IOS XE enforces the limit of three consecutive invalid logon attempts as shown in the example below:
+
+login block-for 900 attempts 3 within 120
+
+Note: The configuration example above will block any login attempt for 15 minutes after three consecutive invalid logon attempts within a two-minute period.
+
+If Cisco IOS XE is not configured to enforce the limit of three consecutive invalid logon attempts, this is a finding.</check-content></check></Rule></Group><Group id="V-293231"><title>SRG-APP-000068-NDM-000215</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293231r1329803_rule" weight="10.0" severity="medium"><version>IOXE-ND-000090</version><title>Cisco IOS-XE must be configured to display the Standard Mandatory DoW Notice and Consent Banner before granting access to the device.</title><description>&lt;VulnDiscussion&gt;Display of the DoW-approved use notification before granting access to the network device ensures privacy and security notification verbiage used is consistent with applicable federal laws, Executive Orders, directives, policies, regulations, standards, and guidance.
+
+System use notifications are required only for access via logon interfaces with human users.
+
+Satisfies: SRG-APP-000068-NDM-000215, SRG-APP-000069-NDM-000216&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x NDM</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x NDM</dc:subject><dc:identifier>5804</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000048</ident><ident system="http://cyber.mil/cci">CCI-000050</ident><fixtext fixref="F-97981r1329802_fix">Configure Cisco IOS XE to display the Standard Mandatory DoW Notice and Consent Banner before granting access as shown in the following example:
+
+(config)#banner login #
+Enter TEXT message. End with the character '#'.
+You are accessing a U.S. Government (USG) Information System (IS) that is provided for USG-authorized use only.
+
+By using this IS (which includes any device attached to this IS), you consent to the following conditions:
+
+-The USG routinely intercepts and monitors communications on this IS for purposes including, but not limited to, penetration testing, COMSEC monitoring, network operations and defense, personnel misconduct (PM), law enforcement (LE), and counterintelligence (CI) investigations.
+
+-At any time, the USG may inspect and seize data stored on this IS.
+
+-Communications using, or data stored on, this IS are not private, are subject to routine monitoring, interception, and search, and may be disclosed or used for any USG-authorized purpose.
+
+-This IS includes security measures (e.g., authentication and access controls) to protect USG interests--not for your personal benefit or privacy.
+
+-Notwithstanding the above, using this IS does not constitute consent to PM, LE or CI investigative searching or monitoring of the content of privileged communications, or work product, related to personal representation or services by attorneys, psychotherapists, or clergy, and their assistants. Such communications and work product are private and confidential. See User Agreement for details. #
+(config)#end</fixtext><fix id="F-97981r1329802_fix" /><check system="C-98076r1329801_chk"><check-content-ref href="Cisco_IOS_XE_v17x_NDM_STIG.xml" name="M" /><check-content>Verify a logon banner is configured as shown in the example below:
+
+banner login ^C
+You are accessing a U.S. Government (USG) Information System (IS) that is provided for USG-authorized use only.
+
+By using this IS (which includes any device attached to this IS), you consent to the following conditions:
+
+-The USG routinely intercepts and monitors communications on this IS for purposes including, but not limited to, penetration testing, COMSEC monitoring, network operations and defense, personnel misconduct (PM), law enforcement (LE), and counterintelligence (CI) investigations.
+
+-At any time, the USG may inspect and seize data stored on this IS.
+
+-Communications using, or data stored on, this IS are not private, are subject to routine monitoring, interception, and search, and may be disclosed or used for any USG-authorized purpose.
+
+-This IS includes security measures (e.g., authentication and access controls) to protect USG interests--not for your personal benefit or privacy.
+
+-Notwithstanding the above, using this IS does not constitute consent to PM, LE or CI investigative searching or monitoring of the content of privileged communications, or work product, related to personal representation or services by attorneys, psychotherapists, or clergy, and their assistants. Such communications and work product are private and confidential. See User Agreement for details.
+^C
+
+If Cisco IOS XE is not configured to display the Standard Mandatory DoW Notice and Consent Banner before granting access to the device, this is a finding.</check-content></check></Rule></Group><Group id="V-293232"><title>SRG-APP-000095-NDM-000225</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293232r1331693_rule" weight="10.0" severity="medium"><version>IOXE-ND-000130</version><title>Cisco IOS-XE must produce audit log records containing sufficient information to establish what type of event occurred.</title><description>&lt;VulnDiscussion&gt;It is essential for security personnel to know what is being done, what was attempted, where it was done, when it was done, and by whom it was done to compile an accurate risk assessment. Associating event types with detected events in the application and audit logs provides a means of investigating an attack; recognizing resource utilization or capacity thresholds; or identifying an improperly configured network device. Without this capability, it would be difficult to establish, correlate, and investigate the events leading up to an outage or attack.
+
+Satisfies: SRG-APP-000095-NDM-000225, SRG-APP-000098-NDM-000228, SRG-APP-000099-NDM-000229, SRG-APP-000100-NDM-000230, SRG-APP-000360-NDM-000295, SRG-APP-000506-NDM-000323, SRG-APP-000795-NDM-000130&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x NDM</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x NDM</dc:subject><dc:identifier>5804</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000130</ident><ident system="http://cyber.mil/cci">CCI-000133</ident><ident system="http://cyber.mil/cci">CCI-000134</ident><ident system="http://cyber.mil/cci">CCI-001487</ident><ident system="http://cyber.mil/cci">CCI-001858</ident><ident system="http://cyber.mil/cci">CCI-000172</ident><ident system="http://cyber.mil/cci">CCI-003831</ident><fixtext fixref="F-97982r1329805_fix">Configure Cisco IOS XE to send informational log messages to the syslog server as shown in the example below:
+
+(config)#logging trap informational</fixtext><fix id="F-97982r1329805_fix" /><check system="C-98077r1329804_chk"><check-content-ref href="Cisco_IOS_XE_v17x_NDM_STIG.xml" name="M" /><check-content>Verify a logging level sufficient to capture required activity is configured.
+
+Note: "logging trap informational" is the default severity level, and appears using the "show run all" command.
+
+logging trap informational
+
+If Cisco IOS XE is not configured with a logging level sufficient to capture required activity, this is a finding.</check-content></check></Rule></Group><Group id="V-293233"><title>SRG-APP-000096-NDM-000226</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293233r1331694_rule" weight="10.0" severity="medium"><version>IOXE-ND-000140</version><title>Cisco IOS-XE must produce audit records containing information to establish when (date and time) the events occurred.</title><description>&lt;VulnDiscussion&gt;It is essential for security personnel to know what is being done, what was attempted, where it was done, when it was done, and by whom it was done to compile an accurate risk assessment. Logging the date and time of each detected event provides a means of investigating an attack; recognizing resource utilization or capacity thresholds; or identifying an improperly configured network device. To establish and correlate the series of events leading up to an outage or attack, it is imperative the date and time are recorded in all log records.
+
+Satisfies: SRG-APP-000096-NDM-000226, SRG-APP-000505-NDM-000322&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x NDM</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x NDM</dc:subject><dc:identifier>5804</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000131</ident><ident system="http://cyber.mil/cci">CCI-000172</ident><fixtext fixref="F-97983r1329808_fix">Configure Cisco IOS XE to include the date and time on all log records as shown in the example below:
+
+(config)#service timestamps log datetime year msec
+(config)#service timestamps debug datetime year msec
+(config)#clock timezone UTC 0</fixtext><fix id="F-97983r1329808_fix" /><check system="C-98078r1330700_chk"><check-content-ref href="Cisco_IOS_XE_v17x_NDM_STIG.xml" name="M" /><check-content>Verify Cisco IOS XE is configured to include the date and time on all log records as shown in the configuration example below:
+
+service timestamps log datetime year msec
+service timestamps debug datetime year msec
+clock timezone UTC 0
+
+If Cisco IOS XE is not configured to apply time stamps to audit records, this is a finding.</check-content></check></Rule></Group><Group id="V-293234"><title>SRG-APP-000097-NDM-000227</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293234r1330703_rule" weight="10.0" severity="medium"><version>IOXE-ND-000150</version><title>Cisco IOS-XE must produce audit records containing information to establish where the events occurred.</title><description>&lt;VulnDiscussion&gt;To compile an accurate risk assessment and provide forensic analysis, it is essential for security personnel to know where events occurred, such as device hardware components, device software modules, session identifiers, filenames, host names, and functionality.
+
+Associating information about where the event occurred within the network device provides a means of investigating an attack; recognizing resource utilization or capacity thresholds; or identifying an improperly configured device.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x NDM</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x NDM</dc:subject><dc:identifier>5804</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000132</ident><fixtext fixref="F-97984r1329811_fix">Configure the log or log-input parameter after any deny statements to provide the location as to where packets have been dropped via an ACL.
+
+Non-interface bound ACL:
+(config)#ip access-list extended BLOCK_SNMP
+(config-ext-nacl)#deny icmp any any log
+
+Interface bound ACL:
+(config)#ip access-list extended BLOCK_INBOUND
+(config-ext-nacl)#deny icmp any any log-input</fixtext><fix id="F-97984r1329811_fix" /><check system="C-98079r1330702_chk"><check-content-ref href="Cisco_IOS_XE_v17x_NDM_STIG.xml" name="M" /><check-content>Verify deny statements in all access control lists ( ACLs) contain the log or log-input parameter as shown in the examples below:
+
+Note: log-input must be applied to interface bound ACLs to capture the interface the event occurred.
+
+Non-interface bound ACL:
+ip access-list extended BLOCK_SNMP
+ deny icmp any any log
+
+Interface bound ACL:
+ip access-list extended BLOCK_INBOUND
+ deny icmp any any log-input
+
+If Cisco IOS XE is not configured with the log or log-input parameter after any deny statements to note where packets have been dropped via an ACL, this is a finding.</check-content></check></Rule></Group><Group id="V-293235"><title>SRG-APP-000133-NDM-000244</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293235r1329815_rule" weight="10.0" severity="medium"><version>IOXE-ND-000220</version><title>Cisco IOS-XE must be configured to limit privileges to the file system.</title><description>&lt;VulnDiscussion&gt;Changes to any software components of the network device can have significant effects on the overall security of the network. Therefore, only qualified and authorized individuals should be allowed administrative access to the network device for implementing any changes or upgrades. If the network device were to enable nonauthorized users to make changes to software libraries, those changes could be implemented without undergoing testing, validation, and approval.
+
+Satisfies: SRG-APP-000133-NDM-000244, SRG-APP-000119-NDM-000236, SRG-APP-000120-NDM-000237&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x NDM</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x NDM</dc:subject><dc:identifier>5804</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-001499</ident><ident system="http://cyber.mil/cci">CCI-000163</ident><ident system="http://cyber.mil/cci">CCI-000164</ident><fixtext fixref="F-97985r1329814_fix">Configure Cisco IOS XE to only allow administrators with privilege level "15" access to the file system as shown in the example below:
+
+(config)#file privilege 15</fixtext><fix id="F-97985r1329814_fix" /><check system="C-98080r1329813_chk"><check-content-ref href="Cisco_IOS_XE_v17x_NDM_STIG.xml" name="M" /><check-content>Verify Cisco IOS XE is not configured with a privilege level other than "15" to allow access to the file system as shown in the example below:
+
+file privilege 10 
+
+Note: The default privilege level required for access to the file system is "15"; hence, the command file privilege 15 will not be shown in the configuration.
+
+If Cisco IOS XE is configured with a privilege level other than "15" to allow access to the file system, this is a finding.</check-content></check></Rule></Group><Group id="V-293236"><title>SRG-APP-000142-NDM-000245</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293236r1329818_rule" weight="10.0" severity="high"><version>IOXE-ND-000230</version><title>Cisco IOS-XE must be configured to prohibit the use of all unnecessary and nonsecure functions and services.</title><description>&lt;VulnDiscussion&gt;To prevent unauthorized connection of devices, unauthorized transfer of information, or unauthorized tunneling (i.e., embedding of data types within data types), organizations must disable unused or unnecessary physical and logical ports/protocols on information systems.
+
+Network devices are capable of providing a wide variety of functions and services. Some of the functions and services provided by default may not be necessary to support essential organizational operations. Additionally, it is sometimes convenient to provide multiple services from a single component (e.g., email and web services); however, doing so increases risk over limiting the services provided by any one component. 
+
+To support the requirements and principles of least functionality, the network device must support the organizational requirements providing only essential capabilities and limiting the use of ports, protocols, and/or services to only those required, authorized, and approved. Some network devices have capabilities enabled by default; if these capabilities are not necessary, they must be disabled. If a particular capability is used, then it must be documented and approved.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x NDM</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x NDM</dc:subject><dc:identifier>5804</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000382</ident><fixtext fixref="F-97986r1329817_fix">Configure Cisco IOS XE to disable the following services if enabled as shown in the example below:
+
+(config)#no boot network
+(config)#no ip boot server
+(config)#no ip bootp server
+(config)#no ip dns server
+(config)#no ip identd
+(config)#no ip finger
+(config)#no ip http server
+(config)#no ip rcmd rcp-enable
+(config)#no ip rcmd rsh-enable
+(config)#no service config
+(config)#no service finger
+(config)#no service tcp-small-servers
+(config)#no service udp-small-servers
+(config)#no service pad
+(config)#no service call-home
+(config)#no cns trusted-server config x.x.x.x
+(config)#no cns trusted-server image x.x.x.x
+(config)#no cns config initial x.x.x.x 80
+(config)#no cns exec 80
+(config)#no cns image
+(config)#end</fixtext><fix id="F-97986r1329817_fix" /><check system="C-98081r1329816_chk"><check-content-ref href="Cisco_IOS_XE_v17x_NDM_STIG.xml" name="M" /><check-content>Verify Cisco IOS XE does not have any unnecessary or nonsecure ports, protocols, and services enabled. For example, the following commands should not be in the configuration:
+
+boot network
+ip boot server
+ip bootp server
+ip dns server
+ip identd
+ip finger
+ip http server
+ip rcmd rcp-enable
+ip rcmd rsh-enable
+service config
+service finger
+service tcp-small-servers
+service udp-small-servers
+service pad
+service call-home
+
+CNS Zero-Touch Example:
+cns trusted-server config x.x.x.x
+cns trusted-server image x.x.x.x
+cns config initial x.x.x.x 80
+cns exec 80
+cns image
+
+If any unnecessary or nonsecure ports, protocols, or services are enabled, this is a finding.</check-content></check></Rule></Group><Group id="V-293237"><title>SRG-APP-000148-NDM-000346</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293237r1329821_rule" weight="10.0" severity="medium"><version>IOXE-ND-000240</version><title>Cisco IOS-XE must be configured with only one local account to be used as the account of last resort in the event the authentication server is unavailable.</title><description>&lt;VulnDiscussion&gt;Authentication for administrative (privileged level) access to the device is required at all times. An account can be created on the device's local database for use when the authentication server is down or connectivity between the device and the authentication server is not operable. This account is referred to as the account of last resort since it is intended to be used as a last resort and when immediate administrative access is absolutely necessary.
+
+The account of last resort logon credentials must be stored in a sealed envelope and kept in a safe. The safe must be periodically audited to verify the envelope remains sealed. The signature of the auditor and the date of the audit should be added to the envelope as a record. Administrators should secure the credentials and disable the root account (if possible) when not needed for system administration functions.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x NDM</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x NDM</dc:subject><dc:identifier>5804</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-001358</ident><ident system="http://cyber.mil/cci">CCI-002111</ident><fixtext fixref="F-97987r1329820_fix">Configure Cisco IOS XE with only one local account as shown in the example below: Note that only type 8 passwords may be used.
+
+(config)#username xxxxxxxx privilege 15 common-criteria-policy PASSWORD_POLICY secret 8 $8$1$7sMLBsTFXLnnHTk$0L82tY/8R1q3v…
+
+Remove any other local accounts so that only one remains.</fixtext><fix id="F-97987r1329820_fix" /><check system="C-98082r1329819_chk"><check-content-ref href="Cisco_IOS_XE_v17x_NDM_STIG.xml" name="M" /><check-content>Verify only one local account for last resort has been configured. Note that only type 8 passwords may be used.
+
+username xxxxxxxx privilege 15 common-criteria-policy PASSWORD_POLICY secret 8 $8$1$7sMLBsTFXLnnHTk$0L82tY/8R1q3v...
+
+If Cisco IOS XE is not configured with only one local account to be used as the account of last resort in the event the authentication server is unavailable, this is a finding.</check-content></check></Rule></Group><Group id="V-293238"><title>SRG-APP-000164-NDM-000252</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293238r1329824_rule" weight="10.0" severity="medium"><version>IOXE-ND-000270</version><title>Cisco IOS-XE must be configured to enforce a minimum 15-character password length.</title><description>&lt;VulnDiscussion&gt;Password complexity, or strength, is a measure of the effectiveness of a password in resisting attempts at guessing and brute-force attacks. Password length is one factor of several that helps to determine strength and how long it takes to crack a password.
+
+The shorter the password, the lower the number of possible combinations that must be tested before the password is compromised. Use of more characters in a password helps to increase exponentially the time and/or resources required to compromise the password.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x NDM</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x NDM</dc:subject><dc:identifier>5804</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-004066</ident><fixtext fixref="F-97988r1329823_fix">Configure Cisco IOS XE to enforce a minimum 15-character password length as shown in the example below:
+
+(config)#aaa common-criteria policy PASSWORD_POLICY
+(config-cc-policy)#min-length 15
+(config-cc-policy)#exit</fixtext><fix id="F-97988r1329823_fix" /><check system="C-98083r1329822_chk"><check-content-ref href="Cisco_IOS_XE_v17x_NDM_STIG.xml" name="M" /><check-content>Verify a minimum password length of 15 is configured as shown in the example below:
+
+aaa new-model
+!
+!
+aaa common-criteria policy PASSWORD_POLICY
+ min-length 15
+
+If Cisco IOS XE is not configured to enforce a minimum 15-character password length, this is a finding.</check-content></check></Rule></Group><Group id="V-293239"><title>SRG-APP-000166-NDM-000254</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293239r1329827_rule" weight="10.0" severity="medium"><version>IOXE-ND-000280</version><title>Cisco IOS-XE must be configured to enforce password complexity by requiring at least one uppercase character be used.</title><description>&lt;VulnDiscussion&gt;Use of a complex passwords helps to increase the time and resources required to compromise the password. Password complexity, or strength, is a measure of the effectiveness of a password in resisting attempts at guessing and brute-force attacks.
+
+Password complexity is one factor of several that determine how long it takes to crack a password. The more complex the password is, the greater the number of possible combinations that need to be tested before the password is compromised.
+
+Multifactor authentication (MFA) is required for all administrative and user accounts on network devices, except for an account of last resort and (where applicable) a root account. Passwords should only be used when MFA using PKI is not available, and for the account of last resort and root account.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x NDM</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x NDM</dc:subject><dc:identifier>5804</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-004066</ident><fixtext fixref="F-97989r1329826_fix">Configure Cisco IOS XE to enforce password complexity by requiring at least one uppercase character be used as shown in the example below:
+
+(config)#aaa common-criteria policy PASSWORD_POLICY
+(config-cc-policy)#upper-case 1
+(config-cc-policy)#exit</fixtext><fix id="F-97989r1329826_fix" /><check system="C-98084r1329825_chk"><check-content-ref href="Cisco_IOS_XE_v17x_NDM_STIG.xml" name="M" /><check-content>Verify at least one uppercase character is configured in the password policy as shown in the example below:
+
+aaa new-model
+!
+!
+aaa common-criteria policy PASSWORD_POLICY
+upper-case 1
+
+If Cisco IOS XE is not configured to enforce password complexity by requiring at least one uppercase character be used, this is a finding.</check-content></check></Rule></Group><Group id="V-293240"><title>SRG-APP-000167-NDM-000255</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293240r1329830_rule" weight="10.0" severity="medium"><version>IOXE-ND-000290</version><title>Cisco IOS-XE must be configured to enforce password complexity by requiring at least one lowercase character be used.</title><description>&lt;VulnDiscussion&gt;Use of a complex passwords helps to increase the time and resources required to compromise the password. Password complexity, or strength, is a measure of the effectiveness of a password in resisting attempts at guessing and brute-force attacks.
+
+Password complexity is one factor of several that determine how long it takes to crack a password. The more complex the password is, the greater the number of possible combinations that need to be tested before the password is compromised.
+
+Multifactor authentication (MFA) is required for all administrative and user accounts on network devices, except for an account of last resort and (where applicable) a root account. Passwords should only be used when MFA using PKI is not available, and for the account of last resort and root account.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x NDM</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x NDM</dc:subject><dc:identifier>5804</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-004066</ident><fixtext fixref="F-97990r1329829_fix">Configure Cisco IOS XE to enforce password complexity by requiring at least one lowercase character be used as shown in the example below:
+
+(config)#aaa common-criteria policy PASSWORD_POLICY
+(config-cc-policy)#lower-case 1
+(config-cc-policy)#exit</fixtext><fix id="F-97990r1329829_fix" /><check system="C-98085r1329828_chk"><check-content-ref href="Cisco_IOS_XE_v17x_NDM_STIG.xml" name="M" /><check-content>Verify at least one lowercase character is configured in the password policy as shown in the example below:
+
+aaa new-model
+!
+!
+aaa common-criteria policy PASSWORD_POLICY
+lower-case 1
+
+If Cisco IOS XE is not configured to enforce password complexity by requiring at least one lowercase character be used, this is a finding.</check-content></check></Rule></Group><Group id="V-293241"><title>SRG-APP-000168-NDM-000256</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293241r1329833_rule" weight="10.0" severity="medium"><version>IOXE-ND-000300</version><title>Cisco IOS-XE must be configured to enforce password complexity by requiring at least one numeric character be used.</title><description>&lt;VulnDiscussion&gt;Use of a complex passwords helps to increase the time and resources required to compromise the password. Password complexity, or strength, is a measure of the effectiveness of a password in resisting attempts at guessing and brute-force attacks.
+
+Password complexity is one factor of several that determine how long it takes to crack a password. The more complex the password is, the greater the number of possible combinations that need to be tested before the password is compromised.
+
+Multifactor authentication (MFA) is required for all administrative and user accounts on network devices, except for an account of last resort and (where applicable) a root account. Passwords should only be used when MFA using PKI is not available, and for the account of last resort and root account.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x NDM</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x NDM</dc:subject><dc:identifier>5804</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-004066</ident><fixtext fixref="F-97991r1329832_fix">Configure Cisco IOS XE to enforce password complexity by requiring at least one numeric character be used as shown in the example below:
+
+(config)#aaa common-criteria policy PASSWORD_POLICY
+(config-cc-policy)#numeric-count 1
+(config-cc-policy)#exit</fixtext><fix id="F-97991r1329832_fix" /><check system="C-98086r1329831_chk"><check-content-ref href="Cisco_IOS_XE_v17x_NDM_STIG.xml" name="M" /><check-content>Verify at least one numeric character is configured in the password policy as shown in the example below:
+
+aaa new-model
+!
+!
+aaa common-criteria policy PASSWORD_POLICY
+ numeric-count 1
+
+If Cisco IOS XE is not configured to enforce password complexity by requiring at least one numeric character be used, this is a finding.</check-content></check></Rule></Group><Group id="V-293242"><title>SRG-APP-000169-NDM-000257</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293242r1329836_rule" weight="10.0" severity="medium"><version>IOXE-ND-000310</version><title>Cisco IOS-XE must be configured to enforce password complexity by requiring at least one special character be used.</title><description>&lt;VulnDiscussion&gt;Use of a complex passwords helps to increase the time and resources required to compromise the password. Password complexity, or strength, is a measure of the effectiveness of a password in resisting attempts at guessing and brute-force attacks.
+
+Password complexity is one factor of several that determine how long it takes to crack a password. The more complex the password is, the greater the number of possible combinations that need to be tested before the password is compromised.
+
+Multifactor authentication (MFA) is required for all administrative and user accounts on network devices, except for an account of last resort and (where applicable) a root account. Passwords should only be used when MFA using PKI is not available, and for the account of last resort and root account.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x NDM</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x NDM</dc:subject><dc:identifier>5804</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-004066</ident><fixtext fixref="F-97992r1329835_fix">Configure Cisco IOS XE to enforce password complexity by requiring at least one special character be used as shown in the example below:
+
+(config)#aaa common-criteria policy PASSWORD_POLICY
+(config-cc-policy)#special-case 1
+(config-cc-policy)#exit</fixtext><fix id="F-97992r1329835_fix" /><check system="C-98087r1329834_chk"><check-content-ref href="Cisco_IOS_XE_v17x_NDM_STIG.xml" name="M" /><check-content>Verify at least one special character is configured in the password policy as shown in the example below:
+
+aaa new-model
+!
+!
+aaa common-criteria policy PASSWORD_POLICY
+ special-case 1
+
+If Cisco IOS XE is not configured to enforce password complexity by requiring at least one special character be used, this is a finding.</check-content></check></Rule></Group><Group id="V-293243"><title>SRG-APP-000170-NDM-000329</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293243r1329839_rule" weight="10.0" severity="medium"><version>IOXE-ND-000320</version><title>Cisco IOS-XE must be configured to require that when a password is changed, the characters are changed in at least eight of the positions within the password.</title><description>&lt;VulnDiscussion&gt;If the application allows the user to consecutively reuse extensive portions of passwords, this increases the chances of password compromise by increasing the window of opportunity for attempts at guessing and brute-force attacks.
+
+The number of changed characters refers to the number of changes required with respect to the total number of positions in the current password. In other words, characters may be the same within the two passwords; however, the positions of the like characters must be different.
+
+Multifactor authentication (MFA) is required for all administrative and user accounts on network devices, except for an account of last resort and (where applicable) a root account. Passwords should only be used when MFA using PKI is not available, and for the account of last resort and root account.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x NDM</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x NDM</dc:subject><dc:identifier>5804</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-004066</ident><fixtext fixref="F-97993r1329838_fix">Configure Cisco IOS XE to enforce password complexity by requiring that when a password is changed, the characters are changed in at least eight of the positions within the password as shown in the example below:
+
+(config)#aaa common-criteria policy PASSWORD_POLICY
+(config-cc-policy)#char-changes 8
+(config-cc-policy)#exit</fixtext><fix id="F-97993r1329838_fix" /><check system="C-98088r1329837_chk"><check-content-ref href="Cisco_IOS_XE_v17x_NDM_STIG.xml" name="M" /><check-content>Verify at least eight characters are changed when changing passwords as shown in the example below:
+
+aaa new-model
+!
+!
+aaa common-criteria policy PASSWORD_POLICY
+ char-changes 8
+
+If Cisco IOS XE is not configured to require that when a password is changed, the characters are changed in at least eight of the positions within the password, this is a finding.</check-content></check></Rule></Group><Group id="V-293244"><title>SRG-APP-000171-NDM-000258</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293244r1331695_rule" weight="10.0" severity="high"><version>IOXE-ND-000330</version><title>Cisco IOS-XE must only store cryptographic representations of passwords.</title><description>&lt;VulnDiscussion&gt;Passwords must be protected at all times, and encryption is the standard method for protecting passwords. If passwords are not encrypted, they can be plainly read (i.e., clear text) and easily compromised.
+
+Network devices must enforce cryptographic representations of passwords when storing passwords in databases, configuration files, and log files. Passwords must be protected at all times; using a strong one-way hashing encryption algorithm with a salt is the standard method for providing a means to validate a password without having to store the actual password.
+
+Current guidance requires that Cisco devices use type 6 AES encrypted passwords where needed to be reversible, for example RADIUS/TACACS+, SNMP, VPN, etc. For usernames, it is required to use type 8 secrets over the legacy type 0, 5, and 7 passwords. Type 9 secrets are not currently NIST/NSA-approved for general use.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x NDM</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x NDM</dc:subject><dc:identifier>5804</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-004062</ident><fixtext fixref="F-97994r1330704_fix">1. Cisco IOS XE to encrypt passwords as shown in the example below:
+
+   (config)#service password-encryption
+   (config)#key config-key password-encryption
+
+2. Enter and confirm the master key. Document and secure this master key.
+
+3. Enable AES password encryption.
+
+   (config)#password encryption aes
+
+4. Reconfigure any existing passwords to the proper types to pass the check.</fixtext><fix id="F-97994r1330704_fix" /><check system="C-98089r1329840_chk"><check-content-ref href="Cisco_IOS_XE_v17x_NDM_STIG.xml" name="M" /><check-content>1. Verify password encryption is enabled.
+
+service password-encryption
+password encryption aes
+
+If the above lines are missing from the configuration, this is a finding.
+
+2. Verify any stored credentials are not viewable in plain text, and of the proper type. The type is listed before the obfuscated string in the examples as type 6 and type 8.
+
+username xxxxxxxx privilege 15 common-criteria-policy PASSWORD_POLICY secret 8 $8$1$7sMLBsTFXLnnHTk$0L82tY/8R1q3v…
+!
+crypto isakmp key 6 $9$sMLBsTFXLnnHTk$0L82tY/8R1q3v... address 192.168.100.1
+
+If any password in the configuration is listed as something other than type 6 or type 8, or is viewable in plain text, this is a finding.</check-content></check></Rule></Group><Group id="V-293245"><title>SRG-APP-000175-NDM-000262</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293245r1331697_rule" weight="10.0" severity="high"><version>IOXE-ND-000350</version><title>Cisco IOS XE must be configured to use DoW-approved online certificate status protocol (OCSP) responders or certificate revocation lists (CRLs) to validate certificates used for PKI-based authentication.</title><description>&lt;VulnDiscussion&gt;Once issued by a DoW certificate authority (CA), public key infrastructure (PKI) certificates are typically valid for three years or shorter within the DoW. However, there are many reasons a certificate may become invalid before the prescribed expiration date. For example, an employee may leave or be terminated and still possess the smartcard on which the PKI certificates were stored. Another example is that a smartcard containing PKI certificates may become lost or stolen. A more serious issue could be that the CA or server which issued the PKI certificates has become compromised, thereby jeopardizing every certificate keypair that was issued by the CA. These examples of revocation use cases and many more can be researched further using internet cybersecurity resources.
+
+PKI user certificates presented as part of the identification and authentication criteria (e.g., DoW PKI as multifactor authentication [MFA]) must be checked for validity by network devices. For example, valid PKI certificates are digitally signed by a trusted DoW CA. Additionally, valid PKI certificates are not expired, and valid certificates have not been revoked by a DoW CA.
+
+Network devices can verify the validity of PKI certificates by checking with an authoritative CA. One method of checking the status of PKI certificates is to query databases referred to as CRL. These are lists which are published, updated, and maintained by authoritative DoW CAs. For example, once certificates are expired or revoked, issuing CAs place the certificates on a CRL. Organizations can download these lists periodically (e.g., daily or weekly) and store them locally on the devices themselves or even onto another nearby local enclave resource. Storing them locally ensures revocation status can be checked even if internet connectivity is severed at the enclave's point of presence (PoP). However, CRLs can be rather large in storage size and further, the use of CRLs can be rather taxing on some computing resources.
+
+Another method of validating certificate status is to use the OCSP. Using OCSP, a requestor (i.e., the network device which the user is trying to authenticate to) sends a request to an authoritative CA challenging the validity of a certificate that has been presented for identification and authentication. The CA receives the request and sends a digitally signed response indicating the status of the user's certificate as valid, revoked, or unknown. Network devices should only allow access for responses that indicate the certificates presented by the user were considered valid by an approved DoW CA. OCSP is the preferred method because it is fast, provides the most current status, and is lightweight.
+
+Satisfies: SRG-APP-000175-NDM-000262, SRG-APP-000177-NDM-000263, SRG-APP-000875-NDM-000280&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x NDM</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x NDM</dc:subject><dc:identifier>5804</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000185</ident><ident system="http://cyber.mil/cci">CCI-000187</ident><ident system="http://cyber.mil/cci">CCI-000764</ident><ident system="http://cyber.mil/cci">CCI-000166</ident><ident system="http://cyber.mil/cci">CCI-004068</ident><fixtext fixref="F-97995r1329844_fix">Configure Cisco IOS XE trustpoints to use a DoW-approved OCSP responder or CRL as shown in the example below:
+
+(config)# crypto pki trustpoint &lt;trustpoint name&gt;
+(config)(ca-trustpoint)#enrollment url &lt;url name&gt;
+(config)(ca-trustpoint)#revocation-check ocsp
+(config)(ca-trustpoint)#ocsp url &lt;url name&gt;
+(config)(ca-trustpoint)#end</fixtext><fix id="F-97995r1329844_fix" /><check system="C-98090r1330706_chk"><check-content-ref href="Cisco_IOS_XE_v17x_NDM_STIG.xml" name="M" /><check-content>Verify a CA trust point has been configured using the example below. The example is using OCSP.
+
+Note: This requirement is not applicable if not using any public key certificates.
+
+crypto pki trustpoint &lt;trustpoint name&gt;
+ enrollment url &lt;url name&gt;
+!
+revocation-check ocsp
+ocsp url &lt;url name&gt;
+
+If Cisco IOS XE is not configured to use DoW approved OCSP responders or CRLs to support certificate revocation, this is a finding.</check-content></check></Rule></Group><Group id="V-293246"><title>SRG-APP-000179-NDM-000265</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293246r1331698_rule" weight="10.0" severity="high"><version>IOXE-ND-000370</version><title>Cisco IOS XE must be configured in FIPS mode to use FIPS 140-3-approved algorithms for authentication to a cryptographic module.</title><description>&lt;VulnDiscussion&gt;Unapproved mechanisms used for authentication to the cryptographic module are not validated and therefore, cannot be relied upon to provide confidentiality or integrity, and DoW data may be compromised.
+
+Network devices using encryption are required to use FIPS-compliant mechanisms for authenticating to cryptographic modules.
+
+FIPS 140-3 is the current standard for validating that mechanisms used to access cryptographic modules use authentication that meets DoW requirements. However, authentication algorithms must configure security processes to use only FIPS-approved and NIST-recommended authentication algorithms.
+
+Satisfies: SRG-APP-000179-NDM-000265, SRG-APP-000224-NDM-000270&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x NDM</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x NDM</dc:subject><dc:identifier>5804</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000803</ident><ident system="http://cyber.mil/cci">CCI-001188</ident><fixtext fixref="F-97996r1329847_fix">Configure Cisco IOS XE to enable FIPS mode with the following command:
+
+(config)#fips authorization-key 11223344556677889900aabbccddeeff
+(config)#end
+#write memory
+#reload</fixtext><fix id="F-97996r1329847_fix" /><check system="C-98091r1329846_chk"><check-content-ref href="Cisco_IOS_XE_v17x_NDM_STIG.xml" name="M" /><check-content>Verify if FIPS mode is enabled using the following command:
+
+show fips status
+
+Output may display "Chassis is running in fips mode" or "FIPS mode is enabled".
+
+If Cisco IOS XE is not configured with FIPS mode enabled, this is a finding.</check-content></check></Rule></Group><Group id="V-293247"><title>SRG-APP-000190-NDM-000267</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293247r1331699_rule" weight="10.0" severity="high"><version>IOXE-ND-000380</version><title>Cisco IOS-XE must be configured to terminate all network connections associated with device management after five minutes of inactivity.</title><description>&lt;VulnDiscussion&gt;Terminating an idle session within a short time period reduces the window of opportunity for unauthorized personnel to take control of a management session enabled on the console or console port that has been left unattended. In addition, quickly terminating an idle session will also free up resources committed by the managed network element. 
+
+Terminating network connections associated with communications sessions includes, for example, deallocating associated TCP/IP address/port pairs at the operating system level, or deallocating networking assignments at the application level if multiple application sessions are using a single, operating system-level network connection. This does not mean that the device terminates all sessions or network access; it only ends the inactive session and releases the resources associated with that session.
+
+Satisfies: SRG-APP-000190-NDM-000267, SRG-APP-000400-NDM-000313&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x NDM</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x NDM</dc:subject><dc:identifier>5804</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-001133</ident><ident system="http://cyber.mil/cci">CCI-002007</ident><fixtext fixref="F-97997r1329850_fix">Configure Cisco IOS XE to set the idle timeout value to five minutes or less on all configured login classes as shown in the example below:
+
+(config)#line vty 0 1
+(config-line)#exec-timeout 5 0
+(config-line)#exit
+(config)#line con 0
+(config-line)#exec-timeout 5 0
+(config-line)#exit
+(config)#ip http timeout-policy idle 300 life nnnn requests nn
+(config)#netconf-yang idle-timeout 5</fixtext><fix id="F-97997r1329850_fix" /><check system="C-98092r1329849_chk"><check-content-ref href="Cisco_IOS_XE_v17x_NDM_STIG.xml" name="M" /><check-content>Verify all network connections associated with a device management have an idle timeout value set to five minutes or less as shown in the following example:
+
+ip http secure-server
+ip http timeout-policy idle 300 life nnnn requests nn
+…
+netconf-yang idle-timeout 5
+…
+line con 0
+ exec-timeout 5 0
+line vty 0 1
+ exec-timeout 5 0
+
+If Cisco IOS XE is not configured to terminate all network connections associated with a device management after five minutes of inactivity, this is a finding.</check-content></check></Rule></Group><Group id="V-293248"><title>SRG-APP-000343-NDM-000289</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293248r1330708_rule" weight="10.0" severity="medium"><version>IOXE-ND-000410</version><title>Cisco IOS-XE must audit the execution of privileged functions and configuration changes.</title><description>&lt;VulnDiscussion&gt;Misuse of privileged functions, either intentionally or unintentionally by authorized users, or by unauthorized external entities that have compromised information system accounts, is a serious and ongoing concern and can have significant adverse impacts on organizations. Auditing the use of privileged functions is one way to detect such misuse and identify the risk from insider threats and the advanced persistent threat.
+
+Without auditing against execution and changes to the device configuration, it will be difficult to identify attempted attacks, and an audit trail will not be available for forensic investigation for after-the-fact actions. 
+
+Satisfies: SRG-APP-000343-NDM-000289, SRG-APP-000026-NDM-000208, SRG-APP-000027-NDM-000209, SRG-APP-000028-NDM-000210, SRG-APP-000029-NDM-000211, SRG-APP-000080-NDM-000220, SRG-APP-000091-NDM-000223, SRG-APP-000101-NDM-000231, SRG-APP-000319-NDM-000283, SRG-APP-000381-NDM-000305, SRG-APP-000495-NDM-000318, SRG-APP-000499-NDM-000319, SRG-APP-000504-NDM-000321&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x NDM</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x NDM</dc:subject><dc:identifier>5804</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-002234</ident><ident system="http://cyber.mil/cci">CCI-000018</ident><ident system="http://cyber.mil/cci">CCI-001403</ident><ident system="http://cyber.mil/cci">CCI-001404</ident><ident system="http://cyber.mil/cci">CCI-001405</ident><ident system="http://cyber.mil/cci">CCI-000166</ident><ident system="http://cyber.mil/cci">CCI-000172</ident><ident system="http://cyber.mil/cci">CCI-000135</ident><ident system="http://cyber.mil/cci">CCI-002130</ident><ident system="http://cyber.mil/cci">CCI-003938</ident><fixtext fixref="F-97998r1329853_fix">Configure Cisco IOS XE to log all configuration changes using the following commands:
+
+(config)#logging userinfo
+(config)#archive
+(config-archive)#log config
+(config-archive-log-cfg)#logging enable
+(config-archive-log-cfg)#notify syslog contenttype plaintext
+(config-archive-log-cfg)#hidekeys
+(config-archive-log-cfg)#end</fixtext><fix id="F-97998r1329853_fix" /><check system="C-98093r1329852_chk"><check-content-ref href="Cisco_IOS_XE_v17x_NDM_STIG.xml" name="M" /><check-content>Verify Cisco IOS XE automatically audits all privileged execution and configuration changes. The configuration must include the following lines at a minimum in the example below:
+
+logging userinfo
+!
+archive
+ log config
+ logging enable
+ notify syslog contenttype plaintext
+ hidekeys
+!
+
+If Cisco IOS XE is not configured to audit all privileged execution and configuration changes, this is a finding.</check-content></check></Rule></Group><Group id="V-293249"><title>SRG-APP-000357-NDM-000293</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293249r1330235_rule" weight="10.0" severity="medium"><version>IOXE-ND-000420</version><title>Cisco IOS-XE must be configured to allocate audit record storage capacity in the event that the syslog server is unavailable.</title><description>&lt;VulnDiscussion&gt;To ensure network devices have a sufficient storage capacity in which to write the audit logs, they need to be able to allocate audit record storage capacity. The task of allocating audit record storage capacity is usually performed during initial device setup if it is modifiable. 
+
+The value for the organization-defined audit record storage requirement will depend on the amount of storage available on the network device, the anticipated volume of logs, the frequency of transfer from the network device to centralized log servers, and other factors.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x NDM</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x NDM</dc:subject><dc:identifier>5804</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-001849</ident><fixtext fixref="F-97999r1329856_fix">Configure the buffer size for logging as shown in the example below:
+
+(config)#logging buffered xxxxxxxx informational</fixtext><fix id="F-97999r1329856_fix" /><check system="C-98094r1329855_chk"><check-content-ref href="Cisco_IOS_XE_v17x_NDM_STIG.xml" name="M" /><check-content>Verify Cisco IOS XE is configured with a logging buffer size. The configuration should look like the example below:
+
+logging buffered xxxxxxxx informational
+
+If a logging buffer size is not configured, this is a finding.
+
+If Cisco IOS XE is not configured to allocate audit record storage capacity in accordance with organization-defined audit record storage requirements, this is a finding.</check-content></check></Rule></Group><Group id="V-293250"><title>SRG-APP-000395-NDM-000347</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293250r1330710_rule" weight="10.0" severity="medium"><version>IOXE-ND-000480</version><title>Cisco IOS-XE must be configured to authenticate Network Time Protocol (NTP) sources using FIPS-validated Keyed-Hash Message Authentication Code (HMAC).</title><description>&lt;VulnDiscussion&gt;If NTP is not authenticated, an attacker can introduce a rogue NTP server. This rogue server can then be used to send incorrect time information to network devices, which will make log timestamps inaccurate and affect scheduled actions. NTP authentication is used to prevent this tampering by authenticating the time source.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x NDM</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x NDM</dc:subject><dc:identifier>5804</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-001967</ident><fixtext fixref="F-98000r1329859_fix">Configure Cisco IOS XE to authenticate NTP sources using FIPS-validated HMAC as shown in the example below:
+
+(config)#ntp authenticate
+(config)#ntp authentication-key 1 hmac-sha2-256 xxxxxxx
+(config)#ntp trusted-key 1
+(config)#ntp server x.x.x.x key 1
+(config)#ntp server y.y.y.y key 1 </fixtext><fix id="F-98000r1329859_fix" /><check system="C-98095r1330709_chk"><check-content-ref href="Cisco_IOS_XE_v17x_NDM_STIG.xml" name="M" /><check-content>Verify Cisco IOS XE is configured to authenticate NTP using FIPS-validated HMAC as shown in the configuration example below:
+
+Note: HMAC-SHA2-256 or CMAC-AES-128 will meet this requirement.
+
+ntp authenticate
+ntp authentication-key 1 hmac-sha2-256 xxxxxx
+ntp trusted-key 1
+ntp server x.x.x.x key 1
+ntp server y.y.y.y key 1
+
+If Cisco IOS XE is not configured to authenticate NTP sources using a FIPS-validated HMAC, this is a finding.</check-content></check></Rule></Group><Group id="V-293251"><title>SRG-APP-000411-NDM-000330</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293251r1331696_rule" weight="10.0" severity="high"><version>IOXE-ND-000500</version><title>Cisco IOS-XE must use FIPS-validated Keyed-Hash Message Authentication Code (HMAC) to protect the integrity of nonlocal maintenance and diagnostic communications.</title><description>&lt;VulnDiscussion&gt;Unapproved mechanisms used for authentication to the cryptographic module are not verified and therefore, cannot be relied on to provide confidentiality or integrity, and DoW data may be compromised.
+
+Nonlocal maintenance and diagnostic activities are those activities conducted by individuals communicating through a network, either an external network (e.g., the internet) or an internal network. 
+
+Currently, HMAC is the only FIPS-approved algorithm for generating and verifying message/data authentication codes in accordance with FIPS 198-1. Products that are FIPS 140-3-validated will have an HMAC that meets specification; however, the option must be configured for use as the only message authentication code used for authentication to cryptographic modules.
+
+Separate requirements for configuring applications and protocols used by each application (e.g., SNMPv3, SSHv2, NTP, HTTPS, and other protocols and applications that require server/client authentication) are required to implement this requirement. Where SSH is used, the SSHv2 protocol suite is required because it includes layer 7 protocols such as Secure Copy Protocol (SCP) and SFTP (SSH File Transfer Protocol), which can be used for secure file transfers. 
+
+Satisfies: SRG-APP-000411-NDM-000330, SRG-APP-000156-NDM-000250&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x NDM</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x NDM</dc:subject><dc:identifier>5804</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-002890</ident><ident system="http://cyber.mil/cci">CCI-001941</ident><fixtext fixref="F-98001r1329862_fix">Configure SSH to use FIPS-validated HMAC for remote maintenance sessions as shown in the following example:
+
+SSH Example
+
+(config)#ip ssh version 2
+(config)#ip ssh server algorithm mac hmac-sha2-256 hmac-sha2-512 hmac-sha2-256-etm@openssh.com hmac-sha2-512-etm@openssh.com</fixtext><fix id="F-98001r1329862_fix" /><check system="C-98096r1329861_chk"><check-content-ref href="Cisco_IOS_XE_v17x_NDM_STIG.xml" name="M" /><check-content>Verify only FIPS-validated HMAC is configured in nonlocal maintenance connections as shown in the example below:
+
+SSH Example
+
+ip ssh version 2
+ip ssh server algorithm mac hmac-sha2-256 hmac-sha2-512 hmac-sha2-256-etm@openssh.com hmac-sha2-512-etm@openssh.com
+
+If Cisco IOS XE is not configured to use FIPS-validated HMAC to protect the integrity of remote maintenance sessions, this is a finding.</check-content></check></Rule></Group><Group id="V-293252"><title>SRG-APP-000395-NDM-000310</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293252r1329866_rule" weight="10.0" severity="high"><version>IOXE-ND-000510</version><title>Cisco IOS-XE must be configured to protect Simple Network Management Protocol (SNMP) messages using FIPS-approved algorithms.</title><description>&lt;VulnDiscussion&gt;Without the strong encryption that is provided by the SNMP Version 3 User-based Security Model (USM), an unauthorized user can gain access to network management information that can be used to create a network outage.
+
+Satisfies: SRG-APP-000395-NDM-000310, SRG-APP-000412-NDM-000331&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x NDM</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x NDM</dc:subject><dc:identifier>5804</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-001967</ident><ident system="http://cyber.mil/cci">CCI-003123</ident><fixtext fixref="F-98002r1329865_fix">Configure Cisco IOS XE to protect SNMP messages using a FIPS-approved algorithm as shown in the example below:
+
+(config)#snmp-server group V3GROUP v3 priv read V3READ write V3WRITE
+(config)#snmp-server host x.x.x.x version 3 auth V3USER
+(config)#snmp-server user V3USER V3GROUP v3 auth sha xxxxxx priv aes 256 xxxxxx</fixtext><fix id="F-98002r1329865_fix" /><check system="C-98097r1329864_chk"><check-content-ref href="Cisco_IOS_XE_v17x_NDM_STIG.xml" name="M" /><check-content>Verify Cisco IOS XE is configured to protect SNMP messages with FIPS-approved algorithms as shown in the example below:
+
+1. Verify the SNMP server is configured for version 3.
+
+snmp-server group V3GROUP v3 priv read V3READ write V3WRITE
+snmp-server view V3READ iso included
+snmp-server view V3WRITE iso included
+snmp-server host x.x.x.x version 3 auth V3USER
+
+If the SNMP server version is not version 3, this is a finding.
+
+2. Algorithms used by SNMP users can be viewed via the show snmp user command as shown in the example below:
+
+#show snmp user
+
+User name: V3USER
+Engine ID: 800000090300C2042B540000
+storage-type: nonvolatile active
+Authentication Protocol: SHA
+Privacy Protocol: AES256
+Group-name: V3GROUP
+
+If the Authentication Protocol and/or Privacy Protocol do not match the example, this is a finding.</check-content></check></Rule></Group><Group id="V-293253"><title>SRG-APP-000412-NDM-000331</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293253r1330711_rule" weight="10.0" severity="high"><version>IOXE-ND-000520</version><title>Cisco IOS-XE must be configured to implement FIPS-approved cryptographic mechanisms to protect the confidentiality of remote maintenance sessions.</title><description>&lt;VulnDiscussion&gt;This requires the use of secure protocols instead of their unsecured counterparts, such as Secure Shell (SSH) instead of telnet, Secure Copy Protocol (SCP) instead of File Transfer Protocol (FTP), and HTTPS instead of HTTP. If unsecured protocols (lacking cryptographic mechanisms) are used for sessions, the contents of those sessions will be susceptible to eavesdropping, potentially putting sensitive data (including administrator passwords) at risk of compromise and potentially allowing hijacking of maintenance sessions.
+
+Satisfies: SRG-APP-000412-NDM-000331, SRG-APP-000172-NDM-000259&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x NDM</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x NDM</dc:subject><dc:identifier>5804</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-003123</ident><ident system="http://cyber.mil/cci">CCI-000197</ident><fixtext fixref="F-98003r1329868_fix">Configure Cisco IOS XE to implement cryptographic mechanisms to protect the confidentiality of remote maintenance sessions using a FIPS-approved algorithm as shown in the examples below.
+
+SSH Example
+
+(config)#ip ssh version 2
+(config)#ip ssh server algorithm encryption aes256-ctr aes256-gcm
+(config)#ip ssh server algorithm kex ecdh-sha2-nistp256 ecdh-sha2-nistp384 ecdh-sha2-nistp521 diffie-hellman-group14-sha256 diffie-hellman-group16-sha512
+(config)#ip ssh server algorithm hostkey rsa-sha2-256 rsa-sha2-512</fixtext><fix id="F-98003r1329868_fix" /><check system="C-98098r1329867_chk"><check-content-ref href="Cisco_IOS_XE_v17x_NDM_STIG.xml" name="M" /><check-content>Verify only FIPS-validated encryption algorithms are configured in nonlocal maintenance connections as shown in the example below:
+
+SSH Example
+
+ip ssh version 2
+ip ssh server algorithm encryption aes256-ctr aes256-gcm
+ip ssh server algorithm kex ecdh-sha2-nistp256 ecdh-sha2-nistp384 ecdh-sha2-nistp521 diffie-hellman-group14-sha256 diffie-hellman-group16-sha512
+ip ssh server algorithm hostkey rsa-sha2-256 rsa-sha2-512
+
+If Cisco IOS XE is not configured to implement cryptographic mechanisms to protect the confidentiality of remote maintenance sessions using a FIPS 140-3-approved algorithm, this is a finding.</check-content></check></Rule></Group><Group id="V-293254"><title>SRG-APP-000503-NDM-000320</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293254r1330237_rule" weight="10.0" severity="medium"><version>IOXE-ND-000570</version><title>Cisco IOS XE must be configured to generate audit records when successful/unsuccessful logon attempts occur.</title><description>&lt;VulnDiscussion&gt;Without generating audit records specific to the security and mission needs of the organization, it would be difficult to establish, correlate, and investigate the events relating to an incident or identify those responsible for one.
+
+Audit records can be generated from various components within the network device (e.g., module or policy filter).&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x NDM</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x NDM</dc:subject><dc:identifier>5804</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000172</ident><fixtext fixref="F-98004r1329871_fix">Configure Cisco IOS XE to generate audit records when successful/unsuccessful logon attempts occur as shown in the example below:
+
+(config)#login on-failure log
+(config)#login on-success log</fixtext><fix id="F-98004r1329871_fix" /><check system="C-98099r1330236_chk"><check-content-ref href="Cisco_IOS_XE_v17x_NDM_STIG.xml" name="M" /><check-content>Verify logon attempts are logged as shown in the examples below:
+
+login on-failure log
+login on-success log
+
+If Cisco IOS XE is not configured to generate audit records when successful/unsuccessful logon attempts occur, this is a finding.</check-content></check></Rule></Group><Group id="V-293255"><title>SRG-APP-000516-NDM-000336</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293255r1329875_rule" weight="10.0" severity="high"><version>IOXE-ND-000620</version><title>Cisco IOS-XE must be configured to use at least one authentication server for the purpose of authenticating users prior to granting administrative access.</title><description>&lt;VulnDiscussion&gt;Centralized management of authentication settings increases the security of remote and nonlocal access methods. This control is particularly important protection against the insider threat. With robust centralized management, audit records for administrator account access to the organization's network devices can be more readily analyzed for trends and anomalies. The alternative method of defining administrator accounts on each device exposes the device configuration to remote access authentication attacks and system administrators with multiple authenticators for each network device.
+
+A network boundary device is a piece of networking hardware that sits at the edge of a network, controlling the flow of data traffic between the internal network and external networks like the internet. It acts as a gatekeeper, enforcing security policies and protecting the internal network from unauthorized access and malicious attacks. Having a second authentication server delivers a defense in depth approach for critical boundary devices, and provides redundancy for continuity of operations.
+
+Satisfies: SRG-APP-000516-NDM-000336, SRG-APP-000033-NDM-000212, SRG-APP-000153-NDM-000249&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x NDM</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x NDM</dc:subject><dc:identifier>5804</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000370</ident><ident system="http://cyber.mil/cci">CCI-000213</ident><ident system="http://cyber.mil/cci">CCI-004045</ident><fixtext fixref="F-98005r1329874_fix">Configure Cisco IOS XE to use at least one authentication server for primary logon as shown in the following example, which shows two:
+
+(config)#aaa new-model
+(config)#radius server SERVER1
+(config-radius-server)#address ipv4 &lt;SERVER1_IP&gt; auth-port 1812 acct-port 1813
+(config-radius-server)#key 0 &lt;SECRET_KEY1&gt;
+(config-radius-server)#exit
+
+(config)#radius server SERVER2
+(config-radius-server)#address ipv4 &lt;SERVER2_IP&gt; auth-port 1812 acct-port 1813
+(config-radius-server)#key 0 &lt;SECRET_KEY2&gt;
+(config-radius-server)#exit
+
+(config)#aaa group server radius SERVER_GROUP
+(config-sg-radius)#server name SERVER1
+(config-sg-radius)#server name SERVER2
+(config-sg-radius)#exit
+
+(config)#aaa authentication login CONSOLE group SERVER_GROUP local
+(config)#aaa authentication login LOGIN_AUTHENTICATION group SERVER_GROUP local
+
+(config)#line vty 0 2
+(config-line)#login authentication LOGIN_AUTHENTICATION
+(config-line)#transport input ssh
+(config-line)#exit
+(config)#line vty 3 15
+(config-line)#transport input none
+(config-line)#exit
+(config)#line con 0
+(config-line)#login authentication CONSOLE
+(config-line)#exit </fixtext><fix id="F-98005r1329874_fix" /><check system="C-98100r1329873_chk"><check-content-ref href="Cisco_IOS_XE_v17x_NDM_STIG.xml" name="M" /><check-content>Verify Cisco IOS XE is configured to use at least one authentication server as the primary source for authentication. A boundary device requires two.
+
+The configuration should look similar to the example below, which uses two RADIUS servers. TACACS+ is similar.
+
+Note: If the console port is only used for breakglass purposes, waiting for the authentication server to timeout may hinder recovery efforts. The CONSOLE configuration below may be configured with "local" first and not incur a finding.
+
+!
+aaa new-model
+!
+radius server SERVER1
+ address ipv4 &lt;SERVER1_IP&gt; auth-port 1812 acct-port 1813
+ key 0 &lt;RADIUS_KEY1&gt;
+!
+radius server SERVER2
+ address ipv4 &lt;SERVER2_IP&gt; auth-port 1812 acct-port 1813
+ key 0 &lt;RADIUS_KEY2&gt;
+!
+aaa group server radius SERVER_GROUP
+ server name SERVER1
+ server name SERVER2
+!
+aaa authentication login CONSOLE group SERVER_GROUP local
+aaa authentication login LOGIN_AUTHENTICATION group SERVER_GROUP local
+!
+line con 0
+ exec-timeout 5 0
+ login authentication CONSOLE
+line vty 0 2
+ exec-timeout 5 0
+ login authentication LOGIN_AUTHENTICATION
+ transport input ssh
+line vty 3 15
+ transport input none
+
+If Cisco IOS XE is not configured to use at least one authentication server, or two if a boundary device, this is a finding.</check-content></check></Rule></Group><Group id="V-293256"><title>SRG-APP-000516-NDM-000340</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293256r1331700_rule" weight="10.0" severity="medium"><version>IOXE-ND-000630</version><title>Cisco IOS-XE must be configured to conduct backups of the configuration when changes occur.</title><description>&lt;VulnDiscussion&gt;System-level information includes default and customized settings and security attributes, including access control lists (ACLs) that relate to the network device configuration, as well as software required for the execution and operation of the device. Information system backup is a critical step in ensuring system integrity and availability. If the system fails and there is no backup of the system-level information, a denial-of-service condition is possible for all who use this critical network component.
+
+This control requires the network device to support the organizational central backup process for system-level information associated with the network device. This function may be provided by the network device itself; however, the preferred best practice is a centralized backup rather than each network device performing discrete backups.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x NDM</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x NDM</dc:subject><dc:identifier>5804</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><ident system="http://cyber.mil/cci">CCI-000537</ident><fixtext fixref="F-98006r1329877_fix">Configure Cisco IOS XE to send the configuration to an SCP server when a configuration change occurs. To protect exposure of plain text passwords, public key authentication is required for SCP.
+
+1. Generate keys on the device if not already created, then display and copy the public key to the SCP server.
+
+(config)# crypto key generate rsa exportable modulus 2048
+(config)# show ip ssh rsa pubkey
+
+2. Suppress file prompts and configure an event manager applet to send the running config to the SCP server.
+
+(config)# file prompt quiet
+(config)# event manager session cli username &lt;username&gt;
+(config)# event manager applet BACKUP_CONFIG
+(config-applet)# event syslog pattern "%SYS-5-CONFIG_I"
+(config-applet)# action 1 cli command "enable"
+(config-applet)# action 2 info type routername
+(config-applet)# action 3 cli command "copy running-config scp://&lt;username&gt;@&lt;x.x.x.x&gt;/&lt;path_on_server&gt;/$_info_routername-running-config"
+(config-applet)# action 4 syslog priority informational msg "Configuration backup executed for $_info_routername"
+(config-applet)# end</fixtext><fix id="F-98006r1329877_fix" /><check system="C-98101r1329876_chk"><check-content-ref href="Cisco_IOS_XE_v17x_NDM_STIG.xml" name="M" /><check-content>Verify backups are configured. The example configuration below will send the configuration using public key authentication to an Secure Copy Protocol (SCP) server when a configuration change occurs.
+
+event manager session cli username &lt;username&gt;
+event manager applet BACKUP_CONFIG
+ event syslog pattern "%SYS-5-CONFIG_I"
+ action 1 cli command "enable"
+ action 1 info type routername
+ action 3 cli command "copy running-config scp://&lt;username&gt;@&lt;x.x.x.x&gt;/&lt;path_on_server&gt;/$_info_routername-running-config"
+ action 4 syslog priority informational msg "Configuration backup was executed"
+
+If Cisco IOS XE is not configured to conduct backups of the configuration when changes occur, this is a finding.</check-content></check></Rule></Group><Group id="V-293257"><title>SRG-APP-000516-NDM-000350</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293257r1330713_rule" weight="10.0" severity="high"><version>IOXE-ND-000650</version><title>Cisco IOS-XE must be configured to send log data to at least one central log server for the purpose of forwarding alerts to the administrators and the information system security officer (ISSO).</title><description>&lt;VulnDiscussion&gt;The aggregation of log data kept on a syslog server can be used to detect attacks and trigger an alert to the appropriate security personnel. The stored log data can be used to detect weaknesses in security that enable the network information assurance (IA) team to find and address these weaknesses before breaches can occur. Reviewing these logs, whether before or after a security breach, is important in showing whether someone is an internal employee or an outside threat.
+
+A network boundary device is a piece of networking hardware that sits at the edge of a network, controlling the flow of data traffic between the internal network and external networks like the internet. It acts as a gatekeeper, enforcing security policies and protecting the internal network from unauthorized access and malicious attacks. Having a second central log server delivers a defense in depth approach for critical boundary devices.
+
+Satisfies: SRG-APP-000516-NDM-000350, SRG-APP-000515-NDM-000325&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x NDM</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x NDM</dc:subject><dc:identifier>5804</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-001851</ident><fixtext fixref="F-98007r1330712_fix">Configure the router to send audit log messages to the syslog servers as shown in the example below:
+
+Note: A boundary device requires two syslog servers.
+
+(config)#logging host x.x.x.x
+(config)#logging host x.x.x.x</fixtext><fix id="F-98007r1330712_fix" /><check system="C-98102r1329879_chk"><check-content-ref href="Cisco_IOS_XE_v17x_NDM_STIG.xml" name="M" /><check-content>Verify Cisco IOS XE is configured to send audit logs to at least one syslog server. A boundary device requires two. The configuration should look similar to the example below:
+
+logging x.x.x.x
+logging x.x.x.x
+
+If Cisco IOS XE is not configured to send log data to at least one syslog server, or two if a boundary device, this is a finding.</check-content></check></Rule></Group><Group id="V-293258"><title>SRG-APP-000910-NDM-000300</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293258r1330715_rule" weight="10.0" severity="medium"><version>IOXE-ND-000690</version><title>Cisco IOS-XE must be configured to obtain its public key certificates from an appropriate certificate policy through an approved service provider.</title><description>&lt;VulnDiscussion&gt;Public key infrastructure (PKI) certificates are certificates with visibility external to organizational systems and certificates related to the internal operations of systems, such as application-specific time services. In cryptographic systems with a hierarchical structure, a trust anchor is an authoritative source (i.e., a certificate authority) for which trust is assumed and not derived. A root certificate for a PKI system is an example of a trust anchor. A trust store or certificate store maintains a list of trusted root certificates.
+
+Satisfies: SRG-APP-000910-NDM-000300, SRG-APP-000516-NDM-000344&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x NDM</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x NDM</dc:subject><dc:identifier>5804</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-004909</ident><ident system="http://cyber.mil/cci">CCI-000366</ident><ident system="http://cyber.mil/cci">CCI-001159</ident><fixtext fixref="F-98008r1329883_fix">Configure Cisco IOS XE with a trustpoint using a DoW-approved CA.
+
+(config)#crypto pki trustpoint &lt;trustpoint-name&gt;
+(config)(ca-trustpoint)#enrollment url &lt;url name&gt;
+(config)(ca-trustpoint)#exit
+
+(config)#crypto pki enroll &lt;trustpoint-name&gt;
+
+Follow prompts to obtain a certificate from the approved CA.</fixtext><fix id="F-98008r1329883_fix" /><check system="C-98103r1330714_chk"><check-content-ref href="Cisco_IOS_XE_v17x_NDM_STIG.xml" name="M" /><check-content>Verify a certificate authority (CA) trustpoint has been configured.
+
+Note: This requirement is not applicable if not using any public key certificates.
+
+crypto pki trustpoint &lt;trustpoint name&gt;
+ enrollment url &lt;url name&gt;
+
+Display the certificate associated with each trustpoint using the following command:
+
+show crypto pki certificates &lt;trustpoint name&gt;
+
+Verify the certificate is issued by a DoW-approved CA.
+
+If Cisco IOS XE is not configured to obtain its public key certificates from a DoW-approved service provider, this is a finding.</check-content></check></Rule></Group><Group id="V-293259"><title>SRG-APP-000925-NDM-000330</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293259r1331701_rule" weight="10.0" severity="medium"><version>IOXE-ND-000710</version><title>Cisco IOS XE must be configured to synchronize its clock with redundant authoritative time sources.</title><description>&lt;VulnDiscussion&gt;The loss of connectivity to a particular authoritative time source will result in the loss of time synchronization (free-run mode) and increasingly inaccurate time stamps on audit events and other functions. 
+
+Multiple time sources provide redundancy by including a secondary source. Time synchronization is usually a hierarchy; clients synchronize time to a local source while that source synchronizes its time to a more accurate source. The network device must use an authoritative time server and/or be configured to use redundant authoritative time sources. This requirement is related to the comparison done in CCI-001891.
+
+DoW-approved solutions consist of a combination of a primary and secondary time source using a combination or multiple instances of the following: a time server designated for the appropriate DOW network (NIPRNet/SIPRNet); United States Naval Observatory (USNO) time servers; and/or the Global Positioning System (GPS). The secondary time source must be located in a different geographic region than the primary time source.
+
+Satisfies: SRG-APP-000925-NDM-000330, SRG-APP-000374-NDM-000299, SRG-APP-000375-NDM-000300, SRG-APP-000920-NDM-000320&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x NDM</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x NDM</dc:subject><dc:identifier>5804</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-004923</ident><ident system="http://cyber.mil/cci">CCI-001890</ident><ident system="http://cyber.mil/cci">CCI-001889</ident><ident system="http://cyber.mil/cci">CCI-004922</ident><fixtext fixref="F-98009r1329886_fix">Configure Cisco IOS XE to synchronize its clock with redundant authoritative time sources as shown in the example below:
+
+(config)#ntp server x.x.x.x key 1
+(config)#ntp server y.y.y.y key 1</fixtext><fix id="F-98009r1329886_fix" /><check system="C-98104r1330238_chk"><check-content-ref href="Cisco_IOS_XE_v17x_NDM_STIG.xml" name="M" /><check-content>Verify Cisco IOS XE is configured to synchronize its clock with two authoritative time sources as shown in the configuration example below:
+
+ntp server x.x.x.x key 1
+ntp server y.y.y.y key 1
+
+If Cisco IOS XE is not configured to synchronize its clock with redundant authoritative time sources, this is a finding.</check-content></check></Rule></Group><Group id="V-293260"><title>SRG-APP-001035-NDM-000340</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-293260r1329890_rule" weight="10.0" severity="high"><version>IOXE-ND-000720</version><title>Cisco IOS-XE must be running a firmware release that is currently supported by the vendor.</title><description>&lt;VulnDiscussion&gt;Unsupported software and systems should not be used because fixes to newly identified bugs will not be implemented by the vendor. The lack of support can result in potential vulnerabilities.
+
+Software and systems at unsupported servicing levels or releases will not receive security updates for new vulnerabilities, which leaves them subject to exploitation.
+
+When maintenance updates and patches are no longer available, software is no longer considered supported and should be upgraded or decommissioned.
+
+Satisfies: SRG-APP-001035-NDM-000340, SRG-APP-000457-NDM-000352&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Cisco IOS XE v17x NDM</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Cisco IOS XE v17x NDM</dc:subject><dc:identifier>5804</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-003376</ident><ident system="http://cyber.mil/cci">CCI-002607</ident><fixtext fixref="F-98010r1329889_fix">Upgrade Cisco IOS XE to a supported release.</fixtext><fix id="F-98010r1329889_fix" /><check system="C-98105r1329888_chk"><check-content-ref href="Cisco_IOS_XE_v17x_NDM_STIG.xml" name="M" /><check-content>Display the version by having the router administrator enter the following command: 
+
+show version
+
+Verify the release is still supported by Cisco.
+
+If Cisco IOS XE is not running a supported release, this is a finding.</check-content></check></Rule></Group></Benchmark>

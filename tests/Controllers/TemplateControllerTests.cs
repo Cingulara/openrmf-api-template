@@ -7,7 +7,7 @@ using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Logging;
 using Moq;
-using NATS.Client;
+using NATS.Client.Core;
 using openrmf_templates_api.Controllers;
 using openrmf_templates_api.Data;
 using openrmf_templates_api.Models;
@@ -23,7 +23,7 @@ public class TemplateControllerTests
     {
         var templateRepo = new Mock<ITemplateRepository>();
         var logger = new Mock<ILogger<TemplateController>>();
-        var msgConnection = new Mock<IConnection>();
+        var msgConnection = new Mock<INatsClient>();
 
         templateRepo
             .Setup(r => r.AddTemplate(It.IsAny<Template>()))
@@ -46,8 +46,8 @@ public class TemplateControllerTests
         var savedTemplate = Assert.IsType<Template>(ok.Value);
         Assert.Equal("My & Title", savedTemplate.title);
         Assert.Equal("Desc & More", savedTemplate.description);
-        msgConnection.Verify(c => c.Publish("openrmf.audit.save", It.IsAny<byte[]>()), Times.Once);
-        msgConnection.Verify(c => c.Flush(), Times.Once);
+        msgConnection.Verify(c => c.PublishAsync("openrmf.audit.save", It.IsAny<byte[]>(), null, null, null, null, default), Times.Once);
+        msgConnection.Verify(c => c.PingAsync(default), Times.Once);
     }
 
     [Fact]
@@ -55,7 +55,7 @@ public class TemplateControllerTests
     {
         var templateRepo = new Mock<ITemplateRepository>();
         var logger = new Mock<ILogger<TemplateController>>();
-        var msgConnection = new Mock<IConnection>();
+        var msgConnection = new Mock<INatsClient>();
 
         var controller = CreateController(templateRepo.Object, logger.Object, msgConnection.Object);
 
@@ -70,7 +70,7 @@ public class TemplateControllerTests
     {
         var templateRepo = new Mock<ITemplateRepository>();
         var logger = new Mock<ILogger<TemplateController>>();
-        var msgConnection = new Mock<IConnection>();
+        var msgConnection = new Mock<INatsClient>();
 
         templateRepo.Setup(r => r.GetTemplate("missing-id")).ReturnsAsync((Template)null);
 
@@ -87,7 +87,7 @@ public class TemplateControllerTests
     {
         var templateRepo = new Mock<ITemplateRepository>();
         var logger = new Mock<ILogger<TemplateController>>();
-        var msgConnection = new Mock<IConnection>();
+        var msgConnection = new Mock<INatsClient>();
 
         templateRepo
             .Setup(r => r.GetAllTemplates())
@@ -111,7 +111,7 @@ public class TemplateControllerTests
     {
         var templateRepo = new Mock<ITemplateRepository>();
         var logger = new Mock<ILogger<TemplateController>>();
-        var msgConnection = new Mock<IConnection>();
+        var msgConnection = new Mock<INatsClient>();
 
         templateRepo.Setup(r => r.GetTemplate("404")).ReturnsAsync((Template)null);
         var controller = CreateController(templateRepo.Object, logger.Object, msgConnection.Object);
@@ -126,7 +126,7 @@ public class TemplateControllerTests
     {
         var templateRepo = new Mock<ITemplateRepository>();
         var logger = new Mock<ILogger<TemplateController>>();
-        var msgConnection = new Mock<IConnection>();
+        var msgConnection = new Mock<INatsClient>();
 
         templateRepo.Setup(r => r.GetTemplate("1")).ReturnsAsync(new Template
         {
@@ -149,7 +149,7 @@ public class TemplateControllerTests
     {
         var templateRepo = new Mock<ITemplateRepository>();
         var logger = new Mock<ILogger<TemplateController>>();
-        var msgConnection = new Mock<IConnection>();
+        var msgConnection = new Mock<INatsClient>();
 
         templateRepo.Setup(r => r.GetTemplate("7")).ReturnsAsync(new Template { rawChecklist = "<xml/>" });
 
@@ -166,7 +166,7 @@ public class TemplateControllerTests
     {
         var templateRepo = new Mock<ITemplateRepository>();
         var logger = new Mock<ILogger<TemplateController>>();
-        var msgConnection = new Mock<IConnection>();
+        var msgConnection = new Mock<INatsClient>();
 
         templateRepo.Setup(r => r.GetTemplate("x")).ReturnsAsync((Template)null);
         var controller = CreateController(templateRepo.Object, logger.Object, msgConnection.Object);
@@ -182,7 +182,7 @@ public class TemplateControllerTests
     {
         var templateRepo = new Mock<ITemplateRepository>();
         var logger = new Mock<ILogger<TemplateController>>();
-        var msgConnection = new Mock<IConnection>();
+        var msgConnection = new Mock<INatsClient>();
 
         templateRepo.Setup(r => r.CountTemplates()).ReturnsAsync(10);
         templateRepo.Setup(r => r.CountUserTemplates()).ReturnsAsync(7);
@@ -202,7 +202,7 @@ public class TemplateControllerTests
     private static TemplateController CreateController(
         ITemplateRepository repository,
         ILogger<TemplateController> logger,
-        IConnection messageConnection)
+        INatsClient messageConnection)
     {
         var server = new NATSServer { connection = messageConnection };
         var options = Microsoft.Extensions.Options.Options.Create(server);

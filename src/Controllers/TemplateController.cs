@@ -13,7 +13,7 @@ using System.Xml;
 using Microsoft.Extensions.Options;
 using Microsoft.Extensions.Logging;
 using Microsoft.AspNetCore.Authorization;
-using NATS.Client;
+using NATS.Client.Core;
 using Newtonsoft.Json;
 
 using openrmf_templates_api.Data;
@@ -26,7 +26,7 @@ namespace openrmf_templates_api.Controllers
     {
 	    private readonly ITemplateRepository _TemplateRepo;
         private readonly ILogger<TemplateController> _logger;
-        private readonly IConnection _msgServer;
+        private readonly INatsClient _msgServer;
 
         public TemplateController(ITemplateRepository TemplateRepo, ILogger<TemplateController> logger, IOptions<NATSServer> msgServer)
         {
@@ -84,8 +84,8 @@ namespace openrmf_templates_api.Controllers
                 Audit newAudit = GenerateAuditMessage(claim, "upload new template");
                 newAudit.message = string.Format("UploadNewChecklist() delete a single template {0}.", name);
                 newAudit.url = string.Format("POST checklistFile={0}",name);
-                _msgServer.Publish("openrmf.audit.save", Encoding.UTF8.GetBytes(Compression.CompressString(JsonConvert.SerializeObject(newAudit))));
-                _msgServer.Flush();
+                await _msgServer.PublishAsync("openrmf.audit.save", Encoding.UTF8.GetBytes(Compression.CompressString(JsonConvert.SerializeObject(newAudit))));
+                await _msgServer.PingAsync();
                 
                 return Ok(record);
             }
@@ -330,8 +330,8 @@ namespace openrmf_templates_api.Controllers
                         Audit newAudit = GenerateAuditMessage(claim, "delete template");
                         newAudit.message = string.Format("DeleteArtifact() delete a single template {0}.", id);
                         newAudit.url = string.Format("DELETE /{0}",id);
-                        _msgServer.Publish("openrmf.audit.save", Encoding.UTF8.GetBytes(Compression.CompressString(JsonConvert.SerializeObject(newAudit))));
-                        _msgServer.Flush();
+                        await _msgServer.PublishAsync("openrmf.audit.save", Encoding.UTF8.GetBytes(Compression.CompressString(JsonConvert.SerializeObject(newAudit))));
+                        await _msgServer.PingAsync();
                         return Ok();
                     }
                     else {
@@ -367,7 +367,7 @@ namespace openrmf_templates_api.Controllers
         {
             try {
                 _logger.LogInformation("Calling GetLatestTemplate({0}, {1})", systemGroupId, artifactId);
-                Artifact art = NATSClient.GetCurrentChecklist(systemGroupId, artifactId);
+                Artifact art = await NATSClient.GetCurrentChecklist(_msgServer, systemGroupId, artifactId);
                 if (art != null) {
                     Template template = new Template();
                     string stigType = "";

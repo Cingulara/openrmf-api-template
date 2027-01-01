@@ -15,8 +15,15 @@ for making checklists.
 * GET /count/systemtemplates to get a count of all system generated templates (From manual XCCDF files)
 * /swagger/ gives you the API structure.
 
+## Testing
+
+Run `dotnet test tests/openrmf-api-template-tests.csproj` with the .NET 10 SDK.
+The NATS integration test is skipped unless `OPENRMF_TEST_NATS_URL` points to an
+isolated NATS server. The API itself connects to the server specified by `NATSSERVERURL`.
+
 ## Making your local Docker image
-docker build --rm -t openrmf-api-template:0.13 .
+make docker
+make dockerhub
 
 ## creating the user
 * ~/mongodb/bin/mongo 'mongodb://root:myp2ssw0rd@localhost'
