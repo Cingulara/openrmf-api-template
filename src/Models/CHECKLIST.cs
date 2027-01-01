@@ -22,7 +22,19 @@ namespace openrmf_templates_api.Models
 	public class ASSET {
 
         public ASSET (){
-
+            ROLE = string.Empty;
+            ASSET_TYPE = string.Empty;
+            MARKING = string.Empty;
+            HOST_NAME = string.Empty;
+            HOST_IP = string.Empty;
+            HOST_MAC = string.Empty;
+            HOST_FQDN = string.Empty;
+            TARGET_COMMENT = string.Empty;
+            TECH_AREA = string.Empty;
+            TARGET_KEY = string.Empty;
+            WEB_OR_DATABASE = string.Empty;
+            WEB_DB_SITE = string.Empty;
+            WEB_DB_INSTANCE = string.Empty;
         }
 
 		public string ROLE { get; set; }
