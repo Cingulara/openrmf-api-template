@@ -34,3 +34,6 @@ make dockerhub
 
 ## connecting to the database collection straight
 ~/mongodb/bin/mongo 'mongodb://openrmftemplate:openrmf1234!@localhost/openrmftemplate?authSource=admin'
+
+## .NET 10
+Need to at a minimum use the `mcr.microsoft.com/dotnet/sdk:10.0` image to run this.
